@@ -1,0 +1,1 @@
+pqs is a c++ library for modelling physical quantities. It originally started in 2003. At the time, I was working on an application that required a lot of physical quantities and was finding it increasingly time consuming keeping track of the units. 
