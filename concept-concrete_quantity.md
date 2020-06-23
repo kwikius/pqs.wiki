@@ -2,11 +2,11 @@
 represents a measurable quantity with a unit and a numeric_value.
 
 ### notation
-| type  | model of          |
-|------|-------------------|
-| **_Q_**    | concrete_quantity |
-| _U_    | unit              |
-| _V_    | concrete_dimensionless_type      |
+| type  | model of          | notes |
+|------|-------------------| ---- | 
+| **_Q_**    | concrete_quantity | |
+| _U_    | unit              | |
+| _V_    | concrete_dimensionless  |    |
 
 | value | type | notes 
 |---- | ---- | --- |
