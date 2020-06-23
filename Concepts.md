@@ -4,10 +4,9 @@
 * abstract_quantity
 * anonymous_abstract_quantity
 * named_abstract_quantity
-* dimensioned_abstract_quantity
-* dimensionless_abstract_quantity
-* dimensioned_concrete_quantity
-* dimensionless_concrete_quantity
+* abstract_quantity
+* abstract_dimensionless
+* concrete_dimensionless
 * unit
 * dimension
 * conversion_factor
