@@ -6,14 +6,14 @@ represents a measurable quantity with a unit and a numeric_value.
 ### notation
 | type  | model of          |
 |------|-------------------|
-| Q    | concrete_quantity |
-| U    | unit              |
-| V    | concrete_dimensionless_type      |
+| **_Q_**    | concrete_quantity |
+| _U_    | unit              |
+| _V_    | concrete_dimensionless_type      |
 
-Q requires:
+### _**Q**_ requires:
 
 | type_function | returns |
 |----------------| --------|   
-|  get_unit\<Q>    | U      |
-|  get_numeric_type\<Q> | V | 
+|  get_unit\<_**Q**_>    | _U_      |
+|  get_numeric_type\<_**Q**_> | _V_ | 
 
