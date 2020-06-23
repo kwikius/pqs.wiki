@@ -1,1 +1,4 @@
 Welcome to the pqs wiki!
+Pqs is a physical quantities library that was started in early 2003.  
+Here is the original documentation
+[Here is the original documentation](https://github.com/kwikius/pqs/blob/master/doc/archive/pqs-1-00-00/index.html)
