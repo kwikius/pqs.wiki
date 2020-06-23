@@ -1,5 +1,5 @@
 ### description
-represents a measurable quantity with a unit and a numeric_value.
+A measurable quantity with a unit and a numeric_value.
 
 ### notation
 | type  | model of          | notes |
