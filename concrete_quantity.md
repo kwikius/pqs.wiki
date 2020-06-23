@@ -10,6 +10,10 @@ represents a measurable quantity with a unit and a numeric_value.
 | _U_    | unit              |
 | _V_    | concrete_dimensionless_type      |
 
+| value | type |
+|---- | ---- |
+| _v_ | _V_  |
+
 ### _**Q**_ requires:
 
 | type_function | returns |
