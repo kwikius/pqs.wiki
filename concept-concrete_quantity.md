@@ -10,7 +10,7 @@ A measurable quantity with a unit and a numeric_value.
 
 | value | type | notes 
 |---- | ---- | --- |
-| _q_ | **_Q_** | |
+| **_q_** | **_Q_** | |
 | _v_ | _V_  | |
 
 ### _**Q**_ requires:
@@ -22,5 +22,5 @@ A measurable quantity with a unit and a numeric_value.
 
 | function | returns | notes |
 | ---------| --------| -----------|
-| get_numeric_value( _q_ ) | _v_ | The numeric value of _q_ |
+| get_numeric_value( **_q_** ) | _v_ | The numeric value of **_q_** |
 
