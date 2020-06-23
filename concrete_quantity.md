@@ -1,4 +1,4 @@
-`concept concrete_quantity`
+## `concept concrete_quantity`
 
 ### description
 represents a measurable quantity with a unit and a numeric_value.
