@@ -4,7 +4,7 @@
 represents a measurable quantity with a unit and a numeric_value.
 
 ### notation
-|type  | model of          |
+| type  | model of          |
 |------|-------------------|
 | Q    | concrete_quantity |
 | U    | unit              |
@@ -12,7 +12,7 @@ represents a measurable quantity with a unit and a numeric_value.
 
 Q requires:
 
-|  type_function | returns |
+| type_function | returns |
 |----------------| --------|   
 |  get_unit\<Q>    | U      |
 |  get_numeric_type\<Q> | V | 
