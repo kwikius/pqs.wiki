@@ -1,5 +1,5 @@
 ## Description
-a mathematical type existing in a dimensionless space.
+a type with a numeric value, existing in a dimensionless space.
 
 ## Notation
 
