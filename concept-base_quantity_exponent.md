@@ -25,10 +25,10 @@ a base_quantity raised to some rational power
 ## Provides
 |static_constant | value | notes |
 |---|---|---|
-| of_same_base_quantity\<E1,E2> | true if E1,E2 have same base quantity else false | |
+| of_same_base_quantity\< E1, E2 > | true if E1,E2 have same base quantity else false | |
 
 | type_expression |requires | result | notes |
 |---|---|---| --- | 
-| binary_op<E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | E3 | adds the exponents of E1 and E2 |
-| binary_op<E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | E4 | subtracts the exponents of E1 and E2 |
-| binary_op<E, to_power, R > |  | E5 | multiplies the exponent of E by R |
+| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | E3 | adds the exponents of E1 and E2 |
+| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | E4 | subtracts the exponents of E1 and E2 |
+| binary_op\< E, to_power, R > |  | E5 | multiplies the exponent of E by R |
