@@ -16,5 +16,5 @@ a base_quantity raised to some rational power
 
 | type_expression | result | notes |
 |---|---|---|
-| get_base_quantity<E> | B | B is the associated base_quantity for E |
-| get_exponent<E>     | R | R is the ssocaited exponent of E |
+| get_base_quantity<E> | B | B is the base_quantity for E |
+| get_exponent<E>     | R | R is the exponent of E |
