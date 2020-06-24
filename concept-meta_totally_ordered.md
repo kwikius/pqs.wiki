@@ -8,6 +8,10 @@ allows compile time sorting
 | TL | meta_totally_ordered | |
 | TR | meta_totally_ordered | |
 
+| concept | notes |
+|---------|------|
+| meta_totally_ordered<TL,TR> | |
+
 ## Requires 
 
 | type_expression | result | notes |
