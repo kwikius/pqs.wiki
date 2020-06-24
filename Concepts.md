@@ -3,7 +3,7 @@
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 * named_unit
 * [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
-* [named_abstract_quantity](https://github.com/kwikius/pqs/wiki/concept-named_abstract_quantity)
+* [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension)
 * dimensionless_abstract_quantity
 * dimension
 * conversion_factor
