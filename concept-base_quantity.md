@@ -6,29 +6,20 @@ A phenomena considered fundamental within a measurement_universe.
 | type | model of | notes |
 | -----|---------|-------|
 | T    | base_quantity |
-| qA   | base_quantity | |
-| qB   | base_quantity | |
+| Ta   | base_quantity | |
+| Tb   | base_quantity | |
 
-| value | type | notes |
-|-------|------|-------|
-| a     | qA | |
-| b     | qB  |  |
-| r1     | bool | |
-| r2     | bool | |
+## Requires
 
+| concept | notes |
+| identity_meta_function<T> | |
+| meta_totally_ordered<Ta,Tb> |  |
 
 
-| type_expression | result | notes |
-|-------|------|-------|
-| T::type | T  |    |
 
 
-<!--
-| expression | result | notes |
-|------------|--------|---|
-| a < b      |   r1    |
-| a == b      |   r2    |
--->
+
+
 
 
 
