@@ -14,3 +14,4 @@
 * measurement_universe
 * scalar
 * [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
+* [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)
