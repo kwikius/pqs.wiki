@@ -14,13 +14,10 @@ A measurable quantity with a unit and a numeric_value.
 | _v_ | _V_  | |
 
 ### Requires: 
-note: A model of `quantity` must meet the following requirements:
 
 | concept | notes
 | --- | --- |
 | scalar< _**Q**_ >  | |
-
-note: A model of `quantity` must implement the following requirements:
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
