@@ -9,6 +9,7 @@ a mathematical type existing in a dimensionless space.
 | R   | dimensionless_quantity | |
 
 | value | type  | notes |
+|-------|-------|-------|
 | n1    | N     |  |
 | n2    | N     |  |
 | r     | N     |  |
