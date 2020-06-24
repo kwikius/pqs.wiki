@@ -6,13 +6,17 @@ a base_quantity raised to some rational power
 | type | model of | notes |
 |---|---|---|
 | E | base_quantity_exponent | |
+| E1, E2 | base_quantity_exponent | | 
 | B | base_quantity | |
 | R | rational | |
 
+
 ## Requires
+
 |static_constant | value | notes |
 |---|---|---|
-|is_base_quantity_exponent<E> | true | |
+| is_base_quantity_exponent<E> | true | |
+| of_same_base_quantity<E1,E2> | true if E1,E2 have same base quantity else false | |
 
 | type_expression | result | notes |
 |---|---|---|
