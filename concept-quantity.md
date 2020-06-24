@@ -1,7 +1,7 @@
-### description
+### Description
 A measurable quantity with a unit and a numeric_value.
 
-### notation
+### Notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
 | **_Q_**    | quantity | |
@@ -13,7 +13,8 @@ A measurable quantity with a unit and a numeric_value.
 | **_q_** | **_Q_** | |
 | _v_ | _V_  | |
 
-### _**Q**_ requires: 
+### Requires: 
+note: A model of `quantity` must provide implementations of the following requirements
 
 | type_function | returns | notes | 
 |----------------| --------|  --- | 
