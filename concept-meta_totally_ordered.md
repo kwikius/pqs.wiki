@@ -8,6 +8,8 @@ allows compile time sorting
 | TL | meta_totally_ordered | |
 | TR | meta_totally_ordered | |
 
+## Requires 
+
 | type_expression | result | notes |
 |-----------------|--------|-------|
 | binary_op< TL ,less, TR > | boolean_constant | | 
