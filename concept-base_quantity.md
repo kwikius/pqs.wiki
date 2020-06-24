@@ -12,6 +12,7 @@ A phenomena considered fundamental within a measurement_universe.
 ## Requires
 
 | concept | notes |
+|---|---|
 | identity_meta_function<T> | |
 | meta_totally_ordered<Ta,Tb> |  |
 
