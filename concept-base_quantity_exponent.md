@@ -15,10 +15,14 @@ a base_quantity raised to some rational power
 
 |static_constant | value | notes |
 |---|---|---|
-| is_base_quantity_exponent<E> | true | |
-| of_same_base_quantity<E1,E2> | true if E1,E2 have same base quantity else false | |
+| is_base_quantity_exponent\<E> | true | |
 
 | type_expression | result | notes |
 |---|---|---|
-| get_base_quantity<E> | B | B is the base_quantity for E |
-| get_exponent<E>     | R | R is the exponent of E |
+| get_base_quantity\<E> | B | B is the base_quantity for E |
+| get_exponent\<E>     | R | R is the exponent of E |
+
+## Provides
+|static_constant | value | notes |
+|---|---|---|
+| of_same_base_quantity\<E1,E2> | true if E1,E2 have same base quantity else false | |
