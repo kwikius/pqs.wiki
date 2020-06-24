@@ -3,7 +3,7 @@ a mathematical type existing in a dimensionless space.
 
 ## Notation
 
-| type | concept | notes  |
+| type | model of | notes  |
 |------|---------|--------|
 | N   | dimensionless_quantity | |
 
