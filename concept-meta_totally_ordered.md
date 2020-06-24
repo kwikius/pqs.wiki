@@ -10,3 +10,5 @@ allows compile time sorting
 
 | type_expression | result | notes |
 |-----------------|--------|-------|
+| binary_op<qA,less,qB> | boolean_constant | | 
+| binary_op<qA,equal_to,qB> | boolean_constant |  |
