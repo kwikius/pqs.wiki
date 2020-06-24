@@ -16,10 +16,13 @@ A phenomena considered fundamental within a measurement_universe.
 | r1     | bool | |
 | r2     | bool | |
 
+
+
 | type_expression | result | notes |
 |-------|------|-------|
 | T::type | T  | |
-| binary_op<qA,less,qB> | boolean_constant |
+| binary_op<qA,less,qB> | boolean_constant | to meet the requirments of meta::totally_ordered | 
+| binary_op<qA,equal_to,qB> | boolean_constant | to meet the requirments of meta::totally_ordered  |
 
 | expression | result | notes |
 |------------|--------|---|
