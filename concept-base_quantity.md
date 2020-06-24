@@ -1,5 +1,5 @@
 ## Description
-A phenomena considered fundamental within a measurement_universe.
+A phenomena considered fundamental within the measurement_universe.
 
 ## Notation
 
