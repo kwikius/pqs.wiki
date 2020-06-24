@@ -17,8 +17,8 @@ A measurable quantity with a unit and a numeric_value.
 
 | type_function | returns | notes | 
 |----------------| --------|  --- | 
-|  get_unit\<_**Q**_>    | _U_      |  |
-|  get_numeric_type\<_**Q**_> | _V_ |  |
+|  get_unit\< _**Q**_ >    | _U_      |  |
+|  get_numeric_type\< _**Q**_ > | _V_ |  |
 
 | static_constant  | type | value | notes |
 | --- | --- | --- | --- |
