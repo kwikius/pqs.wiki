@@ -6,7 +6,7 @@ a base_quantity raised to some rational power
 | type | model of | notes |
 |---|---|---|
 | E | base_quantity_exponent | |
-| E1, E2 | base_quantity_exponent | | 
+| E1, E2 ,E3, E4 , E5 | base_quantity_exponent | | 
 | B | base_quantity | |
 | R | rational | |
 
@@ -26,3 +26,9 @@ a base_quantity raised to some rational power
 |static_constant | value | notes |
 |---|---|---|
 | of_same_base_quantity\<E1,E2> | true if E1,E2 have same base quantity else false | |
+
+| type_expression |requires | result | notes |
+|---|---|---| --- | 
+| binary_op<E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | E3 | adds the exponents of E1 and E2 |
+| binary_op<E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | E4 | subtracts the exponents of E1 and E2 |
+| binary_op<E, to_power, R > |  | E5 | multiplies the exponent of E by R |
