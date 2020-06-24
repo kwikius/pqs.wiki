@@ -24,10 +24,12 @@ A phenomena considered fundamental within a measurement_universe.
 | binary_op<qA,less,qB> | boolean_constant | to meet the requirments of meta::totally_ordered | 
 | binary_op<qA,equal_to,qB> | boolean_constant | to meet the requirments of meta::totally_ordered  |
 
+<!--
 | expression | result | notes |
 |------------|--------|---|
 | a < b      |   r1    |
 | a == b      |   r2    |
+-->
 
 
 
