@@ -5,6 +5,7 @@ A phenomena considered fundamental within a measurement_universe.
 
 | type | model of | notes |
 | -----|---------|-------|
+| T    | base_quantity |
 | qA   | base_quantity | |
 | qB   | base_quantity | |
 
@@ -12,7 +13,17 @@ A phenomena considered fundamental within a measurement_universe.
 |-------|------|-------|
 | a     | qA | |
 | b     | qB  |  |
-| r     | bool | |
+| r1     | bool | |
+| r2     | bool | |
+
+| type_expression | result | notes |
+|-------|------|-------|
+| T::type | T  | |
+
+| expression | result | notes |
+|------------|--------|---|
+| a < b      |   r1    |
+| a == b      |   r2    |
 
 
 
