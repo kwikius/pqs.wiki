@@ -1,6 +1,6 @@
 # PQS Concepts
 
-* [concrete_quantity](https://github.com/kwikius/pqs/wiki/concept-concrete_quantity) 
+* [concrete_quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * abstract_quantity
 * anonymous_abstract_quantity
 * named_abstract_quantity
