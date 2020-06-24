@@ -2,7 +2,6 @@
 
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * [abstract_quantity](https://github.com/kwikius/pqs/wiki/concept-abstract_quantity)
-* anonymous_abstract_quantity
 * named_abstract_quantity
 * abstract_dimensionless
 * dimensionless_quantity
