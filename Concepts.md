@@ -15,3 +15,4 @@
 * fundamental_unit
 * measurement_system
 * measurement_universe
+* scalar
