@@ -18,7 +18,7 @@ A phenomena considered fundamental within the measurement_universe.
 
 | static_constant | result | |
 |---|---|---|
-| is_base_quantity<T> | true  |
+| is_base_quantity\<T> | true  |
 
 
 
