@@ -1,5 +1,3 @@
-# PQS Concepts
-
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * [abstract_quantity](https://github.com/kwikius/pqs/wiki/concept-abstract_quantity)
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
