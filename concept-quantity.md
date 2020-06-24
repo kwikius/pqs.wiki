@@ -16,6 +16,10 @@ A measurable quantity with a unit and a numeric_value.
 ### Requires: 
 note: A model of `quantity` must provide implementations of the following requirements
 
+| concept | notes
+| --- | --- |
+| scalar< _**Q**_ >  | |
+
 | type_function | returns | notes | 
 |----------------| --------|  --- | 
 |  get_unit\< _**Q**_ >    | _U_      |  |
