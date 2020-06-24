@@ -22,7 +22,7 @@ note: A model of `quantity` must meet the following requirements:
 
 note: A model of `quantity` must implement the following requirements:
 
-| type_function | returns | notes | 
+| type_function | result_type | notes | 
 |----------------| --------|  --- | 
 |  get_unit\< _**Q**_ >    | _U_      |  |
 |  get_numeric_type\< _**Q**_ > | _V_ |  |
@@ -31,7 +31,7 @@ note: A model of `quantity` must implement the following requirements:
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
 
-| function | returns | notes |
+| function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( **_q_** ) | _v_ | The numeric value of **_q_** |
 
