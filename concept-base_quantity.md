@@ -9,6 +9,7 @@ A phenomena considered fundamental within a measurement_universe.
 | qB   | base_quantity | |
 
 | value | type | notes |
+|-------|------|-------|
 | a     | qA | |
 | b     | qB  |  |
 
