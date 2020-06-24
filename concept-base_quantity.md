@@ -19,6 +19,7 @@ A phenomena considered fundamental within a measurement_universe.
 | type_expression | result | notes |
 |-------|------|-------|
 | T::type | T  | |
+| binary_op<qA,less,qB> | boolean_constant |
 
 | expression | result | notes |
 |------------|--------|---|
