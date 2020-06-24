@@ -12,6 +12,9 @@ A phenomena considered fundamental within a measurement_universe.
 |-------|------|-------|
 | a     | qA | |
 | b     | qB  |  |
+| r     | bool | |
+
+
 
 
 
