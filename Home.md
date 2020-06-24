@@ -1,5 +1,6 @@
 Welcome to PQS , C++ library for modelling physical quantities. 
 
-* [Index](https://github.com/kwikius/pqs/wiki/Index)
+* [Concepts](https://github.com/kwikius/pqs/wiki/Concepts)
+* [History](https://github.com/kwikius/pqs/wiki/History)
 
 
