@@ -8,8 +8,8 @@
 * dimensionless_abstract_quantity
 * dimension
 * conversion_factor
-* base_quantity
-* base_quantity_exp
+* [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)
+* base_quantity_exponent
 * base_unit
 * fundamental_unit
 * measurement_system
