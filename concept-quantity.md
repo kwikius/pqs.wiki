@@ -4,9 +4,9 @@ A measurable quantity with a unit and a numeric_value.
 ### notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
-| **_Q_**    | concrete_quantity | |
+| **_Q_**    | quantity | |
 | _U_    | unit              | |
-| _V_    | concrete_dimensionless  |    |
+| _V_    | dimensionless_quantity  |    |
 
 | value | type | notes 
 |---- | ---- | --- |
@@ -22,7 +22,7 @@ A measurable quantity with a unit and a numeric_value.
 
 | static_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_concrete_quantity< **_Q_** > | bool | true | |
+| is_quantity< **_Q_** > | bool | true | |
 
 | function | returns | notes |
 | ---------| --------| -----------|
