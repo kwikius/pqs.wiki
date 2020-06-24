@@ -13,3 +13,4 @@
 * measurement_system
 * measurement_universe
 * scalar
+* [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
