@@ -13,7 +13,7 @@ A measurable quantity with a unit and a numeric_value.
 | **_q_** | **_Q_** | |
 | _v_ | _V_  | |
 
-### _**Q**_ requires:
+### _**Q**_ requires: 
 
 | type_function | returns | notes | 
 |----------------| --------|  --- | 
