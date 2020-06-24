@@ -13,8 +13,8 @@ A phenomena considered fundamental within the measurement_universe.
 
 | concept | notes |
 |---|---|
-| identity_meta_function<T> | |
-| meta_totally_ordered<Ta,Tb> |  |
+| identity_meta_function\<T> | |
+| meta_totally_ordered\<Ta,Tb> |  |
 
 
 
