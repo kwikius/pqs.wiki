@@ -17,6 +17,7 @@ A phenomena considered fundamental within the measurement_universe.
 | meta_totally_ordered\<Ta,Tb> |  |
 
 | type_expression | result | |
+|---|---|---|
 | is_base_quantity<T> | true  |
 
 
