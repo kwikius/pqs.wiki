@@ -1,3 +1,8 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+
 ## Description
 a type with a numeric value, existing in a dimensionless space.<br/>
 https://en.wikipedia.org/wiki/Dimensionless_quantity

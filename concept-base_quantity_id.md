@@ -1,3 +1,8 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+
 ## description
 a type used to uniquely identify a base_quantity in the measurement universe.
 

@@ -1,3 +1,8 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+
 ## [Home](https://github.com/kwikius/pqs/wiki)
 
 ## type_template conversion_factor
