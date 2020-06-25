@@ -14,5 +14,7 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 ## Requires
 
-| 
+| static_constant | value | notes|
+|---|---|---|
+| is_base_unit\< T > | true | |
 
