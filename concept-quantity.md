@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | type  | model of          | notes |
 |------|-------------------| ---- | 
 | **_Q_**    | quantity | |
-| _U_    | unit              | |
+| _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 
 | value | type | notes 
@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 
 | concept | notes
 | --- | --- |
-| scalar< _**Q**_ >  | |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)< _**Q**_ >  | |
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
