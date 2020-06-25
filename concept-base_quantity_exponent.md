@@ -1,5 +1,5 @@
 ## Description
-a base_quantity raised to some rational power
+a base_quantity raised to a rational power
 
 ## Notation
 
@@ -16,7 +16,9 @@ a base_quantity raised to some rational power
 |---|---|---|
 | e1 | E1 | |
 | e2 | E2 | |
-| e3 | E3 | |
+| eres | Eres | |
+| n  | integral_constant | |
+| d  | integral_constant | |
 
 ## Requires
 
@@ -39,12 +41,8 @@ a base_quantity raised to some rational power
 |---|---|---|
 | of_same_base_quantity\< E1, E2 > | true if E1,E2 have same base quantity else false | |
 
-| type_expression |requires | result | notes |
+| expression |requires | result | notes |
 |---|---|---| --- | 
-| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>{};<br/>let rb = get_exponent\<E2>{};<br/> ((ra + rb) == ratio\<0>{})<br/> ? dimensionless<br/> :  Eres | adds the exponents of E1 and E2 |
-| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>\{};<br/> let rb = get_exponent\<E2>{};<br/> ((ra - rb) == ratio\<0>{})<br/> ? dimensionless<br/> : Eres | subtracts the exponents of E1 and E2 |
-| binary_op\< E, to_power, R > |  | let r = get_exponent\<E>{};<br/> (r == ratio\<0>{})<br/>? dimensionless <br/> : Eres | multiplies the exponent of E by R |
-
-| expression | result | notes |
-|---|---|---|
-| 
+|e1 * e2 | of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>{};<br/>let rb = get_exponent\<E2>{};<br/> ((ra + rb) == ratio\<0>{})<br/> ? dimensionless<br/> :  eres | adds the exponents of e1 and e2 |
+|e1 / e2| of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>\{};<br/> let rb = get_exponent\<E2>{};<br/> ((ra - rb) == ratio\<0>{})<br/> ? dimensionless<br/> : eres | subtracts the exponents of e1 and e2 |
+| pow<n,d>(e) |  | let r = get_exponent\<E>{};<br/> ((r * ratio<n,d>{}) == ratio\<0>{})<br/>? dimensionless <br/> : eres | multiplies the exponent of e by ratio<n,d>{} |
