@@ -40,7 +40,7 @@ a base_quantity raised to a non-zero rational power
 
 | concept | notes |
 |---|---|
-| dimension\<E> | a model of base_quantity_exponent is implicitly a model of dimension |
+| [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\<E> | a model of base_quantity_exponent is implicitly a model of dimension |
 
 |static_constant | value | notes |
 |---|---|---|
