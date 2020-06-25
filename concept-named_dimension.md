@@ -1,4 +1,4 @@
 ## Description
-An dimension with a descriptive name
+A dimension with a descriptive name
 
 ## Requires
