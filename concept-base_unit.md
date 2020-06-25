@@ -3,7 +3,7 @@
 ## concept base_unit
 
 ### Description 
-A unit whose dimension represents a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) of the units [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) and whose [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is 1<br/>
+A unit whose dimension represents a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) of the unit's [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) and whose [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is 1<br/>
 https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 ## Notation
