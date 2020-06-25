@@ -7,7 +7,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 |------|-------------------| ---- | 
 | **_Q_**    | quantity | |
 | _U_    | unit              | |
-| _V_    | dimensionless_quantity  |    |
+| _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 
 | value | type | notes 
 |---- | ---- | --- |
