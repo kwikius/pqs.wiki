@@ -18,9 +18,16 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 |---|---|
 |  [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< T > | |
 
+| axiom | notes|
+|---|---|
+| base_quantity\<get_dimension\< T > > |  |
+| using c = get_conversion_factor<T>;<br/> static_assert(c{}() == 1); | |
+
+
+
 | static_constant | value | notes|
 |---|---|---|
-| is_base_unit\< T > | true | |
+| is_base_unit\< T > | true | Must be explicitly set to be a model. structural conformance is not sufficient|
 
 
 
