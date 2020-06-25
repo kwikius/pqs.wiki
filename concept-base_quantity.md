@@ -13,7 +13,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 | T    | base_quantity |
 | Ta   | base_quantity | |
 | Tb   | base_quantity | |
-| Id   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | |
+| Id   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | return the universally unique base quantity id for T |
 
 ## Requires
 
