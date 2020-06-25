@@ -1,5 +1,6 @@
 ### Description
-A measurable quantity with a unit and a numeric_value.
+A measurable quantity with a unit and a numeric_value.<br/>
+https://en.wikipedia.org/wiki/Physical_quantity
 
 ### Notation
 | type  | model of          | notes |
