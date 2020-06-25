@@ -1,1 +1,1 @@
-* dimensionless
+* [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)
