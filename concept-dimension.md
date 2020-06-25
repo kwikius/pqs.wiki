@@ -28,12 +28,12 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 
 | expression | requires | result type | notes |
 |---|---|---|---|
-| d1 * d2  |  d1 != dimensionless{} / d2 | dres | |
-| d1 * d2  |  d1 == dimensionless{} / d2 | dimensionless | |
-| d1 / d2  |  d1 !=  d2 | dres | |
-| d1 / d2  |  d1 ==  d2 | dimensionless | |
-| d * dimensionless{}  |  | d | |
-| d / dimensionless{}  |  | d | |
-| dimensionless{} * d   |  | d | |
-| dimensionless{} / d   |  | dres | dres is inverse dimension of d |
+| d1 * d2  |  d1 != dimensionless{} / d2 | dres | constexpr |
+| d1 * d2  |  d1 == dimensionless{} / d2 | dimensionless |  constexpr|
+| d1 / d2  |  d1 !=  d2 | dres | constexpr |
+| d1 / d2  |  d1 ==  d2 | dimensionless | constexpr |
+| d * dimensionless{}  |  | d | constexpr|
+| d / dimensionless{}  |  | d | constexpr |
+| dimensionless{} * d   |  | d | constexpr |
+| dimensionless{} / d   |  | dres | dres is inverse dimension of d, constexpr |
 
