@@ -14,11 +14,13 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 ## Requires
 
+| concept | notes |
+|---|---|
+|  [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< T > | |
+
 | static_constant | value | notes|
 |---|---|---|
 | is_base_unit\< T > | true | |
 
-| concept | notes |
-|---|---|
-|  unit\< T > | |
+
 
