@@ -10,7 +10,7 @@
 * [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id)
 * base_unit
 * fundamental_unit
-* measurement_system
+* [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)
 * measurement_universe
 * [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)
 * [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
