@@ -44,7 +44,7 @@ a base_quantity raised to a non-zero rational power
 | expression |requires | result | notes |
 |---|---|---| --- | 
 |e1 * e2 | of_same_base_quantity\<E1,E2> | let ra = get_exponent\<E1>{};<br/>let rb = get_exponent\<E2>{};<br/> ((ra + rb) == ratio\<0>{})<br/> ? dimensionless<br/> :  eres | adds the exponents of e1 and e2 |
-|e1 * e2 | not of_same_base_quantity\<E1,E2> | dimension_list<E1,E2>{} |  |
+|e1 * e2 | not of_same_base_quantity\<E1,E2> | sort(dimension_list<E1,E2>{}) |  |
 |e1 / e2| of_same_base_quantity\<E1,E2> | let ra = get_exponent\<E1>\{};<br/> let rb = get_exponent\<E2>{};<br/> ((ra - rb) == ratio\<0>{})<br/> ? dimensionless<br/> : eres | subtracts the exponents of e1 and e2 |
-|e1 / e2 | not of_same_base_quantity\<E1,E2> | dimension_list<E1,decltype(dimensionless{}/e2)>{} |  |
+|e1 / e2 | not of_same_base_quantity\<E1,E2> | sort(dimension_list<E1,decltype(dimensionless{}/e2)>{}) |  |
 | pow<n,d>(e) |  | let r = get_exponent\<E>{};<br/> ((r * ratio<n,d>{}) == ratio\<0>{})<br/>? dimensionless <br/> : eres | multiplies the exponent of e by ratio<n,d>{} |
