@@ -28,6 +28,7 @@ https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.h
 | pqs::dimensionless z;<br/>  z= x; | | assignment|
 | a * b | r | |
 | a / b | r | |
+| pow<n>(a) | r | |
 | pow<n,d>(a) | r | |
 | a == b | true | |
 | a != b | false | |
