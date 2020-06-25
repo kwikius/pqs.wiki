@@ -13,3 +13,6 @@ allows compile time sorting
 |-----------------|--------|-------|
 | binary_op< TL ,less, TR > | boolean_constant | | 
 | binary_op< TL ,equal_to, TR > | boolean_constant |  |
+
+## references
+https://en.wikipedia.org/wiki/Total_order
