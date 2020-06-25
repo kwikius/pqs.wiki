@@ -27,7 +27,7 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 | static_constant | value | notes|
 |---|---|---|
-| is_base_unit\< T > | true | Must be explicitly specikaised for T to be a model. structural conformance is not sufficient|
+| is_base_unit\< T > | true | Must be explicitly specialised for T to be a model. structural conformance is not sufficient|
 
 
 
