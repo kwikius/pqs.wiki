@@ -1,5 +1,5 @@
 ## Description
-A phenomena considered fundamental within the measurement_universe.<br/>
+A phenomenon considered fundamental within the measurement_universe.<br/>
 https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 ## Notation
