@@ -39,7 +39,7 @@ a base_quantity raised to a non-zero rational power
 
 |static_constant | value | notes |
 |---|---|---|
-| of_same_base_quantity\< E1, E2 > | true if E1,E2 have same base quantity else false | |
+| of_same_base_quantity\< E1, E2 > | true if E1,E2 are exponents of same base quantity | |
 
 | expression |requires | result | notes |
 |---|---|---| --- | 
