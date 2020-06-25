@@ -16,6 +16,10 @@ https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.h
 | n     | integral_constant | |
 | d     | integral constant | |
 
+| type_function | result | |
+|---|---|---|
+| get_exponent<dimensionless> | std::ratio<0,1> | |
+
 
 | function | result | notes |
 |---|---|---|
