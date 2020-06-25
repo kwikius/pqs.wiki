@@ -26,7 +26,7 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 | d | D | |
 | d1 | D1 | |
 | d2 | D2 | |
-| dres | D | local result |
+| dres | Dres | local result |
 
 ## Provides
 
