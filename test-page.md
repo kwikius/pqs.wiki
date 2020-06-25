@@ -5,10 +5,10 @@
 <td>
 
 ```c++
-int main() 
+int main()
 {
-   std::cout << "hello world\n";
-} 
+   std::cout << "Hello World\n";
+}
 ```
 </td>
 <td> more stuff </td>
