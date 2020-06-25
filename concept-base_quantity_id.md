@@ -10,5 +10,5 @@ a type used to uniquely identify a base_quantity in the measurement universe.
 ## Requires
 | concept | notes|
 |---|---|
-| meta_totally_ordered\<Ida,Idb> | |
+| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ida,Idb> | |
 
