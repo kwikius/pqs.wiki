@@ -6,7 +6,6 @@ a type used to uniquely identify a base_quantity in the measurement universe.
 |---|---|---|
 | Ida | base_quantity_id | |
 | Idb | base_quantity_id | |
-| r | boolean_constant | |
 
 ## Requires
 | concept | notes|
