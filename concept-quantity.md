@@ -16,7 +16,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | value | type | notes 
 |---- | ---- | --- |
 | **_q_** | **_Q_** | |
-| _v_ | _V_  | |
+| _v_ | _V_  | The numeric value of **_q_** |
 
 ### Requires: 
 
@@ -35,5 +35,5 @@ https://en.wikipedia.org/wiki/Physical_quantity
 
 | function | result | notes |
 | ---------| --------| -----------|
-| get_numeric_value( **_q_** ) | _v_ | The numeric value of **_q_** |
+| get_numeric_value( **_q_** ) | _v_ |  |
 
