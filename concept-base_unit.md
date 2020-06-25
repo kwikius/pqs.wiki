@@ -3,7 +3,7 @@
 ## concept base_unit
 
 ### Description 
-A combination of a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) with a numeric value which represents a precise measurement of the base_quantity phenomena.<br/>
+A unit representing a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)<br/>
 https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 ## Notation
@@ -17,4 +17,8 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 | static_constant | value | notes|
 |---|---|---|
 | is_base_unit\< T > | true | |
+
+| concept | notes |
+|---|---|
+|  unit\< T > | |
 
