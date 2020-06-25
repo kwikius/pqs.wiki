@@ -19,7 +19,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 | concept | notes |
 |---|---|
-| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<T> |  return the universally unique base quantity id for the T |
+| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<T> |  |
 
 | static_constant | result | |
 |---|---|---|
