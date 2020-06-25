@@ -12,7 +12,7 @@ template <int Mn,int Md, int En, int Ed>
 struct conversion_factor<std::ratio<Mn,Md>,unit_exp<En,Ed> > {
    using multiplier = typename std::ratio<Mn,Md>::type;
    using exponent = typename std::ratio<En, Ed>::type;
-   static_assert(multiplier::num != 0, "conversion_factor : only non-zero multipliers allowed");
+   static_assert( ( multiplier::num != 0 ) && ( multiplier::den != 0 )), "conversion_factor : only non-zero multipliers allowed");
    using type =  conversion_factor<multiplier,exponent>;
 };
 ```
