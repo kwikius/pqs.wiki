@@ -12,6 +12,6 @@
 * fundamental_unit
 * measurement_system
 * measurement_universe
-* scalar
+* [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)
 * [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
 * [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)
