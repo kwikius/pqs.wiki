@@ -21,7 +21,7 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 | axiom | notes|
 |---|---|
 | base_quantity\<get_dimension\< T > > |  |
-| using c = get_conversion_factor<T>;<br/> static_assert(c{}() == 1); | |
+| using c = get_conversion_factor\< T >;<br/> static_assert(c{}() == 1); | |
 
 
 
