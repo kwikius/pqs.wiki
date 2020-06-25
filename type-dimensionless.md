@@ -1,5 +1,5 @@
 ## Description
-a type representing the state of being dimensionless in dimensional analysis<br/>
+An instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
 https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
 ## Header 
