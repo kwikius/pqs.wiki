@@ -11,11 +11,11 @@ A list of base_quantity_exponents.
 
 | type | instance of | notes |
 |---|---|---|
-| dlist | dimension_list<base_quantity_exponent...> | |
+| dlist | dimension_list\< [base_quantity_exponent...](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
 
 ## Provides
 
 | concept | notes |
-|---|---|---|
-| dimension<dlist> | |
+|---|---|
+| [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< dlist > | |
  
