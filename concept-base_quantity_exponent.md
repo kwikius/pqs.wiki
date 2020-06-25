@@ -32,7 +32,7 @@ a base_quantity raised to some rational power
 
 | concept | notes |
 |---|---|
-| dimension\<E> | a base_quantity_exponent is also a model of dimension |
+| dimension\<E> | a base_quantity_exponent is implicitly a model of dimension |
 
 |static_constant | value | notes |
 |---|---|---|
@@ -40,9 +40,10 @@ a base_quantity raised to some rational power
 
 | type_expression |requires | result | notes |
 |---|---|---| --- | 
-| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true && (get_exponent\<E1>{} + get_exponent\<E2>{} != 0 )| E3 | adds the exponents of E1 and E2 |
-| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true && (get_exponent\<E1>{} - get_exponent\<E2>{} != 0 )| E4 | subtracts the exponents of E1 and E2 |
-| binary_op\< E, to_power, R > | R{} != ratio<0>{}  | E5 | multiplies the exponent of E by R |
+| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true  )|(get_exponent\<E1>{} + get_exponent\<E2>{} == ratio\<0>{}) ? dimensionless :  E3 | adds the exponents of E1 and E2 |
+
+| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true && (get_exponent\<E1>{} - get_exponent\<E2>{} != ratio\<0>{} )| E4 | subtracts the exponents of E1 and E2 |
+| binary_op\< E, to_power, R > | R{} != ratio\<0>{}  | E5 | multiplies the exponent of E by R |
 
 | expression | result | notes |
 |---|---|---|
