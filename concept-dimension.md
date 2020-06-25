@@ -4,7 +4,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 ## Description 
-signature of an abstract physical quantity for use in dimensional analysis
+'constexpr all the things' instantiable signature of an abstract physical quantity with dimensional algebra operations
 
 https://en.wikipedia.org/wiki/Dimensional_analysis<br/>
 https://en.wikipedia.org/wiki/Quantity_calculus
