@@ -32,7 +32,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 ## Provides
 | concept | notes |
 |---|---|
-| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ta,Tb> | uses its base_quantity_id to provide the sort order |
+| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ta,Tb> | uses their base_quantity_ids to provide the sort order |
 
 ## References
 
