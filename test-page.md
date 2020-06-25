@@ -1,6 +1,7 @@
 
-<table> <tr> <th> expression </th> <th> result </th> </tr>
+<table> <tr><th> preamble </th> <th> expression </th> <th> result </th> </tr>
 <tr>
+<td> how about ... </td>
 <td>
 
 ```c++
