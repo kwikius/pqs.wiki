@@ -1,4 +1,4 @@
-[Home](https://github.com/kwikius/pqs/wiki)
+[Home](https://github.com/kwikius/pqs/wiki) | [Concepts](https://github.com/kwikius/pqs/wiki/Concepts)
 
 ## `concept Quantity`
 
