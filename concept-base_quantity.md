@@ -8,17 +8,26 @@ A phenomena considered fundamental within the measurement_universe.
 | T    | base_quantity |
 | Ta   | base_quantity | |
 | Tb   | base_quantity | |
+| Id   | base_quantity_id | |
 
 ## Requires
 
 | concept | notes |
 |---|---|
 | identity_meta_function\<T> | |
-| meta_totally_ordered\<Ta,Tb> |  |
 
 | static_constant | result | |
 |---|---|---|
 | is_base_quantity\<T> | true  |
+
+| type_function | result | notes | 
+|----------------| --------|  --- | 
+|  get_base_quantity_id\< _**T**_ >    | _Id_  |  return the universally unique base quantity id for the base_quantity|
+
+## Provides
+| concept | notes |
+|---|---|
+| meta_totally_ordered\<Ta,Tb> | uses its base_quantity_id to provide the sort order |
 
 ## References
 
