@@ -4,12 +4,10 @@
 * [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
 * [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension)
 * [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
-* conversion_factor
 * [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)
 * [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)
 * [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id)
-* base_unit
-* fundamental_unit
+* [base_unit](https://github.com/kwikius/pqs/wiki/concept-base_unit)
 * [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)
 * [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe)
 * [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)
