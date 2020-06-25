@@ -6,7 +6,8 @@ a base_quantity raised to some rational power
 | type | model of | notes |
 |---|---|---|
 | E | base_quantity_exponent | |
-| E1, E2, E3, E4, E5 , E6, E7| base_quantity_exponent | | 
+| E1, E2| base_quantity_exponent | | 
+| Eres | base_quantity exponent | local result |
 | B | base_quantity | |
 | R | rational | |
 | D | dimension |
@@ -40,10 +41,9 @@ a base_quantity raised to some rational power
 
 | type_expression |requires | result | notes |
 |---|---|---| --- | 
-| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true  )|(get_exponent\<E1>{} + get_exponent\<E2>{} == ratio\<0>{}) ? dimensionless :  E3 | adds the exponents of E1 and E2 |
-
-| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true && (get_exponent\<E1>{} - get_exponent\<E2>{} != ratio\<0>{} )| E4 | subtracts the exponents of E1 and E2 |
-| binary_op\< E, to_power, R > | R{} != ratio\<0>{}  | E5 | multiplies the exponent of E by R |
+| binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>{};<br/>let rb = get_exponent\<E2>{};<br/> ((ra + rb) == ratio\<0>{})<br/> ? dimensionless<br/> :  Eres | adds the exponents of E1 and E2 |
+| binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | let ra = get_exponent\<E1>\{};<br/> let rb = get_exponent\<E2>{};<br/> ((ra - rb) == ratio\<0>{})<br/> ? dimensionless<br/> : Eres | subtracts the exponents of E1 and E2 |
+| binary_op\< E, to_power, R > |  | let r = get_exponent\<E>{};<br/> (r == ratio\<0>{})<br/>? dimensionless <br/> : Eres | multiplies the exponent of E by R |
 
 | expression | result | notes |
 |---|---|---|
