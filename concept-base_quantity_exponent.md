@@ -6,10 +6,16 @@ a base_quantity raised to some rational power
 | type | model of | notes |
 |---|---|---|
 | E | base_quantity_exponent | |
-| E1, E2 ,E3, E4 , E5 | base_quantity_exponent | | 
+| E1, E2, E3, E4, E5 , E6, E7| base_quantity_exponent | | 
 | B | base_quantity | |
 | R | rational | |
+| D | dimension |
 
+| value | type | notes |
+|---|---|---|
+| e1 | E1 | |
+| e2 | E2 | |
+| e3 | E3 | |
 
 ## Requires
 
@@ -23,6 +29,11 @@ a base_quantity raised to some rational power
 | get_exponent\<E>     | R | R is the exponent of E |
 
 ## Provides
+
+| concept | notes |
+|---|---|
+| dimension<E> | a base_quantity_exponent is also a model of diemnsion |
+
 |static_constant | value | notes |
 |---|---|---|
 | of_same_base_quantity\< E1, E2 > | true if E1,E2 have same base quantity else false | |
@@ -32,3 +43,7 @@ a base_quantity raised to some rational power
 | binary_op\< E1, times, E2 > | of_same_base_quantity\<E1,E2> == true | E3 | adds the exponents of E1 and E2 |
 | binary_op\< E1, divides, E2 > | of_same_base_quantity\<E1,E2> == true | E4 | subtracts the exponents of E1 and E2 |
 | binary_op\< E, to_power, R > |  | E5 | multiplies the exponent of E by R |
+
+| expression | result | notes |
+|---|---|---|
+| 
