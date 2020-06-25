@@ -27,7 +27,7 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 | expression| value | notes|
 |---|---|--|
 | base_quantity\<get_dimension\< T > > | true | |
-| using c = get_conversion_factor\< T >;<br/> static_assert(c{}() == 1); | |
+| using c = get_conversion_factor\< T >;<br/> c::exponent::type{} == ratio<0>{};<br/> c::multiplier{} == ratio<1>{}; | |
 
 
 
