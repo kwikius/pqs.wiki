@@ -8,7 +8,7 @@ A 'constexpr all the things' instantiable dimensionless_quantity representing a 
 template <typename Multiplier, typename Exponent>
 struct conversion_factor;
 
-template <int Mn,int MD, int En, int Ed>
+template <int Mn,int Md, int En, int Ed>
 struct conversion_factor<std::ratio<Mn,Md>,unit_exp<En,Ed> > {
    using multiplier = typename std::ratio<Mn,Md>::type;
    using exponent = typename std::ratio<En, Ed>::type;
