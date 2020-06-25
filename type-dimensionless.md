@@ -1,5 +1,5 @@
 ## Description
-An instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
+A 'constexpr all the things' instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
 https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
 ## Header 
