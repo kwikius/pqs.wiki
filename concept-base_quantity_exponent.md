@@ -4,7 +4,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 ## Description
-a base_quantity raised to a non-zero rational power
+a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) raised to a non-zero rational power
 
 ## Notation
 
