@@ -13,7 +13,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 ### Notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
-| **_Q_**    | quantity | |
+| **_Q_**    | _**quantity**_ | |
 | _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 
