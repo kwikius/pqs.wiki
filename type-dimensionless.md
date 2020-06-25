@@ -10,9 +10,9 @@ https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.h
 
 | value | type | notes |
 |---|---|---|
-| a     | dimensionless | |
-| b     | dimensionless | |
-| r     | dimensionless | |
+| a     | dimensionless | constexpr |
+| b     | dimensionless | constexpr |
+| r     | dimensionless | constexpr |
 | n     | integral_constant | |
 | d     | integral constant | |
 
@@ -23,14 +23,14 @@ https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.h
 
 | function | result | notes |
 |---|---|---|
-| pqs::dimensionless x; | | constructor |
-| pqs::dimensionless y = x; | | copy ctor |
-| pqs::dimensionless z;<br/>  z= x; | | assignment|
-| a * b | r | |
-| a / b | r | |
-| pow\<n>(a) | r | |
-| pow\<n,d>(a) | r | |
-| a == b | true | |
-| a != b | false | |
+| pqs::dimensionless x; | | constexpr constructor |
+| pqs::dimensionless y = x; | | constexpr copy ctor |
+| pqs::dimensionless z;<br/>  z= x; | | constexpr assignment|
+| a * b | r |constexpr |
+| a / b | r |constexpr |
+| pow\<n>(a) | r |constexpr |
+| pow\<n,d>(a) | r |constexpr |
+| a == b | true | constexpr|
+| a != b | false | constexpr|
 
 
