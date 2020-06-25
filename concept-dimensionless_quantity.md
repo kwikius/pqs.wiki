@@ -15,6 +15,11 @@ a type with a numeric value, existing in a dimensionless space.
 
 
 ## Requires 
+
+| concept | notes
+| --- | --- |
+| scalar< _**N**_ >  | |
+
 | function  | result | notes
 |---|---|---|
 | n1 × n2 | nres | |
