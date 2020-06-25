@@ -1,5 +1,6 @@
 ## Description
-a type with a numeric value, existing in a dimensionless space.
+a type with a numeric value, existing in a dimensionless space.<br/>
+https://en.wikipedia.org/wiki/Dimensionless_quantity
 
 ## Notation
 
