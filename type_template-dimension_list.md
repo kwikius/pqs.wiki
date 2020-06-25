@@ -8,3 +8,14 @@ A list of base_quantity_exponents.
 
 ## Header file
 [#include \<pqs/type_templates/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/dimension_list.hpp)
+
+| type | instance of | notes |
+|---|---|---|
+| dlist | dimension_list<base_quantity_exponent...> | |
+
+## Provides
+
+| concept | notes |
+|---|---|---|
+| dimension<dlist> | |
+ 
