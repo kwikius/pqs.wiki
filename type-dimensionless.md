@@ -6,3 +6,26 @@ https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
 https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.hpp
 
+## Notation
+
+| value | type | notes |
+|---|---|---|
+| a     | dimensionless | |
+| b     | dimensionless | |
+| r     | dimensionless | |
+| n     | integral_constant | |
+| d     | integral constant | |
+
+
+| function | result | notes |
+|---|---|---|
+| pqs::dimensionless x; | | constructor |
+| pqs::dimensionless y = x; | | copy ctor |
+| pqs::dimensionless z;<br/>  z= x; | | assignment|
+| a * b | r | |
+| a / b | r | |
+| pow<n,d>(a) | r | |
+| a == b | true | |
+| a != b | false | |
+
+
