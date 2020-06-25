@@ -20,6 +20,10 @@ A phenomena considered fundamental within the measurement_universe.
 |---|---|---|
 | is_base_quantity\<T> | true  |
 
+## References
+
+https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
+
 
 
 
