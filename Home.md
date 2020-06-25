@@ -1,4 +1,8 @@
 
+ | Home |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 Welcome to PQS , C++ library for modelling physical quantities. 
 
