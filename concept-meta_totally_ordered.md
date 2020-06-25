@@ -1,5 +1,6 @@
 ## Description
-allows compile time sorting
+a type that allows compile time sorting <br/>
+https://en.wikipedia.org/wiki/Total_order
 
 ## Notation
 
