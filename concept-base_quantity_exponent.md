@@ -15,7 +15,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 | Eres | base_quantity exponent | local result |
 | B | base_quantity | |
 | R | rational | |
-| D | dimension |
+| D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) |
 
 | value | type | notes |
 |---|---|---|
