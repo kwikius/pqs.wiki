@@ -4,7 +4,8 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 ## description
-a type used to uniquely identify a base_quantity in the measurement universe.
+a type used to uniquely identify a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) in the 
+[measurement universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).
 
 ## Notation
 | type | model of | notes |
