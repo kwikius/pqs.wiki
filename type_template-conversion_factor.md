@@ -17,24 +17,24 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
 #Notation
-| value  | type  | notes |
+| value pattern | type  | notes |
 |---|---|---|
-| Mn | integral_constant | |
-| Md | integral_constant | |
-| En | integral_constant |  |
-| Ed | integral_constant |
+| mn[x] | integral_constant | |
+| md[x] | integral_constant | |
+| en[x] | integral_constant |  |
+| ed[x] | integral_constant |
 
-| generalised typename | type | notes |
+| typename pattern | type | notes |
 |---|---|---|
-| M[x] | std::ratio<Mn[x],Md[x]> | generalised multiplier |
-| E[x] | pow10<En[x],Ed[x]>   | generalised exponent |
+| M[x] | std::ratio<mn[x],md[x]> | generalised multiplier |
+| E[x] | pow10<en[x],ed[x]>   | generalised exponent |
 
 
 | typename |  type | notes |
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
-| CFin   | conversion_factor<Min, Ein> | |
-| CFout   | conversion_factor<Mout, Eout> | std::ratio_less<Mxout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mxout,std::ratio<1> > == true |
+| CFin   | conversion_factor<mnin, edin> | |
+| CFout   | conversion_factor<mnout, edout> | std::ratio_less<Mout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mout,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
