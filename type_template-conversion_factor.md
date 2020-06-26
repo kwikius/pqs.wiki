@@ -33,7 +33,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 |---|---|---|
 | M[x] | std::ratio<mn[x],md[x]> | multiplier pattern|
 | E[x] | pow10<en[x],ed[x]>   | exponent pattern |
-| CF[x] | conversion_factor<M[x],E[x> > |  conversion factor pattern |
+| CF[x] | conversion_factor<M[x],E[x]> > |  conversion factor pattern |
 
 
 | typename |  type | notes |
