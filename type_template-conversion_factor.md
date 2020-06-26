@@ -44,8 +44,8 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 
 | type_expression | result | notes |
 |---|---|---|
-| CF::multiplier | std::ratio\< mn , md> |
-| CF::exponent   | std::ratio\< en , ed > |
+| CF::multiplier | [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\< mn , md> |
+| CF::exponent   | [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\< en , ed > |
 | normalise\< CFi >  | CFo | Cfo is the [normalised version of CFi](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor#normal-form) |
 
 | value | type |
