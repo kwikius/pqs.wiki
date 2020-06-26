@@ -8,12 +8,14 @@
 ## type_template conversion_factor
 
 ## Description
-A 'constexpr all the things' instantiable compile-time numeric constant represented as a rational number raised to a rational Base10 exponent. Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
+A 'constexpr all the things' instantiable compile-time numeric constant represented as a rational number n raised to a rational Base10 exponent e.<br/>let v be the conversion factors value<br/> `v =  n * 10 ^ e `.
+
+Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
 
 The exponent may be any rational power of 10.
 
 ### normal form
-In normal form the rational number evaluates to a number n , where n \<= 1 and n \< 10. 
+In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. 
 
 ## Header 
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
