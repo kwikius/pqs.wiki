@@ -41,14 +41,14 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | typename |  type | notes |
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
-| CFin   | conversion_factor<min, ein> | |
-| CFout   | conversion_factor<mout, eout> | std::ratio_less<Mout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mout,std::ratio<1> > == true |
+| CFi   | conversion_factor<mi, ei> | |
+| CFo   | conversion_factor<mo, eo> | std::ratio_less<mo,std::ratio<10> > == true<br/>std::ratio_greater_equal<mo,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
 | CF::multiplier | std::ratio\< mn , md> |
 | CF::exponent   | std::ratio\< en , ed > |
-| normalise\< CFin >  | CFout | Cfout is normalised version of CFin |
+| normalise\< CF >  | CFo | Cfo is normalised version of CFin |
 
 | value | type |
 |---|---|
