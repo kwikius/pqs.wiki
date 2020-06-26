@@ -24,17 +24,17 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 | En | integral_constant |  |
 | Ed | integral_constant |
 
-| type name | type | notes |
+| generalised typename | type | notes |
 |---|---|---|
 | M[x] | std::ratio<Mn[x],Md[x]> | generalised multiplier |
 | E[x] | pow10<En[x],Ed[x]>   | generalised exponent |
 
-## Type signature
-| name |  type | notes |
+
+| typename |  type | notes |
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
-| CFin   | conversion_factor<Mxin, Exin> | |
-| CFout   | conversion_factor<Mxout, Exout> | std::ratio_less<Mxout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mxout,std::ratio<1> > == true |
+| CFin   | conversion_factor<Min, Ein> | |
+| CFout   | conversion_factor<Mout, Eout> | std::ratio_less<Mxout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mxout,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
