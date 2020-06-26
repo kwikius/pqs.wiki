@@ -32,12 +32,12 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 
 | expression | requires | result type | notes |
 |---|---|---|---|
-| d1 * d2  |  d1 != dimensionless{} / d2 | dres | constexpr |
-| d1 * d2  |  d1 == dimensionless{} / d2 | dimensionless |  constexpr|
+| d1 * d2  |  d1 != [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d2 | dres | constexpr |
+| d1 * d2  |  d1 == [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d2 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) |  constexpr|
 | d1 / d2  |  d1 !=  d2 | dres | constexpr |
 | d1 / d2  |  d1 ==  d2 | dimensionless | constexpr |
-| d * dimensionless{}  |  | d | constexpr|
-| d / dimensionless{}  |  | d | constexpr |
-| dimensionless{} * d   |  | d | constexpr |
-| dimensionless{} / d   |  | dres | dres is inverse dimension of d, constexpr |
+| d * [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){}  |  | d | constexpr|
+| d / [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){}  |  | d | constexpr |
+| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} * d   |  | d | constexpr |
+| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d   |  | dres | dres is inverse dimension of d, constexpr |
 
