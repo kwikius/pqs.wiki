@@ -40,8 +40,8 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | typename |  type | notes |
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
-| CFin   | conversion_factor<mnin, edin> | |
-| CFout   | conversion_factor<mnout, edout> | std::ratio_less<Mout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mout,std::ratio<1> > == true |
+| CFin   | conversion_factor<min, ein> | |
+| CFout   | conversion_factor<mout, eout> | std::ratio_less<Mout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mout,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
