@@ -6,7 +6,8 @@
 ## concept unit
 
 ## Description
-consists of a measurement_system, a dimension and a conversion_factor.
+consists of a measurement_system, a dimension and a conversion_factor.<br/>
+https://en.wikipedia.org/wiki/Unit_of_measurement
 
 ## Notation
 
