@@ -40,7 +40,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
 | CFi   | conversion_factor<Mi, Ei> | |
-| CFo   | conversion_factor<Mo, Eo> | std::ratio_less<Mo,[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)<10> > == true<br/>std::ratio_greater_equal<Mo,[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)<1> > == true |
+| CFo   | conversion_factor<Mo, Eo> | [std::ratio_less](https://en.cppreference.com/w/cpp/numeric/ratio/ratio_less)\<Mo,[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)<10> > == true<br/>[std::ratio_greater_equal](https://en.cppreference.com/w/cpp/numeric/ratio/ratio_greater_equal)\<Mo,[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
