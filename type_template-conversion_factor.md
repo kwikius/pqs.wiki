@@ -26,16 +26,20 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 
 | type name | type | notes |
 |---|---|---|
-| Mn | std::ratio<Mn,Md> | generalised multiplier |
-| En   | pow10<En,Ed>   | generalised exponent |
+| M[x] | std::ratio<Mn[x],Md[x]> | generalised multiplier |
+| E[x ]  | pow10<En[x],Ed[x]>   | generalised exponent |
 
 ## Type signature
 | name |  type | notes |
 |---|---|---|
-| CFn   | conversion_factor<Mn, En> | |
+| CF   | conversion_factor<M, E> | |
+| CFin   | conversion_factor<Mxin, Exin> | |
+| CFout   | conversion_factor<Mxout, Exout> | |
 
 | type_expression | result | notes |
 |---|---|---|
-| normalise\< CFin >  | CFout | Cfout is normalised conversion factor with same numeric value as CFin |
+| CF::multiplier | std::ratio\< Mn , Md> |
+| CF::exponent   | std::ratio\< En , Ed > |
+| normalise\< CFin >  | CFout | Cfout is normalised version of CFin |
 
 
