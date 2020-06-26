@@ -39,8 +39,8 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | typename |  type | notes |
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
-| CFi   | conversion_factor<mi, ei> | |
-| CFo   | conversion_factor<mo, eo> | std::ratio_less<mo,std::ratio<10> > == true<br/>std::ratio_greater_equal<mo,std::ratio<1> > == true |
+| CFi   | conversion_factor<Mi, Ei> | |
+| CFo   | conversion_factor<Mo, Eo> | std::ratio_less<Mo,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mo,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
