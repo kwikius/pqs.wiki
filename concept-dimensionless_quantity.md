@@ -5,6 +5,7 @@
 
 ## Description
 a type with a numeric value, existing in a dimensionless space.<br/>
+The c++ inbuilt arithmetic types are models of dimensionless_quantity.<br/>
 https://en.wikipedia.org/wiki/Dimensionless_quantity
 
 ## Notation
