@@ -13,12 +13,12 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 | typename | model_of | notes |
 |---|---|---|
-|  qB  | base_quantity | |
+| Qb  | base_quantity | |
 | S  | measurement_system | |
 
-| type_name | type_template | notes |
+| type | type_template | notes |
 |---|---|---|
-| T | base_unit\< Qb , S> | |
+| T | base_unit\< Qb , S > | |
 
 
 
