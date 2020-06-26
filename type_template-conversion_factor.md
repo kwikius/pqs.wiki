@@ -42,4 +42,14 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 | CF::exponent   | std::ratio\< En , Ed > |
 | normalise\< CFin >  | CFout | Cfout is normalised version of CFin |
 
+| value | type |
+|---|---|
+| rI | integer type|
+| rF  | floating point type |
+
+| expression |requires | result |
+|---|---|---|
+| evaluate\< CF >() | CF can be evaluated to an integer without loss of precision | rI |
+| evaluate\< CF >() | CF cannot be evaluated to an integer without loss of precision | rF |
+
 
