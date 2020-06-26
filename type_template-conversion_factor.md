@@ -33,8 +33,9 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 
 | typename pattern | type | notes |
 |---|---|---|
-| M[x] | std::ratio<mn[x],md[x]> | generalised multiplier |
-| E[x] | pow10<en[x],ed[x]>   | generalised exponent |
+| M[x] | std::ratio<mn[x],md[x]> | multiplier pattern|
+| E[x] | pow10<en[x],ed[x]>   | exponent pattern |
+| CF[x] | conversion_factor<M[x],E[x> > |  conversion factor pattern |
 
 
 | typename |  type | notes |
