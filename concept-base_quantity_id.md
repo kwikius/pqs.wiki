@@ -4,7 +4,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 ## description
-A compile time ID used tp uniquely identifiy a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) in the 
+A compile time ID that uniquely identifies a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) in the 
 [measurement universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).
 
 ## Notation
