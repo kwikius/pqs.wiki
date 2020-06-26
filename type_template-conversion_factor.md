@@ -48,7 +48,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 |---|---|---|
 | CF::multiplier | std::ratio\< mn , md> |
 | CF::exponent   | std::ratio\< en , ed > |
-| normalise\< CF >  | CFo | Cfo is normalised version of CFin |
+| normalise\< CFi >  | CFo | Cfo is a normalised version of CFi |
 
 | value | type |
 |---|---|
