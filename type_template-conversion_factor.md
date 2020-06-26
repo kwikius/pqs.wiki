@@ -27,7 +27,7 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 | type name | type | notes |
 |---|---|---|
 | M[x] | std::ratio<Mn[x],Md[x]> | generalised multiplier |
-| E[x ]  | pow10<En[x],Ed[x]>   | generalised exponent |
+| E[x] | pow10<En[x],Ed[x]>   | generalised exponent |
 
 ## Type signature
 | name |  type | notes |
