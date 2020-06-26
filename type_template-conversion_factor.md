@@ -38,18 +38,18 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 
 | type_expression | result | notes |
 |---|---|---|
-| CF::multiplier | std::ratio\< Mn , Md> |
-| CF::exponent   | std::ratio\< En , Ed > |
+| CF::multiplier | std::ratio\< mn , md> |
+| CF::exponent   | std::ratio\< en , ed > |
 | normalise\< CFin >  | CFout | Cfout is normalised version of CFin |
 
 | value | type |
 |---|---|
-| rI | integer type|
-| rF  | floating point type |
+| ri | integer type|
+| rf  | floating point type |
 
 | expression |requires | result |
 |---|---|---|
-| evaluate\< CF >() | CF can be evaluated to an integer without loss of precision | rI |
-| evaluate\< CF >() | CF cannot be evaluated to an integer without loss of precision | rF |
+| evaluate\< CF >() | CF can be evaluated to an integer without loss of precision | ri |
+| evaluate\< CF >() | CF cannot be evaluated to an integer without loss of precision | rf |
 
 
