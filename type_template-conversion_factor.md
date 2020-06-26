@@ -34,7 +34,7 @@ In normal form the rational number evaluates to a real number \<= 1 and  \< 10. 
 |---|---|---|
 | CF   | conversion_factor<M, E> | |
 | CFin   | conversion_factor<Mxin, Exin> | |
-| CFout   | conversion_factor<Mxout, Exout> | |
+| CFout   | conversion_factor<Mxout, Exout> | std::ratio_less<Mxout,std::ratio<10> > == true<br/>std::ratio_greater_equal<Mxout,std::ratio<1> > == true |
 
 | type_expression | result | notes |
 |---|---|---|
