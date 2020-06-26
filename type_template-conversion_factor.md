@@ -8,7 +8,10 @@
 ## type_template conversion_factor
 
 ## Description
-A 'constexpr all the things' instantiable compile-time numeric constant represented as a rational number n raised to a rational Base10 exponent e.<br/>let v be the conversion factors value<br/><br/>  `v =  n * 10 ^ e `
+A 'constexpr all the things' instantiable compile-time numeric constant.<br/> 
+The number is represented as a rational number n raised to a rational Base10 exponent e.<br/>
+let v be the conversion factors value.  
+`v =  n * 10 ^ e `
 
 Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
 
