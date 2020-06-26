@@ -16,7 +16,7 @@ Maths is exact, but this means that it is possible for the number to overflow. O
 The exponent may be any rational power of 10.
 
 ### normal form
-In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. 
+In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
 
 ## Header 
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
