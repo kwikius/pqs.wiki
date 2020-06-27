@@ -2,6 +2,7 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
 ## Description
 A 'constexpr all the things' instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
