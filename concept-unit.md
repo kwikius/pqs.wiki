@@ -15,7 +15,7 @@ https://en.wikipedia.org/wiki/International_System_of_Units
 | type | model of | notes |
 |---|---|---|
 | U | unit | |
-| M | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| S | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
@@ -23,6 +23,6 @@ https://en.wikipedia.org/wiki/International_System_of_Units
 
 |type_function | returns | notes |
 |---|---|---|
-| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | M  | the measurement system for U  |
+| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | S  | the measurement system for U  |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
 | get_conversion_factor\< U > | C | the conversion factor for U |
