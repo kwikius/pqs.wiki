@@ -14,8 +14,8 @@ return the unit of a model of quantity
 
 | type | model of | notes |
 |---|---|---|
-| Q | quantity | |
-| U | unit | |
+| Q | [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) | |
+| U | [unit](https://github.com/kwikius/pqs/wiki/concept-unit) | |
 
 | type expression| result | notes |
 |---|---|---|
