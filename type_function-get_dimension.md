@@ -11,9 +11,9 @@ returns the dimension attribute of an entity.
 
 | type | model of | notes |
 |---|---|---|
-| Q  | --- | type with a [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) attribute | |
+| Q  | unspecified | type with a [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) attribute | |
 | A | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity) | |
-| X | --- | type with no dimension attribute| |
+| X | unspecified | type with no dimension attribute| |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 
 | type_function | result |  notes |
