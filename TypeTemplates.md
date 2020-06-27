@@ -2,6 +2,7 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  TypeTemplates |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
 * [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 * [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
