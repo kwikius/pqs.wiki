@@ -5,7 +5,7 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
 
 ## Description
-Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_templates-conversion_factor) of an entity
+Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_templates-conversion_factor) attribute of an entity
 
 ## header
 [#include pqs/type_functions/get_conversion_factor.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_conversion_factor.hpp)
