@@ -1,0 +1,22 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
+
+## Description
+Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_templates-conversion_factor) of an entity
+
+## header
+[#include pqs/type_functions/get_conversion_factor.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_conversion_factor.hpp)
+
+## Notation
+
+| typename | model of | notes |
+|---|---|---|
+| C |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| T | unspecified | |
+
+| type_function | result | notes |
+|---|---|---|
+| get_conversion_factor\< T > | C |  |
