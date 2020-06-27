@@ -1,1 +1,1 @@
-* get_dimension
+* [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)
