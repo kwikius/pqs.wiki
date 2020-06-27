@@ -5,7 +5,7 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
 
 ## Description
-Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) of a model of [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity)
+Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) of an entity
 
 ## header
 [#include pqs/type_functions/get_measurement_system.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_measurement_system.hpp)
@@ -15,8 +15,8 @@ Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-meas
 | typename | model of | notes |
 |---|---|---|
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
-| Q | [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) | |
+| T | unspecified | |
 
 | type_function | result | notes |
 |---|---|---|
-| get_measurement_system\< Q > | S |  |
+| get_measurement_system\< T > | S |  |
