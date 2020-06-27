@@ -5,3 +5,4 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
 * [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)
+* [undefined](https://github.com/kwikius/pqs/wiki/type-undefined)
