@@ -1,0 +1,17 @@
+## Description
+returns the dimension attribute of a type
+
+## Notation
+
+| type | model of | notes |
+|---|---|---|
+| Q  | --- | type with a dimension attribute | |
+| A | dimensionless_quantity | |
+| X | --- | type with no dimension attribute| |
+| D | dimension | |
+
+| type_function | result |  notes |
+|---|---|---|
+| get_dimension\<Q> | D | 
+| get_dimension\<A> | dimensionless | |
+| get_dimension\<X>  | undefined | |
