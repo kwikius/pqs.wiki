@@ -27,6 +27,10 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 | --- | --- |
 | scalar< _**N**_ >  | |
 
+| type_function | result | notes |
+|---|---|---|
+| get_dimension<N> | dimensionless | |
+
 | function  | result | notes
 |---|---|---|
 | n1 × n2 | nres | |
