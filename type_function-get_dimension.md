@@ -19,5 +19,5 @@ returns the dimension attribute of a type, or dimensionless or undefined.
 | type_function | result |  notes |
 |---|---|---|
 | get_dimension\< Q > | D | 
-| get_dimension\< A > | dimensionless | |
+| get_dimension\< A > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 | get_dimension\< X >  | undefined | |
