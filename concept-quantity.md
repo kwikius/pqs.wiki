@@ -30,15 +30,15 @@ https://en.wikipedia.org/wiki/Physical_quantity
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
-|  get_unit_type\< _**Q**_ >    | _U_      |  |
+|  get_unit\< _**Q**_ >    | _U_      |  |
 |  get_numeric_type\< _**Q**_ > | _V_ |  |
 
 | static_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_quantity_type< **_Q_** > | bool | true | |
+| is_quantity< **_Q_** > | bool | true | |
 
 | function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( **_q_** ) | _v_ |  |
-| is_quantity( **_q_** ) | true |  |
+
 
