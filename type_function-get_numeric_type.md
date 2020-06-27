@@ -9,3 +9,14 @@ Return the numeric type of a model of [quantity](https://github.com/kwikius/pqs/
 
 ## header
 [#include pqs/type_functions/get_numeric_type.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_numeric_type.hpp)
+
+## Notation
+
+| typename | model of | notes |
+|---|---|---|
+| N |  [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity) | |
+| Q | [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) | |
+
+| type_function | result | notes |
+|---|---|---|
+| get_numeric_type\< Q > | N | 
