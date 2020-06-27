@@ -18,6 +18,6 @@ returns the dimension attribute of a type, or dimensionless or undefined.
 
 | type_function | result |  notes |
 |---|---|---|
-| get_dimension\<Q> | D | 
-| get_dimension\<A> | dimensionless | |
-| get_dimension\<X>  | undefined | |
+| get_dimension\< Q > | D | 
+| get_dimension\< A > | dimensionless | |
+| get_dimension\< X >  | undefined | |
