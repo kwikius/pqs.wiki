@@ -1,5 +1,5 @@
 ## Description
-returns the dimension attribute of a type
+returns the dimension attribute of a type, or dimensionless or undefined.
 
 ## Notation
 
