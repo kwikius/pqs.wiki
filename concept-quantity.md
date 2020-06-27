@@ -4,7 +4,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
  
 
-## `concept Quantity`
+## `concept quantity`
 
 ### Description
 A measurable quantity with a unit and a numeric_value.<br/>
