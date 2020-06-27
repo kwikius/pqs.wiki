@@ -5,7 +5,7 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
 
 ## Description
-returns the dimension attribute of a type, or dimensionless or undefined.
+returns the dimension attribute of an entity.
 
 ## Notation
 
