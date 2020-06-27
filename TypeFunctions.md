@@ -5,3 +5,4 @@
  TypeFunctions |
 
 * [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)
+* [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)
