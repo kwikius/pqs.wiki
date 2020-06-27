@@ -31,7 +31,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | type_function | result | notes | 
 |----------------| --------|  --- | 
 |  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< _**Q**_ >    | _U_      |  |
-|  get_numeric_type\< _**Q**_ > | _V_ |  |
+|  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< _**Q**_ > | _V_ |  |
 
 | static_constant  | type | value | notes |
 | --- | --- | --- | --- |
