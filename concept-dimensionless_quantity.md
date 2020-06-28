@@ -5,7 +5,7 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
 ## Description
-a type with a numeric value, existing in a dimensionless space.<br/>
+a type with a numeric value, existing in a dimensionless universe.<br/>
 The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types) are models of dimensionless_quantity.<br/>
 https://en.wikipedia.org/wiki/Dimensionless_quantity
 
