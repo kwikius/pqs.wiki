@@ -29,7 +29,7 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 
 | type_function | result | notes |
 |---|---|---|
-| get_dimension\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
+| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 
 | function  | result | notes
 |---|---|---|
