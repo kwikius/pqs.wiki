@@ -18,14 +18,14 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 |-------|-------|-------|
 | n1    | N     |  |
 | n2    | N     |  |
-| nres    | N     | local result  |
+| nres  | N     | local result  |
 
 
 ## Requires 
 
 | concept | notes
 | --- | --- |
-| scalar< _**N**_ >  | |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**N**_ >  | |
 
 | type_function | result | notes |
 |---|---|---|
