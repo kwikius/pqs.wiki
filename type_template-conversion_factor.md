@@ -48,14 +48,24 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | CF::exponent   | [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\< en , ed > |
 | normalise\< CFi >  | CFo | Cfo is the [normalised version of CFi](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor#normal-form) |
 
-| value | type |
-|---|---|
-| ri | integer type|
-| rf  | floating point type |
-
-| expression |requires | result |
+| value | type | notes |
 |---|---|---|
-| evaluate\< CF >() | CF can be evaluated to an integer without loss of precision | ri |
-| evaluate\< CF >() | CF cannot be evaluated to an integer without loss of precision | rf |
+| i | integer type| |
+| f  | floating point type | |
+| cf | conversion_factor | |
+| cfr | conversion_factor | local result|
+| r | std::ratio | |
+| e | pqs::exponent10 |  |
+
+| expression | result | requires | notes |
+|---|---|---|---|
+| r * cf |  cfr |  | the multiplier of cf is multiplied by r |
+| cf * r |   cfr |  | the multiplier of cf is multiplied by r |
+| r * e  |   cfr |  | the multiplier of cfr is r and the exponent is e |
+| e * r  |   cfr |  | the multiplier of cfr is r and the exponent is e |
+| cf * e  |   cfr |  |  exponent of cf in cfr is raised by e |
+| e  * cf |   cfr |  |  exponent of cf in cfr is raised by e |
+| evaluate\< CF >() | i | CF can be evaluated to an integer without loss of precision |  |
+| evaluate\< CF >() | f | CF cannot be evaluated to an integer without loss of precision | |
 
 
