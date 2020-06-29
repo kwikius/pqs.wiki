@@ -55,16 +55,16 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | cf | conversion_factor | |
 | cfr | conversion_factor | local result|
 | r | std::ratio | |
-| e | pqs::exponent10 |  |
+| e10 | pqs::exponent10 |  |
 
 | expression | result | requires | notes |
 |---|---|---|---|
 | r * cf |  cfr |  | the multiplier of cf is multiplied by r |
 | cf * r |   cfr |  | the multiplier of cf is multiplied by r |
-| r * e  |   cfr |  | the multiplier of cfr is r and the exponent is e |
-| e * r  |   cfr |  | the multiplier of cfr is r and the exponent is e |
-| cf * e  |   cfr |  |  exponent of cf in cfr is raised by e |
-| e  * cf |   cfr |  |  exponent of cf in cfr is raised by e |
+| r * e10  |   cfr |  | the multiplier of cfr is r and the exponent is e10 |
+| e10 * r  |   cfr |  | the multiplier of cfr is r and the exponent is e10 |
+| cf * e10  |   cfr |  |  exponent of cf in cfr is raised by e10 |
+| e10  * cf |   cfr |  |  exponent of cf in cfr is raised by e10 |
 | evaluate\< CF >() | i | CF can be evaluated to an integer<br/> without loss of precision |  |
 | evaluate\< CF >() | f | CF cannot be evaluated to an integer<br/> without loss of precision | |
 
