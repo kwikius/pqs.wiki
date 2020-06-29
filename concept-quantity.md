@@ -17,6 +17,8 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
+| D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
+| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
 | value | type | notes 
 |---- | ---- | --- |
@@ -48,8 +50,8 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | type_function | result | notes | 
 |----------------| --------|  --- | 
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | S | |
-| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
-| [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< U > | C | the conversion factor for U |
+| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
+| [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 
 
 
