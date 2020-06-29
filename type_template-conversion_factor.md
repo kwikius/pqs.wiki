@@ -65,7 +65,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | e * r  |   cfr |  | the multiplier of cfr is r and the exponent is e |
 | cf * e  |   cfr |  |  exponent of cf in cfr is raised by e |
 | e  * cf |   cfr |  |  exponent of cf in cfr is raised by e |
-| evaluate\< CF >() | i | CF can be evaluated to an integer without loss of precision |  |
-| evaluate\< CF >() | f | CF cannot be evaluated to an integer without loss of precision | |
+| evaluate\< CF >() | i | CF can be evaluated to an integer<br/> without loss of precision |  |
+| evaluate\< CF >() | f | CF cannot be evaluated to an integer<br/> without loss of precision | |
 
 
