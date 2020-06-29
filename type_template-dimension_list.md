@@ -41,4 +41,8 @@ A zero element dimension_list is replaced by dimensionless.
 | d1 * d2 | dimensionless | d1 == dimensionless/d2 | |
 | d1 / d2 | dr        | d1 != d2 | |
 | d1 / d2 | dimensionless        | d1 == d2 | |
-| 
+| e * d   | dr  |  | |
+| d * e   |  dr | | |
+| d / e   |  dr | | |
+| e / d    |  dr | | |
+
