@@ -9,13 +9,36 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
 ## Header file
 [#include \<pqs/type_templates/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/dimension_list.hpp)
 
+## Notes
+A single element dimension_list is replaced by its element.<br/>
+A zero element dimension_list is replaced by dimensionless.
+
 | typename | type | notes |
 |---|---|---|
 | dlist | dimension_list\< [base_quantity_exponent...](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
+
+| typename | model of | notes |
+|---|---|---|
+| Eb       | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
+
+| value | type | notes |
+|---|---|---|
+| d  | dlist | |
+| d1  | dlist | |
+| d2  | dlist | |
+| dr  | dlist | local result |
+| e   | Eb | |
 
 ## Provides
 
 | concept | notes |
 |---|---|
 | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< dlist > | |
- 
+
+| expression | result | requires | notes |
+|---|---|---|---|
+| d1 * d2 | dr       | d1 != dimensionless/d2 | |
+| d1 * d2 | dimensionless | d1 == dimensionless/d2 | |
+| d1 / d2 | dr        | d1 != d2 | |
+| d1 / d2 | dimensionless        | d1 == d2 | |
+| 
