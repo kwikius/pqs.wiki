@@ -2,7 +2,7 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
 ## type_template conversion_factor
 
