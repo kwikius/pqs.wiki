@@ -11,7 +11,7 @@
 
 ## Description
 A 'constexpr all the things' instantiable compile-time numeric constant.<br/> 
-The number is represented as a rational number n raised to a rational Base10 exponent e.<br/>
+The number is represented as a rational number n raised to a rational base10 exponent e.<br/>
 let v be the conversion factors value.  
 `v =  n * 10 ^ e `
 
