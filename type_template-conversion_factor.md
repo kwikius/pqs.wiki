@@ -18,6 +18,8 @@ Maths is exact, but this means that it is possible for the number to overflow. O
 
 The exponent may be any rational power of 10.
 
+conversion factors can be composed from other conversion factors using operations on them and their exponents and multipliers
+
 ### normal form
 In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
 
