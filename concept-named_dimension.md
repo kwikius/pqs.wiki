@@ -4,6 +4,6 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 ## Description
-A dimension with a descriptive name
+A [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) with a descriptive name
 
 ## Requires
