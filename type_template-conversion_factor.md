@@ -14,11 +14,11 @@ The number is represented as a rational number n raised to a rational Base10 exp
 let v be the conversion factors value.  
 `v =  n * 10 ^ e `
 
+conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
+
 Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
 
 The exponent may be any rational power of 10.
-
-conversion factors can be composed from other conversion factors using operations on them and their exponents and multipliers
 
 ### normal form
 In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
