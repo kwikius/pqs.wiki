@@ -16,6 +16,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | **_Q_**    | _**quantity**_ | |
 | _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
+| S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 
 | value | type | notes 
 |---- | ---- | --- |
@@ -33,6 +34,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 |  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< _**Q**_ >    | _U_      |  |
 |  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< _**Q**_ > | _V_ |  |
 
+
 | static_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
@@ -40,5 +42,12 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( **_q_** ) | _v_ |  |
+
+## Provides
+
+| type_function | result | notes | 
+|----------------| --------|  --- | 
+| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | S | |
+
 
 
