@@ -45,4 +45,9 @@ A zero element dimension_list is replaced by dimensionless.
 | d * e   |  dr | | |
 | d / e   |  dr | | |
 | e / d    |  dr | | |
+| d * dimensionless | d | | |
+| dimensionless * d | d | | |
+| d / dimensionless | d | | |
+| dimensionless / d | dr | | inverse of d |
+
 
