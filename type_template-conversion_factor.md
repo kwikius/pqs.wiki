@@ -63,10 +63,16 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 |---|---|---|---|
 | r * cf |  cfr |  | the multiplier of cf is multiplied by r |
 | cf * r |   cfr |  | the multiplier of cf is multiplied by r |
+| cf / r |  cfr  |  | the multiplier of cf is multiplied by r |
+| r / cf |  cfr  |  | multiplier of cfr is r / multiplier of cf,<br/> exponent is negation of expont in cf|
 | r * e10  |   cfr |  | the multiplier of cfr is r and the exponent is e10 |
 | e10 * r  |   cfr |  | the multiplier of cfr is r and the exponent is e10 |
+| r / e10  |   cfr |  | the multiplier of cfr is r and the exponent is e10 |
+| e10 / r  |   cfr |  | the multiplier of cfr is 1/r and the exponent is e10 |
 | cf * e10  |   cfr |  |  exponent of cf in cfr is raised by e10 |
 | e10  * cf |   cfr |  |  exponent of cf in cfr is raised by e10 |
+| cf / e10  |   cfr |  |  exponent of cf in cfr is raised by e10 |
+| e10  / cf |   cfr |  |  cfx --> 1/cf and then raised by e10 |
 | evaluate\< CF >() | i | CF can be evaluated to an integer<br/> without loss of precision |  |
 | evaluate\< CF >() | f | CF cannot be evaluated to an integer<br/> without loss of precision | |
 
