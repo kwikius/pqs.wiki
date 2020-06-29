@@ -22,8 +22,8 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 | e1 | E1 | |
 | e2 | E2 | |
 | eres | Eres | |
-| n  | integral_constant | |
-| d  | integral_constant | |
+| n  | int | |
+| d  | int | |
 
 ## Requires
 
