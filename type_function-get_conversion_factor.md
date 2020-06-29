@@ -14,7 +14,7 @@ Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template
 
 | typename | model of | notes |
 |---|---|---|
-| C |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| C |  [conversion_factor](https://github.com/kwikius/pqs/wiki/type_templates-conversion_factor) | |
 | T | unspecified | |
 
 | type_function | result | notes |
