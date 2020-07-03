@@ -17,7 +17,7 @@ https://en.wikipedia.org/wiki/System_of_measurement
 
 ## Requires
 
-| expression | result | notes |
-|---|---|---|
-| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< S > | true | |
+| concept | notes |
+|---|---|
+| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< S > | |
 
