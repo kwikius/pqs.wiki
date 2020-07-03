@@ -27,10 +27,10 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 ### Notation
 | value pattern | type  | notes |
 |---|---|---|
-| mn[x] | integral_constant | |
-| md[x] | integral_constant | |
-| en[x] | integral_constant |  |
-| ed[x] | integral_constant |
+| mn[x] | [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer) | |
+| md[x] | [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer) | |
+| en[x] | [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer) |  |
+| ed[x] | [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer) |
 
 | typename pattern | type | notes |
 |---|---|---|
