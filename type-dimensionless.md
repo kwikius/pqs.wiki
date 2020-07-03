@@ -19,8 +19,8 @@ https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 | a     | dimensionless | constexpr |
 | b     | dimensionless | constexpr |
 | r     | dimensionless | constexpr |
-| n     | integral_constant | |
-| d     | integral constant | |
+| n     | std::intmax_t | |
+| d     | std::intmax_t | |
 
 | type_function | result | |
 |---|---|---|
