@@ -62,19 +62,19 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 
 | expression | result | requires | notes |
 |---|---|---|---|
-| r * cf |  cfr |  | cf  multiplied by r and normalised |
-| cf * r |   cfr |  | cf multiplied by r and normalised|
-| cf / r |  cfr  |  | cf divided by r and normalised |
-| r / cf |  cfr  |  | r divided by cf and normalised|
+| r * cf |  cfr |  | cf  multiplied by r , normalised |
+| cf * r |   cfr |  | cf multiplied by r , normalised|
+| cf / r |  cfr  |  | cf divided by r , normalised |
+| r / cf |  cfr  |  | r divided by cf , normalised|
 | r * e10  |   cfr |  | multiplier is r , exponent is e10 and normalised |
-| e10 * r  |   cfr |  | multiplier is r , exponent is e10 and normalised |
-| r / e10  |   cfr |  | multiplier is r , exponent is -e10 and normalised|
-| e10 / r  |   cfr |  | the multiplier of cfr is 1/r and the exponent is e10 |
-| cf * e10  |   cfr |  |  exponent of cf in cfr raised by e10 and normalised|
-| e10  * cf |   cfr |  |  exponent of cf in cfr  raised by e10 and normalised |
-| cf / e10  |   cfr |  |  exponent of cf in cfr is lowered by e10 and normalised |
-| e10  / cf |   cfr |  |  cfx --> 1/cf and then raised by e10 and normalised |
-| evaluate\< CF >() | i | CF can be evaluated to an integer<br/> without loss of precision |  |
-| evaluate\< CF >() | f | CF cannot be evaluated to an integer<br/> without loss of precision | |
+| e10 * r  |   cfr |  | multiplier is r , exponent is e10, normalised |
+| r / e10  |   cfr |  | multiplier is r , exponent is -e10, normalised|
+| e10 / r  |   cfr |  | multiplier is 1/r and exponent is e10 ,normalised |
+| cf * e10  |   cfr |  |  exponent of cf raised by e10, normalised|
+| e10  * cf |   cfr |  |  exponent of cf  raised by e10, normalised |
+| cf / e10  |   cfr |  |  exponent of cf  lowered by e10, normalised |
+| e10  / cf |   cfr |  |  cfx --> 1/cf raised by e10, normalised |
+| evaluate\< CF >() | i | CF can be evaluated to integer<br/> precisely|  |
+| evaluate\< CF >() | f | CF cannot be evaluated to integer<br/> precisely | |
 
 
