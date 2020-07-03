@@ -66,7 +66,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | cf * r |   cfr |  | cf multiplied by r , normalised|
 | cf / r |  cfr  |  | cf divided by r , normalised |
 | r / cf |  cfr  |  | r divided by cf , normalised|
-| r * e10  |   cfr |  | multiplier is r , exponent is e10 and normalised |
+| r * e10  |   cfr |  | multiplier is r , exponent is e10, normalised |
 | e10 * r  |   cfr |  | multiplier is r , exponent is e10, normalised |
 | r / e10  |   cfr |  | multiplier is r , exponent is -e10, normalised|
 | e10 / r  |   cfr |  | multiplier is 1/r and exponent is e10 ,normalised |
