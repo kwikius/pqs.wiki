@@ -1,0 +1,33 @@
+## Description
+A string whose length is known at compile time and that can be used as a NTTP template parameter.
+
+## Acknowledgements
+Thanks to [Matuesz Pusz](https://github.com/mpusz) for the fixed string code
+
+## Notation
+
+| value | type | notes|
+|---|---|---|
+| N | std::size_t | |
+
+|typename | type | notes |
+|---|---|---|
+| CharT  |a character type | e.g ascii or unicode|
+| Cstr  | CharT[N + 1] | 
+| FixedString   | basic_fixed_string<CharT,N> | |
+
+| value | type | notes |
+|---|---|---|
+| cstr  | Cstr | |
+| ch      | CharT | |
+| str1 | FixedString | |
+| str2 | FixedString | |
+| str_r | FixedString | local result |
+
+| expression| result | notes|
+|---|---|---|
+|FixedString(cstr) |  | implicit constructor |
+|FixedString(ch) |  | implicit constructor |
+| str1 + str2 | str_r |
+
+
