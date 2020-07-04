@@ -7,3 +7,4 @@
 * [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 * [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
 * [base_unit](https://github.com/kwikius/pqs/wiki/type_template-base_unit)
+* [fixed_string](https://github.com/kwikius/pqs/wiki/type_template-fixed_string)
