@@ -1,5 +1,5 @@
 ## Description
-A string whose length is known at compile time and that can be used as a NTTP template parameter.
+A string whose length is known at compile time and that can be used as a [NTTP](https://wg21.link/P0732) .
 
 ## Acknowledgements
 Thanks to [Matuesz Pusz](https://github.com/mpusz) for the fixed string code
