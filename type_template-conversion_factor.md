@@ -10,8 +10,10 @@
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
 ## Description
-A 'constexpr all the things' instantiable compile-time numeric constant.<br/> 
+A 'constexpr all the things' instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
+quantity to the numeric value of the quantity expressed as base_unit_exponents.
 The number is represented as a rational number n raised to a rational base10 exponent e.<br/>
+
 let v be the conversion factors value.  
 `v =  n * 10 ^ e `
 
