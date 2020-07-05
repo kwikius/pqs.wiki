@@ -12,7 +12,7 @@ Thanks to [Matuesz Pusz](https://github.com/mpusz) for the fixed string code
 
 |typename | type | notes |
 |---|---|---|
-| CharT  |a character type | e.g ascii or unicode|
+| CharT  |a character type | e.g char or [wchar_t](http://www.cplusplus.com/reference/cwchar/wchar_t/)|
 | Cstr  | CharT[N + 1] | 
 | FixedString   | basic_fixed_string<CharT,N> | |
 
