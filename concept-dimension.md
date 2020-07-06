@@ -8,7 +8,7 @@
 
 A dimension is a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) , 
 a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list) or a 
-[custom_dimension](https://github.com/kwikius/pqs/wiki/type_concept-custom_dimension).
+[custom_dimension](https://github.com/kwikius/pqs/wiki/concept-custom_dimension).
 
 https://en.wikipedia.org/wiki/Dimensional_analysis<br/>
 https://en.wikipedia.org/wiki/Quantity_calculus
