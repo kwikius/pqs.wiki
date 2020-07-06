@@ -1,6 +1,6 @@
 ## Description
 A custom dimension is a C++ class derived from a model of dimension, which the implementation detects as a custom dimension.
-Custom dimensions are useful to distinguish dimensionally equivalent quantities that model different phenomena , such as torque and energy. The main practical use of a custom dimension is for output.
+Custom dimensions are mainly useful to create named_dimensions to distinguish dimensionally equivalent quantities that model different phenomena , such as torque and energy for custom output.
 
 ## Notation
 
