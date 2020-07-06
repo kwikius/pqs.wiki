@@ -7,7 +7,7 @@ Custom dimensions are useful to distinguish dimensionally equivalent quantities 
 | typename | model of | requires |  notes |
 |---|---|---|---|
 |  Dc       | custom_dimension  |  (!is_base_dimension_exp &&<br/> is_derived_from<base_dimension_exp>) \|\|<br/> (!is_dimension_list &&<br/> is_derived_from<dimension_list>)
-|  Ds | base_dimension_exponent \|\| <br/> dimension_list<base_dimension_exponent...>  |  Ds is a simple dimension dimensionally equivalent to Dc |
+|  Ds | base_dimension_exponent \|\| <br/> dimension_list<base_dimension_exponent...>  |   |
 
 ## Provides
 
@@ -17,4 +17,4 @@ Custom dimensions are useful to distinguish dimensionally equivalent quantities 
 
 |  type_function |  result | notes | 
 |---|---|---|
-| get_simple_dimension\<Dc> | Ds | |
+| get_simple_dimension\<Dc> | Ds | Ds is a simple dimension dimensionally equivalent to Dc |
