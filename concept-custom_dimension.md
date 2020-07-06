@@ -6,8 +6,8 @@ Custom dimensions are useful to distinguish dimensionally equivalent quantities 
 
 | typename | model of | requires |  notes |
 |---|---|---|---|
-|  Dc       | custom_dimension  |  (!is_base_dimension_exp &&<br/> is_derived_from<base_dimension_exp>) \|\|<br/> (!is_dimension_list &&<br/> is_derived_from<dimension_list>)
-|  Ds | base_dimension_exponent \|\| <br/> dimension_list<base_dimension_exponent...>  |   |
+|  Dc       | custom_dimension  |  (! is_base_quantity_exp &&<br/> is_derived_from<base_quantity_exponent>) \|\|<br/> (! is_dimension_list &&<br/> is_derived_from<dimension_list>)
+|  Ds | base_quantity_exponent \|\| <br/> dimension_list<base_quantity_exponent...>  |   |
 
 ## Provides
 
