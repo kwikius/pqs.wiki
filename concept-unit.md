@@ -6,13 +6,7 @@
 ## concept unit
 
 ## Description
-consists of a measurement_system, a dimension and a conversion_factor.<br/>
-
-## numeric relationship of conversion factor in a Unit
-
-Let U be a unit 
-if k is the numerical value of the U's conversion factor.
-let Ub be a base_unit of the same dimension 
+Consists of a measurement_system, a dimension and a conversion_factor.<br/>
 
 ## reference
 https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
