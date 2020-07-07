@@ -8,7 +8,7 @@
 
 ## signature
 ```
-conversion_factor<std::ratio<Nm,Dm>,exponent10<Ne,De> >
+pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 ```
 
 ### Header 
