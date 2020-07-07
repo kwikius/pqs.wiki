@@ -1,2 +1,2 @@
 ## Description. 
-A dimension that is either a base_quantity_exponent or a dimensionlist<base_quantity_exponent...>
+A [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) that is either a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) or a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
