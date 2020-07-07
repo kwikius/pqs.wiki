@@ -21,7 +21,7 @@ conversion factors can be easily composed from other conversion factors using ru
 
 Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
 
-The exponent and multiplier may be any rational power of 10 expressible by [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer)
+The exponent and multiplier may be any rational number expressible by [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer)
 
 ### normal form
 In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
