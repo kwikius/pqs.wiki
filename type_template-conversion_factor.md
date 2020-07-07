@@ -14,9 +14,8 @@ A 'constexpr all the things' instantiable compile-time numeric constant, which i
 quantity to the numeric value of the quantity expressed as base_unit_exponents.
 The number is represented as a rational number **_n_** raised to a rational base10 exponent **_e_**.<br/>
 
-let k be the conversion factors value, then \:
- 
-`k =  n * 10 ^ e `
+let _**k**_ be the conversion factors value, then \:
+k =  n * 10 <sup>e</sup> 
 
 conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
 
