@@ -4,13 +4,16 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
 
-## Description
-A 'constexpr all the things' instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
-https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
+## Signature
+``` pqs::dimensionless ```
 
 ## Header 
 
 [#include \<pqs/types/dimensionless.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.hpp)
+
+## Description
+An instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
+https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
 ## Notation
 
