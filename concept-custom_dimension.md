@@ -4,7 +4,7 @@ Custom dimensions are mainly useful to create named_dimensions to distinguish di
 
 ## Notation
 
-| typename | model of | requires |  notes |
+| typename | model of | implies |  notes |
 |---|---|---|---|
 |  Dc       | custom_dimension  |  (! is_base_quantity_exp &&<br/> is_derived_from<base_quantity_exponent>) \|\|<br/> (! is_dimension_list &&<br/> is_derived_from<dimension_list>)
 |  Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) |   |
