@@ -1,2 +1,2 @@
 ## Description
-A type safe wrapper over [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio) for expressing compile time base 10exponents in [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
+A type safe wrapper over [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio) for expressing compile time base 10 exponents in [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
