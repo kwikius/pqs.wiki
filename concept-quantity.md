@@ -61,25 +61,27 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 
 
 #### Relation of numeric value of quantities of same dimension\:
-Let _**Qb**_ be a quantity where `evaluate(get_conversion_factor<Qb>) == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate(get_conversion_factor<Qb>) != 1`  .
+Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
+Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate<get_conversion_factor<Qb> >() != 1`  .
 
 ```c++
-      using Qb = pqs::si::length::m<>;
-      using Q  = pqs::si::length::ft<>;
+   using namespace pqs;
 
-      static_assert( pqs::evaluate<pqs::get_conversion_factor<Qb> >() == 1 );
-      static_assert( pqs::evaluate<pqs::get_conversion_factor<Q> >() != 1 );
+   using Qb = si::length::m<>;
+   using Q  = si::length::ft<>;
 
-      constexpr pqs::dimensionless_quantity n = -12345.678;
-      
-      constexpr Q  q{n};
-      constexpr Qb qB = q;
+   static_assert( evaluate<get_conversion_factor<Qb> >() == 1 );
+   static_assert( evaluate<get_conversion_factor<Q> >() != 1 );
 
-      static_assert( 
-         get_numeric_value(qB) == 
-            get_numeric_value(q) * pqs::evaluate<pqs::get_conversion_factor<Q> >() 
-      );
+   constexpr dimensionless_quantity n = -12345.678;
+   
+   constexpr Q  q{n};
+   constexpr Qb qB = q;
+
+   static_assert( 
+      get_numeric_value(qB) == 
+         get_numeric_value(q) * evaluate<get_conversion_factor<Q> >() 
+   );
 ```
 
 
