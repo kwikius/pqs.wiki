@@ -11,17 +11,14 @@ A measurable quantity with a unit and a numeric_value.<br/>
 https://en.wikipedia.org/wiki/Physical_quantity
 
 ## Relation of numeric value of quantities of same dimension.
-Let Qb be a quantity where the conversion factor evaluates to 1.
-Let qB be an object of type Qb. 
-Let qBv = numeric_value(qB);
-
-
-Let Q be a quantity with a conversion factor that doesn't evaluate to 1.
-Let qK be evaluate(get_conversion_factor<Q>)
-Let q be an object of type Q;
-Let qv  = numeric_value(qb);
-
-qBv = 
+```c++
+//Let Qb be a quantity where evaluate(get_conversion_factor<Qb>) == 1.
+//Let Q be a dimensionally_equivalent quantity with a conversion factor that doesn't evaluate to 1.
+dimensionless_quantity n = f(); // get a random dimensionless quantity
+Q q{n} ; 
+Qb qB = q;   // convert q to type Qb
+assert ( numeric_value(qB) == numeric_value(q ) * evaluate(get_conversion_factor<Q>) ); 
+```
 
 ### Notation
 | type  | model of          | notes |
