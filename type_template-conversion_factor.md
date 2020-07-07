@@ -15,7 +15,7 @@ conversion_factor<std::ratio<Nm,Dm>,exponent10<Ne,De> >
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
 ## Description
-A 'constexpr all the things' instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
+An instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
 quantity to the numeric value of the quantity expressed as base_unit_exponents.
 The number is represented as a rational number **_a_** raised to a rational base10 exponent **_b_**.<br/>
 
