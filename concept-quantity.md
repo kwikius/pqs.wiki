@@ -19,7 +19,7 @@ dimensionless_quantity n = f(); // F returns a random value
 Q q{n} ; 
 Qb qB = q ;  
 //The calculation underlying the conversion
-assert ( numeric_value(qB) == numeric_value(q) * evaluate(get_conversion_factor<Q>) ) ; 
+assert ( get_numeric_value(qB) == get_numeric_value(q) * evaluate(get_conversion_factor<Q>) ) ; 
 ```
 
 ### Notation
