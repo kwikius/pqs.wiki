@@ -15,11 +15,21 @@ Let _**Qb**_ be a quantity where `evaluate(get_conversion_factor<Qb>) == 1`.<br/
 Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate(get_conversion_factor<Qb>) != 1`  .
 
 ```c++
-dimensionless_quantity n = f(); // F returns a random value
-Q q{n} ; 
-Qb qB = q ;  
-//The calculation underlying the conversion
-assert ( get_numeric_value(qB) == get_numeric_value(q) * evaluate(get_conversion_factor<Q>) ) ; 
+      using Qb = pqs::si::length::m<>;
+      using Q  = pqs::si::length::ft<>;
+
+      static_assert( pqs::evaluate<pqs::get_conversion_factor<Qb> >() == 1 );
+      static_assert( pqs::evaluate<pqs::get_conversion_factor<Q> >() != 1 );
+
+      constexpr pqs::dimensionless_quantity n = -12345.678;
+      
+      constexpr Q  q{n};
+      constexpr Qb qB = q;
+
+      static_assert( 
+         get_numeric_value(qB) == 
+            get_numeric_value(q) * pqs::evaluate<pqs::get_conversion_factor<Q> >() 
+      );
 ```
 
 ### Notation
