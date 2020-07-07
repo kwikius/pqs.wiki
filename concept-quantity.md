@@ -52,6 +52,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | S | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
+| [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  D | the simple_dimension of U |
 
 
 
