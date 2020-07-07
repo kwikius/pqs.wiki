@@ -7,6 +7,14 @@
 
 ## Description
 consists of a measurement_system, a dimension and a conversion_factor.<br/>
+
+## numeric relationship of conversion factor in a Unit
+
+Let U be a unit 
+if k is the numerical value of the U's conversion factor.
+let Ub be a base_unit of the same dimension 
+
+## reference
 https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
 https://en.wikipedia.org/wiki/International_System_of_Units
 
