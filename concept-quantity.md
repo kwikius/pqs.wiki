@@ -10,7 +10,7 @@
 A measurable quantity with a unit and a numeric_value.<br/>
 https://en.wikipedia.org/wiki/Physical_quantity
 
-## relation of numeric_value and conversion factor
+#### Relation of numeric_value and conversion factor
 For a quantity q\:
 The conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity with a  conversion_factor that evaluates to 1.
 [see example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
