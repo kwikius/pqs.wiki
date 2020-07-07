@@ -5,18 +5,18 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Signature
+#### Signature
 ``` pqs::dimensionless ```
 
-## Header 
+#### Header 
 
 [#include \<pqs/types/dimensionless.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/dimensionless.hpp)
 
-## Description
+#### Description
 An instantiable type for representing dimensionlessness in dimensional analysis expressions.<br/>
 https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
-## Notation
+### Notation
 
 | value | type | notes |
 |---|---|---|
