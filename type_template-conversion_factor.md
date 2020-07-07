@@ -6,7 +6,7 @@
 
 ## type_template conversion_factor
 
-## signature
+## Signature
 ```
 pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 ```
