@@ -10,28 +10,6 @@
 A measurable quantity with a unit and a numeric_value.<br/>
 https://en.wikipedia.org/wiki/Physical_quantity
 
-#### Relation of numeric value of quantities of same dimension\:
-Let _**Qb**_ be a quantity where `evaluate(get_conversion_factor<Qb>) == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate(get_conversion_factor<Qb>) != 1`  .
-
-```c++
-      using Qb = pqs::si::length::m<>;
-      using Q  = pqs::si::length::ft<>;
-
-      static_assert( pqs::evaluate<pqs::get_conversion_factor<Qb> >() == 1 );
-      static_assert( pqs::evaluate<pqs::get_conversion_factor<Q> >() != 1 );
-
-      constexpr pqs::dimensionless_quantity n = -12345.678;
-      
-      constexpr Q  q{n};
-      constexpr Qb qB = q;
-
-      static_assert( 
-         get_numeric_value(qB) == 
-            get_numeric_value(q) * pqs::evaluate<pqs::get_conversion_factor<Q> >() 
-      );
-```
-
 ### Notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
@@ -76,6 +54,29 @@ Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate(get_conversio
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
+
+
+#### Relation of numeric value of quantities of same dimension\:
+Let _**Qb**_ be a quantity where `evaluate(get_conversion_factor<Qb>) == 1`.<br/>
+Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate(get_conversion_factor<Qb>) != 1`  .
+
+```c++
+      using Qb = pqs::si::length::m<>;
+      using Q  = pqs::si::length::ft<>;
+
+      static_assert( pqs::evaluate<pqs::get_conversion_factor<Qb> >() == 1 );
+      static_assert( pqs::evaluate<pqs::get_conversion_factor<Q> >() != 1 );
+
+      constexpr pqs::dimensionless_quantity n = -12345.678;
+      
+      constexpr Q  q{n};
+      constexpr Qb qB = q;
+
+      static_assert( 
+         get_numeric_value(qB) == 
+            get_numeric_value(q) * pqs::evaluate<pqs::get_conversion_factor<Q> >() 
+      );
+```
 
 
 
