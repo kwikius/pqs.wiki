@@ -7,7 +7,7 @@ Custom dimensions are mainly useful to create named_dimensions to distinguish di
 | typename | model of | requires |  notes |
 |---|---|---|---|
 |  Dc       | custom_dimension  |  (! is_base_quantity_exp &&<br/> is_derived_from<base_quantity_exponent>) \|\|<br/> (! is_dimension_list &&<br/> is_derived_from<dimension_list>)
-|  Ds | base_quantity_exponent \|\| <br/> dimension_list<base_quantity_exponent...>  |   |
+|  Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) |   |
 
 ## Provides
 
@@ -17,4 +17,4 @@ Custom dimensions are mainly useful to create named_dimensions to distinguish di
 
 |  type_function |  result | notes | 
 |---|---|---|
-| get_simple_dimension\<Dc> | Ds | Ds is a simple dimension dimensionally equivalent to Dc |
+| get_simple_dimension\<Dc> | Ds | dimensionally_equivalent<Ds,Dc> == true  |
