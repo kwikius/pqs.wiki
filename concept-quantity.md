@@ -18,6 +18,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
+| Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
 | value | type | notes 
