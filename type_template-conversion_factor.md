@@ -6,6 +6,11 @@
 
 ## type_template conversion_factor
 
+## signature
+```
+conversion_factor<std::ratio<Nm,Dm>,exponent10<Ne,De> >
+```
+
 ### Header 
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
