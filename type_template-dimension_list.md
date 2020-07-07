@@ -14,7 +14,7 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
 
 ## Notes
 A single element dimension_list is replaced by its element.<br/>
-A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/types-dimensionless).
+A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless).
 
 | typename | type | notes |
 |---|---|---|
