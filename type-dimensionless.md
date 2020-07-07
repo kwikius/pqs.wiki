@@ -28,7 +28,7 @@ https://en.wikipedia.org/wiki/Dimensional_analysis#Dimensionless_concepts
 
 | type_function | result | |
 |---|---|---|
-| get_exponent<dimensionless> | std::ratio<0,1> | |
+| get_exponent\<dimensionless> | std::ratio\<0,1> | |
 
 
 | function | result | notes |
