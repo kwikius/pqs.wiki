@@ -38,7 +38,7 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | typename pattern | type | notes |
 |---|---|---|
 | M[x] | [std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)<mn[x],md[x]> | multiplier pattern|
-| E[x] | power10<en[x],ed[x]>   | exponent pattern |
+| E[x] | expoonent10<en[x],ed[x]>   | exponent pattern |
 | CF[x] | conversion_factor<M[x],E[x]> > |  conversion factor pattern |
 
 
