@@ -41,12 +41,6 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 |---|---|---|
 | get_simple_dimension\<D > | Ds | |
 
-#### Provides
-
-| concept | notes |
-|---|---|
-| dimension\< D > | |
-
 | expression | requires | result type | notes |
 |---|---|---|---|
 | d1 * d2  |  d1 != [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d2 | dres | constexpr |
@@ -57,4 +51,10 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 | d / [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){}  |  | d | constexpr |
 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} * d   |  | d | constexpr |
 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d   |  | dres | dres is inverse dimension of d, constexpr |
+
+#### Provides
+
+| concept | notes |
+|---|---|
+| dimension\< D > | |
 
