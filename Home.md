@@ -1,5 +1,3 @@
-
- ![](pqs-logo-fun.gif?raw=true)
 | Home |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
