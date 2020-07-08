@@ -72,14 +72,8 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | cf * r |   cfr |  | cf multiplied by r , normalised|
 | cf / r |  cfr  |  | cf divided by r , normalised |
 | r / cf |  cfr  |  | r divided by cf , normalised|
-| r * e10  |   cfr |  | multiplier is r , exponent is e10, normalised |
-| e10 * r  |   cfr |  | multiplier is r , exponent is e10, normalised |
-| r / e10  |   cfr |  | multiplier is r , exponent is -e10, normalised|
-| e10 / r  |   cfr |  | multiplier is 1/r, exponent is e10 ,normalised |
-| cf * e10  |   cfr |  |  exponent of cf raised by e10, normalised|
-| e10  * cf |   cfr |  |  exponent of cf raised by e10, normalised |
-| cf / e10  |   cfr |  |  exponent of cf lowered by e10, normalised |
-| e10  / cf |   cfr |  |  cfx --> 1/cf raised by e10, normalised |
+| r ^ e10  |   cfr |  | multiplier is r , exponent is e10, normalised |
+| cf ^ e10  |   cfr |  |  exponent of cf raised by e10, normalised|
 | evaluate\< CF >() | i | CF can be evaluated to integer<br/> precisely|  |
 | evaluate\< CF >() | f | CF cannot be evaluated to integer<br/> precisely | |
 
