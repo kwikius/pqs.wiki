@@ -2,8 +2,8 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
-
-## type_template  base_unit
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Signature
 ``` base_unit<base_quantity Qb, measurement_system Sm> ``` 
@@ -15,7 +15,7 @@
 A combination of a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) and a  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)<br/>
 https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
-## Notation
+### Notation
 
 | typename | model_of | notes |
 |---|---|---|

@@ -2,14 +2,15 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Description
+#### Description
 a type with a numeric value, existing in a dimensionless universe.<br/>
 The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types) are models of dimensionless_quantity.<br/>
 https://en.wikipedia.org/wiki/Dimensionless_quantity
 
-## Notation
+### Notation
 
 | type | model of | notes  |
 |------|---------|--------|
@@ -22,7 +23,7 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 | nres  | N     | local result  |
 
 
-## Requires 
+#### Requires 
 
 | concept | notes
 | --- | --- |
@@ -39,5 +40,5 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 | n1 + n2 | nres | |
 | n1 - n2 | nres | |
 
-## References
+#### References
 https://en.wikipedia.org/wiki/Dimensionless_quantity

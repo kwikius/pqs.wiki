@@ -2,11 +2,10 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## concept base_quantity
-
-### Description
+#### Description
 A phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).<br/>
 https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
@@ -19,7 +18,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 | Tb   | base_quantity | |
 | Id   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for T |
 
-## Requires
+#### Requires
 
 | concept | notes |
 |---|---|
@@ -33,12 +32,12 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 |----------------| --------|  --- | 
 |  get_base_quantity_id\< _**T**_ >    | _Id_  | |
 
-## Provides
+#### Provides
 | concept | notes |
 |---|---|
 | [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ta,Tb> | uses their base_quantity_ids to provide the sort order |
 
-## References
+#### References
 
 https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 

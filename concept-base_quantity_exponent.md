@@ -2,11 +2,13 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Description
+#### Description
 a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) raised to a non-zero rational power
 
-## Notation
+### Notation
 
 | type | model of | notes |
 |---|---|---|
@@ -25,7 +27,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 | n  | int | |
 | d  | int | |
 
-## Requires
+#### Requires
 
 |static_constant | value | notes |
 |---|---|---|
@@ -36,7 +38,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 | get_base_quantity\<E> | B | B is the base_quantity for E |
 | get_exponent\<E>     | R | R is the exponent of E. R is never equal to ratio<0>{} |
 
-## Provides
+#### Provides
 
 | concept | notes |
 |---|---|

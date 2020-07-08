@@ -2,19 +2,18 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## type_template conversion_factor
-
-## Signature
+#### Signature
 ```
 pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 ```
 
-### Header 
+#### Header 
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
-## Description
+#### Description
 An instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
 quantity to the numeric value of the quantity expressed as base_unit_exponents.
 The number is represented as a rational number **_a_** raised to a rational base10 exponent **_b_**.<br/>
@@ -28,7 +27,7 @@ Maths is exact, but this means that it is possible for the number to overflow. O
 
 The exponent and multiplier may be any rational number expressible by [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer)
 
-### normal form
+#### normal form
 In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
 
 ### Notation

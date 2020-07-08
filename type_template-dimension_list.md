@@ -2,19 +2,23 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Signature
+#### Signature
 ``` pqs::dimension_list<base_quantity_exponent...>```
 
-## Header file
+#### Header file
 [#include \<pqs/type_templates/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/dimension_list.hpp)
 
-## Description
+#### Description
 A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent).
 
-## Notes
+#### Notes
 A single element dimension_list is replaced by its element.<br/>
 A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless).
+
+### Notation
 
 | typename | type | notes |
 |---|---|---|
@@ -32,7 +36,7 @@ A zero element dimension_list is replaced by [dimensionless](https://github.com/
 | dr  | dlist | local result |
 | e   | Eb | |
 
-## Provides
+#### Provides
 
 | concept | notes |
 |---|---|

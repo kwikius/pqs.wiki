@@ -2,11 +2,10 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
  
-## `concept quantity`
-
-### Description
+#### Description
 A measurable quantity with a unit and a numeric_value.<br/>
 https://en.wikipedia.org/wiki/Physical_quantity
 
@@ -30,7 +29,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | **_q_** | **_Q_** | |
 | _v_ | _V_  | The numeric value of **_q_** |
 
-### Requires: 
+#### Requires: 
 
 | concept | notes
 | --- | --- |
@@ -50,7 +49,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | ---------| --------| -----------|
 | get_numeric_value( **_q_** ) | _v_ |  |
 
-## Provides
+#### Provides
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 

@@ -2,17 +2,17 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## concept unit
-
-## Description
+#### Description
 Consists of a measurement_system, a dimension and a conversion_factor.<br/>
 
-## reference
+### Reference
 https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
 https://en.wikipedia.org/wiki/International_System_of_Units
 
-## Notation
+### Notation
 
 | type | model of | notes |
 |---|---|---|
@@ -21,7 +21,7 @@ https://en.wikipedia.org/wiki/International_System_of_Units
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
-## Requires 
+#### Requires 
 
 |type_function | returns | notes |
 |---|---|---|

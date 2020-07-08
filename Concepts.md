@@ -3,8 +3,7 @@
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
-
-## PQS - Concepts
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)

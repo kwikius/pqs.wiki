@@ -2,15 +2,16 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) 
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Description
+#### Description
 return the unit of a model of quantity
 
-## Header
+#### Header
 [#include pqs/type_functions/get_unit.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_unit.hpp)
 
-## Notation
+### Notation
 
 | type | model of | notes |
 |---|---|---|

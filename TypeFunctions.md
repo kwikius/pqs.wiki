@@ -3,6 +3,7 @@
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
  TypeFunctions |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 * [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)
 * [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)

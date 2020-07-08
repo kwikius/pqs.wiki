@@ -1,9 +1,11 @@
- | [Home](https://github.com/kwikius/pqs/wiki) |
+  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Description 
+#### Description 
 'constexpr all the things' instantiable signature of an abstract physical quantity with dimensional algebra operations.
 
 A dimension is a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) , 
@@ -13,7 +15,7 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 https://en.wikipedia.org/wiki/Dimensional_analysis<br/>
 https://en.wikipedia.org/wiki/Quantity_calculus
 
-## Notation
+### Notation
 | type | model of | notes |
 |---|---|---|
 | D | dimension | |
@@ -28,7 +30,7 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 | d2 | D2 | |
 | dres | Dres | local result |
 
-## Provides
+#### Provides
 
 | expression | requires | result type | notes |
 |---|---|---|---|

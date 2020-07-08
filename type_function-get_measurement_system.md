@@ -2,15 +2,16 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  
+ [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
+ [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## Description
+#### Description
 Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) of an entity
 
-## header
+#### Header
 [#include pqs/type_functions/get_measurement_system.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_measurement_system.hpp)
 
-## Notation
+### Notation
 
 | typename | model of | notes |
 |---|---|---|
