@@ -9,3 +9,4 @@
 * [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
 * [base_unit](https://github.com/kwikius/pqs/wiki/type_template-base_unit)
 * [fixed_string](https://github.com/kwikius/pqs/wiki/type_template-fixed_string)
+* [si::proper_unit](https://github.com/kwikius/pqs/wiki/type_template-si_proper_unit)
