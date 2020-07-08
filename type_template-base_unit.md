@@ -20,11 +20,11 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 | typename | model_of | notes |
 |---|---|---|
 | Qb  | [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) | |
-| S  | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| Sm  | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 
 | type | type_template | notes |
 |---|---|---|
-| T | base_unit\< Qb , S > | |
+| T | base_unit\< Qb , Sm > | |
 
 
 
