@@ -22,9 +22,9 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
 | Qb  | [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) | |
 | Sm  | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 
-| type | type_template | notes |
-|---|---|---|
-| T | base_unit\< Qb , Sm > | |
+| type_template | notes |
+|---|---|
+|  base_unit\< Qb , Sm > | |
 
 
 
