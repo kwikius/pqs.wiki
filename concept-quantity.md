@@ -37,7 +37,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 |  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< _**Q**_ > | _V_ |  |
 
 
-| static_constant  | type | value | notes |
+| inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
 
