@@ -33,11 +33,19 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 
 #### Requires 
 
+| inline_constant | type | value |
+|---|---|---|
+| is_dimension\< D > | bool | true |
+
 | type_function |  result | notes |
 |---|---|---|
 | get_simple_dimension\<D > | Ds | |
 
 #### Provides
+
+| concept | notes |
+|---|---|
+| dimension\< D > | |
 
 | expression | requires | result type | notes |
 |---|---|---|---|
