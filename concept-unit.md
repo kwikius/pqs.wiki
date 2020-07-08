@@ -23,6 +23,10 @@ https://en.wikipedia.org/wiki/International_System_of_Units
 
 #### Requires 
 
+| inline_constant | type | value |
+|---|---|---|
+| is_unit\< U > | bool | true |
+
 |type_function | returns | notes |
 |---|---|---|
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | S  | the measurement system for U  |
