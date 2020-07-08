@@ -22,6 +22,7 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 | D1 | dimension | |
 | D2 | dimension | |
 | Dres | dimension | |
+| Ds | simple_dimension | |
 
 | value | type | notes |
 |---|---|---|
@@ -29,6 +30,12 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 | d1 | D1 | |
 | d2 | D2 | |
 | dres | Dres | local result |
+
+#### Requires 
+
+| type_function |  result | notes |
+|---|---|---|
+| get_simple_dimension\<D > | Ds | |
 
 #### Provides
 
