@@ -6,14 +6,14 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-return the simple dimension of an entity
+return the [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) attribute of an entity
 
 ### Notation
 
 | type | model of | notes |
 |---|---|---|
 |  T   | unspecified | |
-| Ds   | simple_dimension | |
+| Ds   | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 
 | type_function | result | 
 |---|---|
