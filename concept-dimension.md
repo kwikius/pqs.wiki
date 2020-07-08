@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description 
-'constexpr all the things' instantiable signature of an abstract physical quantity with dimensional algebra operations.
+Instantiable signature of an abstract physical quantity with dimensional algebra operations.
 
 A dimension is a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) , 
 a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list) or a 
