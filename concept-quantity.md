@@ -31,10 +31,6 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 
 #### Requires: 
 
-| concept | notes
-| --- | --- |
-| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)< _**Q**_ >  | |
-
 | type_function | result | notes | 
 |----------------| --------|  --- | 
 |  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< _**Q**_ >    | _U_      |  |
@@ -50,6 +46,10 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | get_numeric_value( **_q_** ) | _v_ |  |
 
 #### Provides
+
+| concept | notes
+| --- | --- |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)< _**Q**_ >  | |
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
