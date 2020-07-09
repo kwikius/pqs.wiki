@@ -36,8 +36,10 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
    static_assert(is_conversion_factor<decltype(pi)> );
    std::cout.precision(16);
    std::cout << " pi = " << evaluate<pi>() << '\n';
+ 
+sample output : pi = 3.14159265358979
 ```
-sample output \: pi = 3.14159265358979
+
 
 ### Notation
 | value pattern | type  | notes |
