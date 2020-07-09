@@ -30,7 +30,7 @@ Conversion factors can be easily composed using `constexpr` runtime math operati
    auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
    static_assert(is_conversion_factor<decltype(pi)> );
 
-   constexpr auto v1 = evaluate(pi);             // object argument form
+   auto constexpr v1 = evaluate(pi);             // object argument form
 
    std::cout << std::setprecision(16) << "pi = " << v1 << '\n';
  
