@@ -28,7 +28,7 @@ Conversion factors can be easily composed using runtime (constexpr) math operati
    auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
    static_assert(is_conversion_factor<decltype(pi)> );
    std::cout.precision(16);
-   std::cout << " pi = " << evaluate<pi>() << '\n';
+   std::cout << " pi = " << evaluate(pi) << '\n';
  
 sample output : pi = 3.14159265358979
 ```
@@ -84,7 +84,9 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | r / cf |  cfr  |  | r divided by cf , normalised|
 | r ^ e10  |   cfr |  | multiplier is r , exponent is e10, normalised |
 | cf ^ e10  |   cfr |  |  exponent of cf raised by e10, normalised|
-| evaluate\< CF >() | i | CF can be evaluated to integer<br/> precisely|  |
-| evaluate\< CF >() | f | CF cannot be evaluated to integer<br/> precisely | |
+| evaluate\< CF >() | i | CF can be evaluated to integer<br/> precisely| type argument form |
+| evaluate(cf) | i | CF can be evaluated to integer<br/> precisely| object argument form |
+| evaluate\< CF >() | f | CF cannot be evaluated to integer<br/> precisely | type argument form|
+| evaluate(cf) | f | CF cannot be evaluated to integer<br/> precisely | object argument form |
 
 
