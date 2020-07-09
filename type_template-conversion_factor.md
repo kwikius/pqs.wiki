@@ -21,15 +21,6 @@ The number is represented as a rational number **_a_** raised to a rational base
 let _**k**_ be the conversion factors value, then 
 k =  a * 10 <sup>b</sup> 
 
-conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
-
-Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
-
-The exponent and multiplier may be any rational number expressible by [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer)
-
-#### normal form
-In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
-
 #### Example
 ```c++
    auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
@@ -39,7 +30,14 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
  
 sample output : pi = 3.14159265358979
 ```
+Conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
 
+Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
+
+The exponent and multiplier may be any rational number expressible by [std::intmax_t](https://en.cppreference.com/w/cpp/types/integer)
+
+#### normal form
+In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
 
 ### Notation
 | value pattern | type  | notes |
