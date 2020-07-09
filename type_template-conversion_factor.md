@@ -22,7 +22,7 @@ let _**k**_ be the conversion factors value, then
 k =  a * 10 <sup>b</sup> 
 
 
-Conversion factors can be easily composed using runtime (constexpr) math operations on them and their exponents and multipliers.
+Conversion factors can be easily composed using `constexpr` runtime math operations on them and their exponents and multipliers.
 ###### Example
 ```c++
    auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
