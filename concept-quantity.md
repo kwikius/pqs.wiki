@@ -38,14 +38,13 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 |  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< _**Q**_ >    | _U_      |  |
 |  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< _**Q**_ > | _V_ |  |
 
-
-| inline_constant  | type | value | notes |
-| --- | --- | --- | --- |
-| is_quantity< **_Q_** > | bool | true | |
-
 | function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( **_q_** ) | _v_ |  |
+
+| inline_constant  | type | value | notes |
+| --- | --- | --- | --- |
+| is_quantity< **_Q_** > | bool | true | implement to state that the argument is a model of quantity |
 
 #### Provides
 
