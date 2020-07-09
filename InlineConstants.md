@@ -5,4 +5,12 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-## ToDo
+- is_quantity
+- is_unit
+- is_dimension
+- is_custom_dimension
+- same_measurement_system
+- dimensionally_equivalent
+- is_custom_dimension
+- is_simple_dimension_list
+- is_custom_dimension_list
