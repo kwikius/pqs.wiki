@@ -42,8 +42,6 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
-| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
-| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false
 
 | function | result | notes |
 | ---------| --------| -----------|
@@ -62,6 +60,10 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
 
+| inline_constant  | type | value | notes |
+| --- | --- | --- | --- |
+| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
+| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false
 
 #### Relation of numeric value of quantities of same dimension\:
 Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
