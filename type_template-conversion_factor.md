@@ -30,6 +30,15 @@ The exponent and multiplier may be any rational number expressible by [std::intm
 #### normal form
 In normal form the multiplier of the conversion factor evaluates to a number n , where n \<= 1 and n \< 10. The exponent is adjusted accordingly.
 
+#### Example
+```c++
+   auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
+   static_assert(is_conversion_factor<decltype(pi)> );
+   std::cout.precision(16);
+   std::cout << " pi = " << evaluate<pi>() << '\n';
+```
+sample output \: pi = 3.14159265358979
+
 ### Notation
 | value pattern | type  | notes |
 |---|---|---|
