@@ -25,13 +25,13 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
    // convert to fixed_string in the S.I. system using utf8 encoding
    auto constexpr acc_str_si = 
       dimension_to_fixed_string<
-         charset_utf8,si_measurement_system
+         si_measurement_system,charset_utf8
       >(acc);
 
    // convert to fixed_string in fps system
    auto constexpr acc_str_fps = 
       dimension_to_fixed_string<
-         charset_utf8,imperial_measurement_system
+         imperial_measurement_system,charset_utf8
       >(acc);
 
    std::cout << "acc_v1 dimension in S.I. = " << acc_str_si <<'\n';
