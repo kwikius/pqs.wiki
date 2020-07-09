@@ -14,3 +14,7 @@
 - is_custom_dimension
 - is_simple_dimension_list
 - is_custom_dimension_list
+- provide_operator_plus
+- provide_operator_minus
+- provide_operator_times
+- provide_operator_divides
