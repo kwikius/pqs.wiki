@@ -32,7 +32,7 @@ Conversion factors can be easily composed using `constexpr` runtime math operati
 
    constexpr auto v1 = evaluate(pi);             // object argument form
 
-   std::cout << std::setprecision(16) << " pi = " << v1 << '\n';
+   std::cout << std::setprecision(16) << "pi = " << v1 << '\n';
  
 sample output : pi = 3.14159265358979
 ```
