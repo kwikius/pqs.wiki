@@ -14,6 +14,29 @@
 #### Description
 A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent).
 
+###### Example
+
+```c++
+   auto constexpr acc = abstract_length<> / pow<2>(abstract_time<>) ;
+
+   static_assert( dimension<decltype(acc)>);
+   static_assert( is_simple_dimension_list<decltype(acc)>);
+
+   auto constexpr acc_str = 
+      dimension_to_fixed_string<
+         charset_utf8,si_measurement_system
+      >(acc);
+
+   std::cout << "acc_v1 dimension = " << acc_str <<'\n';
+
+   // alternate form for dimensional algebra
+   auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; 
+
+   static_assert( acc_v2 == acc ); 
+
+example output : acc_v1 dimension = m⋅s⁻²
+```
+
 #### Notes
 A single element dimension_list is replaced by its element.<br/>
 A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless).
