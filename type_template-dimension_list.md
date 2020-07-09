@@ -37,8 +37,8 @@ example output : acc_v1 dimension = m⋅s⁻²
 ```
 
 #### Notes
-A single element dimension_list is replaced by its element.<br/>
-A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless).
+* A single element dimension_list is replaced by its element.<br/>
+* A zero element dimension_list is replaced by [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless).
 
 ### Notation
 
