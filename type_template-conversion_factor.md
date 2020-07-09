@@ -16,11 +16,12 @@ pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 #### Description
 An instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
 quantity to the numeric value of the quantity expressed as base_unit_exponents.
-The number is represented as a rational number **_a_** raised to a rational base10 exponent **_b_**.<br/>
+The number is represented as a rational numberraised to a rational base10 exponent.<br/>
 
-let _**k**_ be the conversion factors value, then 
-k =  a * 10 <sup>b</sup> 
+let **_a_**, **_b_** be rational numbers.<br/>
+let _**k**_ be the conversion factors value, then \:
 
+_**k**_ = **_a_** * 10 <sup>**_b_**</sup> 
 
 Conversion factors can be easily composed using `constexpr` runtime math operations on them and their exponents and multipliers.
 ###### Example
