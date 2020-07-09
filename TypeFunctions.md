@@ -11,3 +11,4 @@
 * [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)
 * [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)
 * [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)
+* [binary_op](https://github.com/kwikius/pqs/wiki/type_function-binary_op)
