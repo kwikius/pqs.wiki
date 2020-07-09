@@ -21,7 +21,9 @@ The number is represented as a rational number **_a_** raised to a rational base
 let _**k**_ be the conversion factors value, then 
 k =  a * 10 <sup>b</sup> 
 
-#### Example
+
+Conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
+###### Example
 ```c++
    auto constexpr pi = std::ratio<314159265358979>() ^ exponent10<-14>();
    static_assert(is_conversion_factor<decltype(pi)> );
@@ -30,7 +32,6 @@ k =  a * 10 <sup>b</sup>
  
 sample output : pi = 3.14159265358979
 ```
-Conversion factors can be easily composed from other conversion factors using runtime (constexpr) math operations on them and their exponents and multipliers.
 
 Maths is exact, but this means that it is possible for the number to overflow. Overflow will cause a compilation failure rather than a runtime failure.
 
