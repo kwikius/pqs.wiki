@@ -18,7 +18,7 @@ An instantiable compile-time numeric constant, which is used as a scaling of the
 quantity to the numeric value of the quantity expressed as base_unit_exponents.
 The number is represented as a rational number, raised to a rational base10 exponent.<br/>
 
-let **_a_**, **_b_** be rational numbers.<br/>
+let **_a_**, **_b_**, _**k**_ be rational numbers.<br/>
 let _**k**_ be the conversion factors value, then \:
 
 _**k**_ = **_a_** * 10 <sup>**_b_**</sup> 
