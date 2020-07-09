@@ -42,7 +42,8 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
-| dimensionally_equivalent\< Qj, Qk> | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
+| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
+| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false
 
 | function | result | notes |
 | ---------| --------| -----------|
