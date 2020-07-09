@@ -22,18 +22,25 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
    static_assert( dimension<decltype(acc)>);
    static_assert( is_simple_dimension_list<decltype(acc)>);
 
-   auto constexpr acc_str = 
+   auto constexpr acc_str_si = 
       dimension_to_fixed_string<
          charset_utf8,si_measurement_system
       >(acc);
 
-   std::cout << "acc_v1 dimension = " << acc_str <<'\n';
+   auto constexpr acc_str_fps = 
+      dimension_to_fixed_string<
+         charset_utf8,imperial_measurement_system
+      >(acc);
 
-   // alternate form for dimensional algebra
-   auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; 
+   std::cout << "acc_v1 dimension in S.I. = " << acc_str_si <<'\n';
+   std::cout << "acc_v1 dimension in f.p.s = " << acc_str_fps <<'\n';
+
+   auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; // alternate form
+
    static_assert( acc_v2 == acc ); 
 
-example output : acc_v1 dimension = m⋅s⁻²
+example output : acc_v1 dimension in S.I. = m⋅s⁻²
+                 acc_v1 dimension in f.p.s = ƒƫ⋅s⁻²
 ```
 
 #### Notes
