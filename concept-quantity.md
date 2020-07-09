@@ -66,7 +66,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 
 #### Relation of numeric value of quantities of same dimension\:
 Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate<get_conversion_factor<Qb> >() != 1`  .
+Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate<get_conversion_factor<Qb> >() != 1`.<br/>
 requires that measurement system of Qb and Q is the same.
 
 ```c++
