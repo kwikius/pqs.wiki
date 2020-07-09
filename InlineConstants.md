@@ -8,6 +8,7 @@
 - is_quantity
 - is_unit
 - is_dimension
+- is_measurement_system
 - is_custom_dimension
 - same_measurement_system
 - dimensionally_equivalent
@@ -18,3 +19,5 @@
 - provide_operator_minus
 - provide_operator_times
 - provide_operator_divides
+- is_base_quantity_exp
+- of_same_base_quantity
