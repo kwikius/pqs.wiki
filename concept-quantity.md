@@ -44,7 +44,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_quantity< **_Q_** > | bool | true | States that the argument is a model of quantity |
+| is_quantity< **_Q_** > | bool | true | Customise to state that the argument<br/> fulfills the requirements and<br/> is a model of quantity.<br/> Used as the condition for the quantity concept definition |
 
 #### Provides
 
