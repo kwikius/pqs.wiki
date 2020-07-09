@@ -31,7 +31,6 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
 
    // alternate form for dimensional algebra
    auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; 
-
    static_assert( acc_v2 == acc ); 
 
 example output : acc_v1 dimension = m⋅s⁻²
