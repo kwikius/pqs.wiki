@@ -22,11 +22,13 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
    static_assert( dimension<decltype(acc)>);
    static_assert( is_simple_dimension_list<decltype(acc)>);
 
+   // convert to fixed_string in the S.I. system using utf8 encoding
    auto constexpr acc_str_si = 
       dimension_to_fixed_string<
          charset_utf8,si_measurement_system
       >(acc);
 
+   // convert to fixed_string in fps system
    auto constexpr acc_str_fps = 
       dimension_to_fixed_string<
          charset_utf8,imperial_measurement_system
