@@ -12,6 +12,7 @@ Welcome to PQS , C++ library for modelling physical quantities.
 * [Types](https://github.com/kwikius/pqs/wiki/Types)
 * [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates)
 * [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)
+* [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants)
 
 ***
 
