@@ -1,4 +1,3 @@
-https://github.com/kwikius/pqs/wiki/type_function-get_dimension
 
 #### Description
 A phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).<br/>
