@@ -17,6 +17,8 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | type  | model of          | notes |
 |------|-------------------| ---- | 
 | **_Q_**    | _**quantity**_ | |
+| **_Qj_**    | _**quantity**_ | |
+| **_Qk_**    | _**quantity**_ | |
 | _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
@@ -40,6 +42,7 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | |
+| dimensionally_equivalent\< Qj, Qk> | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
 
 | function | result | notes |
 | ---------| --------| -----------|
