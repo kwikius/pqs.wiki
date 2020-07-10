@@ -53,25 +53,25 @@ example output : acc_v1 dimension in S.I. = m⋅s⁻²
 
 | typename | type | notes |
 |---|---|---|
-| dlist | dimension_list\< [base_quantity_exponent...](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
+| Dlist | dimension_list\< [base_quantity_exponent...](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
 
 | typename | model of | notes |
 |---|---|---|
-| Eb       | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
+| Eb       | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
 
 | value | type | notes |
 |---|---|---|
-| d  | dlist | |
-| d1  | dlist | |
-| d2  | dlist | |
-| dr  | dlist | local result |
+| d  | Dlist | |
+| d1  | Dlist | |
+| d2  | Dlist | |
+| dr  | Dlist | local result |
 | e   | Eb | |
 
 #### Provides
 
 | concept | notes |
 |---|---|
-| [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< dlist > | |
+| [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< Dlist > | |
 
 | expression | result | requires | notes |
 |---|---|---|---|
