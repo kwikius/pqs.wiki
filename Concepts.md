@@ -14,6 +14,7 @@
 * [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension)
 * [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
 * [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)
+* [output_semantic](https://github.com/kwikius/pqs/wiki/concept-output_semantic)
 * [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)
 * [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id)
 * [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)
