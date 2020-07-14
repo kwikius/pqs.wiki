@@ -36,3 +36,4 @@ This is often not possible with units where the multiplier of the exponent is no
 |---|---|
 | si::is_normative_unit\< Un > | true |
 | si::is_prefixable\< D , E > | true if {D,E} supports the standard si prefixes |
+| get_measurement_system<Un> | si_measurement_system|
