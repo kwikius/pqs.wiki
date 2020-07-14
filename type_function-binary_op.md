@@ -12,7 +12,8 @@ binary_op<Lhs,Op,Rhs>;
 ```
 
 #### Description
-   Type_function to return the type of the result of a binary operation on 2 input types. 
+   Type_function to return the type of the result of a binary operation on 2 input types.
+   The type_function is intended to be extended to express the result of operations on UDTs'.
 
 #### Notation
 
