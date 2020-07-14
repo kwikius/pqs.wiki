@@ -28,7 +28,7 @@ This is often not possible with units where the multiplier of the exponent is no
 
 | concept | result |
 |---|---|
-| unit<Un> | true|
+| unit\< Un > | true|
 
 | inline constant | result | 
 |---|---|
