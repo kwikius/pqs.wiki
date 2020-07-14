@@ -7,13 +7,11 @@
 
 #### Description
 A normative si unit is an official si_unit, as opposed to an si unit_conversion.
-The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both is a normative unit, then the result is also a normative unit.
+The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both is a normative unit, then the result is also a normative unit.<br/>
 The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
 This is often not possible with units where the multiplier of the exponent is not 1
-
-<a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not of itself guarantee that a unit is a normative si unit though.
 
 #### Notation
 
@@ -30,10 +28,14 @@ This is often not possible with units where the multiplier of the exponent is no
 
 | concept | result |
 |---|---|
-| unit\< Un > | true|
+| [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Un > | true|
 
 | inline constant | result | 
 |---|---|
 | si::is_normative_unit\< Un > | true |
 | si::is_prefixable\< D , E > | true if {D,E} supports the standard si prefixes |
 | get_measurement_system\< Un > | si_measurement_system|
+
+#### Notes
+
+<a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not of itself guarantee that a unit is a normative si unit though.
