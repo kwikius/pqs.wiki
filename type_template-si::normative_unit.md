@@ -14,3 +14,23 @@ An important advantage of quantities with normative si units is that it is possi
 This is often not possible with units where the multiplier of the exponent is not 1
 
 <a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not necessarily mean a unit is a normative si unit though.
+
+#### Notation
+
+| typename | model of | notes |
+|---|---|---|
+|   D |  dimension | |
+| E  | Base10Exponent |
+
+| typename | type | notes |
+|---|---|---|
+| Un | si::normative_unit< D, E > |
+
+| concept | result |
+|---|---|
+| unit<Un> | true|
+
+| inline constant | result | 
+|---|---|
+| si::is_normative_unit\< Un > | true |
+| si::is_prefixable\< D , E > | true if {D,E} supports the standard si prefixes |
