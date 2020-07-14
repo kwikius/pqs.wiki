@@ -7,7 +7,7 @@
 
 #### Description
 A normative si unit is an official si_unit, as opposed to an si unit_conversion.
-The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one is a normative unit, then the reuslt is also a normative unit.
+The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one is a normative unit, then the result is also a normative unit.
 The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
