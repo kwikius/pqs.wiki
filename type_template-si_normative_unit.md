@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-A nromative si unit is an official si_unit, as opposed to an si unit_conversion.
+A normative si unit is an official si_unit, as opposed to an si unit_conversion.
 The normative si unit is distinguishable from unit conversions by its class.
 The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
