@@ -13,7 +13,7 @@ The multiplier of the conversion factor of a normative si unit is always 1. <a h
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
 This is often not possible with units where the multiplier of the exponent is not 1
 
-<a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not necessarily mean a unit is a normative si unit though.
+<a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not of itself guarantee that a unit is a normative si unit though.
 
 #### Notation
 
