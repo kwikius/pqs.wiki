@@ -19,7 +19,7 @@ This is often not possible with units where the multiplier of the exponent is no
 
 | typename | model of | notes |
 |---|---|---|
-|   D |  dimension | |
+|   D |  [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | E  | Base10Exponent |
 
 | typename | type | notes |
