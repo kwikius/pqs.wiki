@@ -66,7 +66,7 @@ sample output : ƒƫ
 
 | type expression | result | notes |
 |---|---|---|
-| Ub::name<Cs> | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
+| Ub::name\< Cs > | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
  
 
 
