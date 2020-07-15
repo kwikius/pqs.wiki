@@ -37,7 +37,6 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 |---|---|---|
 | get_base_quantity\<E> | B | B is the base_quantity for E |
 | get_exponent\<E>     | R | R is the exponent of E. R is never equal to ratio<0>{} |
-| make_base_quantity_exp<B,R> | E | construct a base_quantity_exponent |
 
 #### Provides
 
