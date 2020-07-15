@@ -27,7 +27,7 @@ namespace pqs::imperial::length_unit{
 
 int main()
 {
-   std::cout << pqs::imperial::length_unit::ft::name <<'\n';
+   std::cout << pqs::imperial::length_unit::ft::name<pqs::charset_utf8> <<'\n';
 }
 sample output : ƒƫ
 ```
@@ -66,7 +66,7 @@ sample output : ƒƫ
 
 | type expression | result | notes |
 |---|---|---|
-| Ub::name | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
+| Ub::name<Cs> | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
  
 
 
