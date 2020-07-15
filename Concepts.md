@@ -6,9 +6,9 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
+* [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 * [named_unit](https://github.com/kwikius/pqs/wiki/concept-named_unit)
-* [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension)
 * [custom dimension](https://github.com/kwikius/pqs/wiki/concept-custom_dimension)
 * [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension)
