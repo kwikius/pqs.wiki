@@ -21,3 +21,4 @@
 - provide_operator_divides
 - is_base_quantity_exp
 - of_same_base_quantity
+- get_base_unit_symbol
