@@ -24,10 +24,23 @@ model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 |---|---|---|
 | Qb  | [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) | |
 | Sm  | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| Cs | CharSet | character encoding |
+| Str  | basic_fixed_string |  |
+
+| value | type | 
+|---|---|
+| str | Str|
 
 |typename | type_template | notes |
 |---|---|---|
 | Qb | base_unit\< Qb , Sm > | |
+
+#### Requires
+
+| type expression | result |  notes |
+|---|---|---|
+| get_base_unit_symbol<Qb,Sm,Cs> | s | a string representing the base_unit symbol for Qb |
+
 
 #### Provides
  
