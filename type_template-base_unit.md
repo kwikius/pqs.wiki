@@ -56,7 +56,7 @@ namespace pqs::imperial::length_unit{
 
 | concept |
 |---|
-| [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Qb > |
+| [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Ub > |
 
 | type expression | result | 
 |---|---|
