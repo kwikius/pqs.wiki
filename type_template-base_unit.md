@@ -24,6 +24,12 @@ namespace pqs::imperial::length_unit{
       base_length,imperial_measurement_system
    >{};
 }
+
+int main()
+{
+   std::cout << pqs::imperial::length_unit::ft::name <<'\n';
+}
+sample output : ƒƫ
 ```
 
 
