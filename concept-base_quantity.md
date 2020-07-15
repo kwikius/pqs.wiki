@@ -17,6 +17,11 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 | Ta   | base_quantity | |
 | Tb   | base_quantity | |
 | Id   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for T |
+| E | base_quantity_exponent | |
+
+| type name | type template
+|---|---|
+| R  |ratio|
 
 #### Requires
 
@@ -31,6 +36,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 | type_function | result | notes | 
 |----------------| --------|  --- | 
 |  get_base_quantity_id\< _**T**_ >    | _Id_  | |
+| make_base_quantity_exp<T,R> | E | construct a base_quantity_exponent |
 
 #### Provides
 | concept | notes |
