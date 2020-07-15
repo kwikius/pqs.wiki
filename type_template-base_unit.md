@@ -49,7 +49,7 @@ namespace pqs::imperial::length_unit{
 
 | type expression | result |  notes |
 |---|---|---|
-| get_base_unit_symbol\< Qb, Sm, Cs> | s | a string representing the base_unit symbol for Ub in the CS encoding|
+| get_base_unit_symbol\< Qb, Sm, Cs> | str | a string representing the base_unit symbol for Ub in the CS encoding|
 
 
 #### Provides
@@ -60,7 +60,7 @@ namespace pqs::imperial::length_unit{
 
 | type expression | result | 
 |---|---|
-| Ub::name | s | string representing the base_unit symbol for Ub |
+| Ub::name | str | string representing the base_unit symbol for Ub |
  
 
 
