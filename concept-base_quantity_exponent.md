@@ -31,7 +31,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 
 |inline_constant | value | notes |
 |---|---|---|
-| is_base_quantity_exponent\<E> | true | Requirse Customisatio of the implementation<br/> for a valid model of base_quantity_exponent |
+| is_base_quantity_exponent\<E> | true | Customise for a valid model of base_quantity_exponent |
 
 | type_expression | result | notes |
 |---|---|---|
