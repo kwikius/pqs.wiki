@@ -18,13 +18,12 @@ model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 
 #### Example
 ```c++
-namespace pqs{ namespace imperial { namespace length_unit{
+namespace pqs::imperial::length_unit{
 
-   struct ft : pqs::base_unit<
+   struct ft : base_unit<
       base_length,imperial_measurement_system
    >{};
-
-}}}
+}
 ```
 
 
