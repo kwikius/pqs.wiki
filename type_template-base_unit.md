@@ -13,7 +13,10 @@
 
 #### Description 
 A combination of a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) and a  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)<br/>
-https://en.wikipedia.org/wiki/Base_unit_(measurement)
+See https://en.wikipedia.org/wiki/Base_unit_(measurement) <br/>
+model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
+
+
 
 ### Notation
 
@@ -30,7 +33,7 @@ https://en.wikipedia.org/wiki/Base_unit_(measurement)
  
 | concept |
 |---|
-| unit<QB> |
+| [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Qb > |
 
 
 
