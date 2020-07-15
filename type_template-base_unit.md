@@ -58,9 +58,9 @@ namespace pqs::imperial::length_unit{
 |---|
 | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Ub > |
 
-| type expression | result | 
-|---|---|
-| Ub::name | str | string representing the base_unit symbol for Ub |
+| type expression | result | notes |
+|---|---|---|
+| Ub::name | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
  
 
 
