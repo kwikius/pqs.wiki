@@ -16,6 +16,17 @@ A combination of a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-b
 See https://en.wikipedia.org/wiki/Base_unit_(measurement) <br/>
 model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 
+#### Example
+```c++
+namespace pqs{ namespace imperial { namespace length_unit{
+
+   struct ft : pqs::base_unit<
+      base_length,imperial_measurement_system
+   >{};
+
+}}}
+```
+
 
 
 ### Notation
