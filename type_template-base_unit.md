@@ -39,7 +39,7 @@ model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
 
 | type expression | result |  notes |
 |---|---|---|
-| get_base_unit_symbol<Qb,Sm,Cs> | s | a string representing the base_unit symbol for Qb |
+| get_base_unit_symbol\< Qb, Sm, Cs> | s | a string representing the base_unit symbol for Qb |
 
 
 #### Provides
