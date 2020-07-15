@@ -43,20 +43,26 @@ namespace pqs::imperial::length_unit{
 
 |typename | type_template | notes |
 |---|---|---|
-| Qb | base_unit\< Qb , Sm > | |
+| Ub | base_unit\< Qb , Sm > | |
 
 #### Requires
 
 | type expression | result |  notes |
 |---|---|---|
-| get_base_unit_symbol\< Qb, Sm, Cs> | s | a string representing the base_unit symbol for Qb |
+| get_base_unit_symbol\< Qb, Sm, Cs> | s | a string representing the base_unit symbol for Ub |
 
 
 #### Provides
- 
+
 | concept |
 |---|
 | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)\< Qb > |
+
+| type expression | result | 
+|---|---|
+| Ub::name | s | string representing the base_unit symbol for Ub |
+ 
+
 
 
 
