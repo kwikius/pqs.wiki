@@ -4,7 +4,6 @@
 #### Example\:
 
 ```c++
-  using namespace pqs;
 
   basic_quantity<
       decltype(  si::mass_unit::g() * si::area_unit::mm2() / si::time_unit::min())),
