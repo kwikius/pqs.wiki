@@ -13,11 +13,11 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 | type | model of | notes |
 | -----|---------|-------|
-| T    | base_quantity |
-| Ta   | base_quantity | |
-| Tb   | base_quantity | |
-| Id   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for T |
-| E | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
+| Qb    | base_quantity |
+| Qba   | base_quantity | |
+| Qbb   | base_quantity | |
+| IdQb   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for T |
+| Eqb | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
 
 | type name | type template
 |---|---|
@@ -31,18 +31,18 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 | static_constant | result | |
 |---|---|---|
-| is_base_quantity\<T> | true  |
+| is_base_quantity\<Qb> | true  |
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
-|  get_base_quantity_id\< _**T**_ >    | _Id_  | |
-| make_base_quantity_exp<T,R> | E | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |
+|  get_base_quantity_id\< Qb >    | IdQb | |
+| make_base_quantity_exp\< Qb, R> | Eqb | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |
 
 #### Provides
 | concept | notes |
 |---|---|
-| base_quantity\< T > | |
-| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ta,Tb> | uses their base_quantity_ids to provide the sort order |
+| base_quantity\< Qb > | |
+| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Qba,Qbb> | uses their base_quantity_ids to provide the sort order |
 
 #### References
 
