@@ -8,9 +8,9 @@
   basic_quantity<
       decltype(  si::mass_unit::g() * si::area_unit::mm2() / si::time_unit::min())),
       double
-   > q{123.45};
+   > Q{123.45};
 
-   output<charset_utf8>(std::cout,q) <<'\n';
+   output<charset_utf8>(std::cout,Q) <<'\n';
 
 sample output :123.45 g⋅mm²⁄min
 ```
