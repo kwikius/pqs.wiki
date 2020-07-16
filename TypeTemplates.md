@@ -10,3 +10,4 @@
 * [base_unit](https://github.com/kwikius/pqs/wiki/type_template-base_unit)
 * [fixed_string](https://github.com/kwikius/pqs/wiki/type_template-fixed_string)
 * [si::normative_unit](https://github.com/kwikius/pqs/wiki/type_template-si::normative_unit)
+* [unit_binary_op](https://github.com/kwikius/pqs/wiki/type_template-unit_binary_op)
