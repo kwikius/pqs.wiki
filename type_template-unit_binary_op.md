@@ -1,5 +1,5 @@
 #### Description
- expression template  used to compose units using `*` and `/` operators.
+ expression template used to compose units for output using `*` and `/` operators.
 
 #### Example\:
 
