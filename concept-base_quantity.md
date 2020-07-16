@@ -27,7 +27,6 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 | concept | notes |
 |---|---|
-| base_quantity\< T > | |
 | [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<T> |  |
 
 | static_constant | result | |
@@ -42,6 +41,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 #### Provides
 | concept | notes |
 |---|---|
+| base_quantity\< T > | |
 | [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Ta,Tb> | uses their base_quantity_ids to provide the sort order |
 
 #### References
