@@ -47,6 +47,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 |static_constant | value | notes |
 |---|---|---|
 | of_same_base_quantity\< E1, E2 > | true if E1,E2 are exponents of same base quantity | |
+| base_quantity_exp_is_zero\< E > | true is the exponent of E is zero |
 
 | expression |requires | result | notes |
 |---|---|---| --- | 
