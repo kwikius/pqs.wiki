@@ -27,7 +27,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 
 | concept | notes |
 |---|---|
-| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<T> |  |
+| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<Qb> |  |
 
 | static_constant | result | |
 |---|---|---|
