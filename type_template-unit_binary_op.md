@@ -6,7 +6,7 @@
 ```c++
 
   basic_quantity<
-      decltype(  si::mass_unit::g() * si::area_unit::mm2() / si::time_unit::min())),
+      decltype( si::mass_unit::g() * si::area_unit::mm2() / si::time_unit::min() ),
       double
    > Q{123.45};
 
