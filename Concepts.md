@@ -5,15 +5,18 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
+##= Major concepts
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
+* [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
+
+#### Supporting concepts
+* [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)
 * [named_unit](https://github.com/kwikius/pqs/wiki/concept-named_unit)
 * [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension)
 * [custom dimension](https://github.com/kwikius/pqs/wiki/concept-custom_dimension)
 * [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension)
-* [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
-* [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)
 * [output_semantic](https://github.com/kwikius/pqs/wiki/concept-output_semantic)
 * [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)
 * [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id)
