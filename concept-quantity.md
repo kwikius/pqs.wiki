@@ -10,7 +10,6 @@ A measurable quantity with a unit and a numeric_value.<br/>
 https://en.wikipedia.org/wiki/Physical_quantity
 
 #### Relation of numeric_value and conversion factor
-For a quantity q, the conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
 [See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
 
 ### Notation
@@ -65,9 +64,10 @@ For a quantity q, the conversion_factor is the factor by which to multiply the n
 | same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false
 
 #### Relation of numeric value of quantities of same dimension\:
+For a quantity q, the conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
 Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity where `evaluate<get_conversion_factor<Qb> >() != 1`.<br/>
-Requires that measurement system of Qb and Q is the same.
+Let _**Q**_ be a dimensionally_equivalent quantity in same measurement_system, where `evaluate<get_conversion_factor<Qb> >() != 1`.<br/>
+
 
 ```c++
    using namespace pqs;
