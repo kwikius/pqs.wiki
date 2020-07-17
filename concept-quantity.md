@@ -6,8 +6,8 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
  
 #### Description
-A measurable quantity with a unit and a numeric_value.<br/>
-https://en.wikipedia.org/wiki/Physical_quantity
+A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a [unit](https://github.com/kwikius/pqs/wiki/concept-unit) and a [numeric_value](https://en.wikipedia.org/wiki/Number).<br/>
+
 
 #### Relation of numeric_value and conversion factor
 [See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
