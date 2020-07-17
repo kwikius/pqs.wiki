@@ -6,8 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-A phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).<br/>
-https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
+A [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) is phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).<br/>
 
 ### Notation
 
