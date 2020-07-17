@@ -6,7 +6,9 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-Consists of a measurement_system, a dimension and a conversion_factor.<br/>
+Consists of a [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system),
+a  [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
+and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor).<br/>
 
 ### Reference
 https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
