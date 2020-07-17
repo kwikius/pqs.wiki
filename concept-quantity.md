@@ -43,7 +43,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_quantity< **_Q_** > | bool | true | Customise to state that Q <br/> fulfills the requirements.<br/>Used as the condition for<br/> the quantity concept definition |
+| impl::is_quantity_impl< **_Q_** > | bool | true | Customise to state that Q <br/> fulfills the requirements.<br/>Used as the condition for<br/> the quantity concept definition |
 
 #### Provides
 
@@ -60,6 +60,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
+| is_quantity< **_Q_** > | bool | true | applies std::remove_cvref_t to Q before testing|
 | dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |
 | same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false
 
