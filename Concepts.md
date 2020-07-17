@@ -5,7 +5,7 @@
  [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
-##= Major concepts
+### Major concepts
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
 * [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
