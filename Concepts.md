@@ -7,8 +7,8 @@
 
 ### Major concepts
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
-* [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
+* [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 * [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)
 
 #### Supporting concepts
