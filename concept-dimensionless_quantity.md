@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-a type with a numeric value, existing in a dimensionless universe.<br/>
+A type with a numeric value, existing in a dimensionless universe.<br/>
 The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types) are models of dimensionless_quantity.<br/>
 https://en.wikipedia.org/wiki/Dimensionless_quantity
 
