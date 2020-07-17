@@ -67,7 +67,7 @@ https://en.wikipedia.org/wiki/Physical_quantity
 #### Relation of numeric value of quantities of same dimension\:
 For a quantity q, the conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
 Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity in same measurement_system, where `evaluate<get_conversion_factor<Qb> >() != 1`.<br/>
+Let _**Q**_ be a dimensionally_equivalent quantity in same measurement_system as _**Qb**_, where `evaluate<get_conversion_factor<Q> >() != 1`.<br/>
 
 
 ```c++
