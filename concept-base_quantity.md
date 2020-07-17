@@ -15,7 +15,7 @@ A [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantiti
 | Qb    | base_quantity |
 | Qba   | base_quantity | |
 | Qbb   | base_quantity | |
-| IdQb   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for T |
+| IdQb   | [base_quantity_id](https://github.com/kwikius/pqs/wiki/concept-base_quantity_id) | The unique base quantity id for Qb |
 | Eqb | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
 
 | type name | type template
