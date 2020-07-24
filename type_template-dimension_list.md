@@ -9,7 +9,7 @@
 ``` pqs::dimension_list<base_quantity_exponent...>```
 
 #### Header file
-[#include \<pqs/type_templates/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/dimension_list.hpp)
+[#include \<pqs/concepts/associated/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/concepts/associated/dimension_list.hpp)
 
 #### Description
 A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) representing a dimension.
