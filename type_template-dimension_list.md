@@ -17,7 +17,7 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
 ###### Example
 
 ```c++
-   auto constexpr acc = abstract_length<> / pow<2>(abstract_time<>) ;
+   auto constexpr acc = abstract_length_v / pow<2>(abstract_time_v) ;
 
    static_assert( dimension<decltype(acc)>);
    static_assert( is_simple_dimension_list<decltype(acc)>);
@@ -37,7 +37,7 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
    std::cout << "acc_v1 dimension in S.I. = " << acc_str_si <<'\n';
    std::cout << "acc_v1 dimension in f.p.s = " << acc_str_fps <<'\n';
 
-   auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; // alternate form
+   auto constexpr acc_v2 = abstract_length_v * pow<-2>(abstract_time_v); // alternate form
 
    static_assert( acc_v2 == acc ); 
 
