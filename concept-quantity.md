@@ -1,9 +1,7 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
+
  
 #### Description
 A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a [unit](https://github.com/kwikius/pqs/wiki/concept-unit) and a [numeric_value](https://en.wikipedia.org/wiki/Number).<br/>
