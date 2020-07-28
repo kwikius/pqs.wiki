@@ -3,13 +3,9 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description
-Consists of a [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system),
+A unit <a href="#note1" id="note1back"><sup>1</sup></a> consists of a [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system),
 a  [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
 and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor).<br/>
-
-### Reference
-https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
-https://en.wikipedia.org/wiki/International_System_of_Units
 
 ### Notation
 
@@ -42,3 +38,6 @@ https://en.wikipedia.org/wiki/International_System_of_Units
 |type_function | returns | notes |
 |---|---|---|
 |get_simple_dimension\< U > | Ds | |
+
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
