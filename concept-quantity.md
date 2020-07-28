@@ -23,7 +23,7 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 |---- | ---- | --- |
 | q | Q | |
 | qJ | Qj | |
-| qK | Qj | |
+| qK | Qk | |
 | qR | Qr | local result|
 | vR | Vr | local result |
 | v | V  | The numeric value of **_q_** |
