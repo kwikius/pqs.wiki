@@ -80,9 +80,9 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_quantity< Q > | bool | true | applies std::remove_cvref_t to Q before testing|
-| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t to Qj,Qk before testing |
-| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t to Qj,Qk before testing |
+| is_quantity< Q > | bool | true | applies std::remove_cvref_t<br/> to Q before testing|
+| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t <br/>to Qj,Qk before testing |
+| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t<br/> to Qj,Qk before testing |
 
 #### Relation of numeric value of quantities of same dimension\:
 For a model of quantity q, the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
