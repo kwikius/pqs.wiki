@@ -32,7 +32,7 @@ example output:
 ```
 
 The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both has a normative unit, then the result also has a normative unit.<br/>
-The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
+The multiplier of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
 This is often not possible with units where the multiplier of the exponent is not 1.
