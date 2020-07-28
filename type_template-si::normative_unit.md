@@ -61,5 +61,4 @@ This is often not possible with units where the multiplier of the exponent is no
 | get_measurement_system\< Un > | si_measurement_system|
 
 #### Notes
-
 <a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not of itself guarantee that a unit is a normative si unit though.
