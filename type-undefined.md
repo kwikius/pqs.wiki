@@ -8,7 +8,7 @@ The undefined type is useful to represent invalid constructs
 Conceptually
 ```c++
 template <typename T>
-concept Any = !std::is_same_v<T,undefined>;
+concept any = !std::is_same_v<T,undefined>;
 ```
 
 An attempt to instantiate the type will result in an error.
