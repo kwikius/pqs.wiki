@@ -3,8 +3,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description
-A [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) is phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).<br/>
-https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
+A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon considered fundamental within the [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).
 
 ### Notation
 
@@ -40,3 +39,7 @@ https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
 |---|---|
 | base_quantity\< Qb > | |
 | [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Qba,Qbb> | uses their base_quantity_ids to provide the sort order |
+
+
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
