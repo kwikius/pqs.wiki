@@ -59,8 +59,8 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
 | is_quantity< **_Q_** > | bool | true | applies std::remove_cvref_t to Q before testing|
-| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally equivalent<br/> else false |  applies std::remove_cvref_t to Qj,Qk before testing |
-| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are in same <br/> measurement system else false  |  applies std::remove_cvref_t to Qj,Qk before testing |
+| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t to Qj,Qk before testing |
+| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t to Qj,Qk before testing |
 
 #### Relation of numeric value of quantities of same dimension\:
 For a quantity q, the conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
