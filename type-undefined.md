@@ -4,7 +4,7 @@
 
 #### Description
 
-The undefined type is useful to represent invalid constructs
+The undefined type is useful to represent invalid constructs.
 Conceptually\:
 ```c++
 template <typename T>
