@@ -14,7 +14,7 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | Q, Qj, Qk, Qr    | quantity | |
 | U    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | V, Vr    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
-| S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
+| Sm |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
@@ -34,23 +34,23 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
-|  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< _**Q**_ >    | _U_      |  |
-|  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< _**Q**_ > | _V_ |  |
+|  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< Q >    | _U_      |  |
+|  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< Q > | _V_ |  |
 
 | function | result | notes |
 | ---------| --------| -----------|
-| get_numeric_value( **_q_** ) | _v_ |  |
+| get_numeric_value( q ) | v |  |
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| impl::is_quantity_impl< **_Q_** > | bool | true | Customise to state that Q <br/> fulfills the requirements.<br/>Used as the condition for<br/> the quantity concept definition |
+| impl::is_quantity_impl< Q > | bool | true | Customise to state that Q <br/> fulfills the requirements.<br/>Used as the condition for<br/> the quantity concept definition |
 
 #### Provides
 
 | concept | notes
 | --- | --- |
-| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**Q**_ >  | |
-| quantity\< _**Q**_ >  | |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< Q >  | |
+| quantity\< Q >  | |
 
 | operation | result | requires| notes |
 |---|---|---|---|
@@ -66,21 +66,21 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
-| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | S | The measurement_system of U |
+| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | Sm | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| is_quantity< **_Q_** > | bool | true | applies std::remove_cvref_t to Q before testing|
+| is_quantity< Q > | bool | true | applies std::remove_cvref_t to Q before testing|
 | dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t to Qj,Qk before testing |
 | same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t to Qj,Qk before testing |
 
 #### Relation of numeric value of quantities of same dimension\:
 For a quantity q, the conversion_factor is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
-Let _**Qb**_ be a quantity where `evaluate<get_conversion_factor<Qb> >() == 1`.<br/>
-Let _**Q**_ be a dimensionally_equivalent quantity in same measurement_system as _**Qb**_, where `evaluate<get_conversion_factor<Q> >() != 1`.<br/>
+Let Qb be a quantity where `evaluate<get_conversion_factor< Qb > >() == 1`.<br/>
+Let Q be a dimensionally_equivalent quantity in same measurement_system as Qb , where `evaluate<get_conversion_factor<Q> >() != 1`.<br/>
 
 
 ```c++
