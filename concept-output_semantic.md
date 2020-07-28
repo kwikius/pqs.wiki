@@ -8,9 +8,9 @@ A concept specifying how to output a quantity
 #### Notation
 | type | model of | 
 |---|---|
-| S | output_semantic|
+| So | output_semantic|
 | C | charset |
 
 | type function | result | 
 |---|---|
-| get_charset\< S > |  C |
+| get_charset\< So > |  C |
