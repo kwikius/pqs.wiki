@@ -47,7 +47,9 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 | concept | notes
 | --- | --- |
-| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)< _**Q**_ >  | |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**Q**_ >  | |
+| quantity\< _**Q**_ >  | |
+
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
