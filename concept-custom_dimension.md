@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-Aa C++ class derived from a model of simple_dimension.
+Aa C++ class derived from a model of [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension).
 A custom dimension is mainly useful to create a [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension) to distinguish dimensionally equivalent quantities that model different phenomena , such as torque and energy,  for custom output.
 
 ### Notation
