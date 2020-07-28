@@ -7,6 +7,30 @@
 
 #### Description
 A normative si unit is an official si_unit, as opposed to an si unit_conversion.
+
+#### Example
+```c++
+#include <pqs/systems/si/force.hpp>
+
+using namespace pqs;
+
+#include <iostream>
+
+int main()
+{
+   si::force::kgf<> q1{1};
+   si::force::N<> q2 = q1;
+
+   std::cout << q1 << " is a normative S.I. quantity = " << std::boolalpha << si::is_normative_quantity(q1) << '\n';
+   std::cout << q2 << " is a normative S.I. quantity = " << std::boolalpha << si::is_normative_quantity(q2) << '\n';
+}
+
+example output:
+1 kgf is a normative S.I. quantity = false
+9.80665 N is a normative S.I quantity = true
+
+```
+
 The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both is a normative unit, then the result is also a normative unit.<br/>
 The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
