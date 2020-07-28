@@ -3,14 +3,12 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description 
-Instantiable signature of an abstract physical quantity with dimensional algebra operations.
+Instantiable signature of an abstract physical quantity with dimensional algebra <a href="#note1" id="note1back"><sup>1</sup></a>
+<a href="#note2" id="note1back"><sup>2</sup></a> operations.
 
 A dimension is a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) , 
 a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list) or a 
 [custom_dimension](https://github.com/kwikius/pqs/wiki/concept-custom_dimension).
-
-https://en.wikipedia.org/wiki/Dimensional_analysis<br/>
-https://en.wikipedia.org/wiki/Quantity_calculus
 
 ### Notation
 | type | model of | notes |
@@ -55,3 +53,6 @@ https://en.wikipedia.org/wiki/Quantity_calculus
 |---|---|
 | dimension\< D > | |
 
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Dimensional_analysis
+- <a id="note2" href="#note1back">[2]</a> https://en.wikipedia.org/wiki/Quantity_calculus
