@@ -8,7 +8,7 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 
 #### Relation of numeric_value and conversion factor
-[See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
+ - [See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
 
 ### Notation
 | type  | model of          | notes |
