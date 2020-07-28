@@ -5,7 +5,7 @@
 #### Description
 
 The undefined type is useful to represent invalid constructs
-Conceptually
+Conceptually\:
 ```c++
 template <typename T>
 concept any = !std::is_same_v<T,undefined>;
