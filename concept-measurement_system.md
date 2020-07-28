@@ -3,9 +3,9 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description
-Applies semantic rules to a [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).
+Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe) 
 
-https://en.wikipedia.org/wiki/System_of_measurement
+
 
 ### Notation
 
@@ -19,3 +19,5 @@ https://en.wikipedia.org/wiki/System_of_measurement
 |---|---|
 | [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< S > | |
 
+#### Notes
+<a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/System_of_measurement
