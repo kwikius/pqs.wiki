@@ -29,6 +29,7 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | v | V  | The numeric value of **_q_** |
 | N | int|  |
 | D | int|  |
+| b | bool | |
 
 #### Requires: 
 
@@ -62,6 +63,12 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | qJ / qK | vR| DA and provide_operator\< Qj, divides, Qk> == true | |
 | pow\<N>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,1> > == true | |
 | pow\<N,D>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,D> > ==true| |
+| qJ < qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ <= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ != qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ == qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
 
 
 | type_function | result | notes | 
