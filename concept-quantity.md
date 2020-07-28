@@ -3,7 +3,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description
-A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [unit](https://github.com/kwikius/pqs/wiki/concept-unit) and a [numeric_value](https://en.wikipedia.org/wiki/Number).<br/>
+A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [unit](https://github.com/kwikius/pqs/wiki/concept-unit) and a numeric_value <a href="#note2" id="note2back"><sup>2</sup></a>.
 
 #### Relation of numeric_value and conversion factor
  - [See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
@@ -111,7 +111,7 @@ Let Q be a dimensionally_equivalent quantity in same measurement_system as Qb , 
    );
 ```
 #### Notes
-<a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Physical_quantity
-
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Physical_quantity
+- <a id="note2" href="#note2back">[2]</a>  https://en.wikipedia.org/wiki/Number.
 
 
