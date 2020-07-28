@@ -2,10 +2,8 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
- 
 #### Description
 A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a [unit](https://github.com/kwikius/pqs/wiki/concept-unit) and a [numeric_value](https://en.wikipedia.org/wiki/Number).<br/>
-
 
 #### Relation of numeric_value and conversion factor
  - [See example](https://github.com/kwikius/pqs/wiki/concept-quantity#relation-of-numeric-value-of-quantities-of-same-dimension)
@@ -13,12 +11,9 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 ### Notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
-| Q    | quantity | |
-| Qj    | quantity | |
-| Qk    | quantity | |
-| Qr    | quantity | |
-| _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
-| _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
+| Q, Qj, Qk, Qr    | quantity | |
+| U    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
+| V, Vr    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
@@ -26,8 +21,12 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 | value | type | notes 
 |---- | ---- | --- |
-| **_q_** | **_Q_** | |
-| _v_ | _V_  | The numeric value of **_q_** |
+| q | Q | |
+| qJ | Qj | |
+| qK | Qj | |
+| qR | Qr | local result|
+| vR | Vr | local result |
+| v | V  | The numeric value of **_q_** |
 
 #### Requires: 
 
@@ -51,8 +50,11 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**Q**_ >  | |
 | quantity\< _**Q**_ >  | |
 
-| operation | result |  notes |
-| Q j + Qk | 
+| operation | result | requires| notes |
+|---|---|---|---|
+| Qj + Qk | Qr | | |
+| Qj * Qk | Qr| | |
+| Qj * Qk | Qr| | |
 
 
 | type_function | result | notes | 
