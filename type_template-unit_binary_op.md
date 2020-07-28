@@ -1,3 +1,7 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+
 #### Description
  [expression template](https://en.wikipedia.org/wiki/Expression_templates) used to compose units for output using `*` and `/` operators.
 
