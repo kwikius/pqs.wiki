@@ -27,6 +27,8 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | qR | Qr | local result|
 | vR | Vr | local result |
 | v | V  | The numeric value of **_q_** |
+| N | int|  |
+| D | int|  |
 
 #### Requires: 
 
@@ -52,9 +54,14 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 
 | operation | result | requires| notes |
 |---|---|---|---|
-| Qj + Qk | Qr | | |
-| Qj * Qk | Qr| | |
-| Qj * Qk | Qr| | |
+| qJ + qK | qR | DA and provide_operator\< Qj, plus, Qk> == true | |
+| qJ - qK | qR | DA and provide_operator\< Qj ,minus, Qk> == true | |
+| qJ * qK | qR| DA and provide_operator\< Qj, times, Qk> == true| |
+| qJ * qK | vR| DA and provide_operator\< Qj, times, Qk> == true | |
+| qJ / qK | qR| DA and provide_operator\< Qj, divides, Qk> == true | |
+| qJ / qK | vR| DA and provide_operator\< Qj, divides, Qk> == true | |
+| pow\<N>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,1> > == true | |
+| pow\<N,D>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,D> > ==true| |
 
 
 | type_function | result | notes | 
