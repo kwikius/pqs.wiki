@@ -13,9 +13,10 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 ### Notation
 | type  | model of          | notes |
 |------|-------------------| ---- | 
-| **_Q_**    | _**quantity**_ | |
-| **_Qj_**    | _**quantity**_ | |
-| **_Qk_**    | _**quantity**_ | |
+| Q    | quantity | |
+| Qj    | quantity | |
+| Qk    | quantity | |
+| Qr    | quantity | |
 | _U_    | [unit](https://github.com/kwikius/pqs/wiki/concept-unit)              | |
 | _V_    | [dimensionless_quantity](https://github.com/kwikius/pqs/wiki/concept-dimensionless_quantity)  |    |
 | S |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
@@ -49,6 +50,9 @@ A [measurable quantity](https://en.wikipedia.org/wiki/Physical_quantity) with a 
 | --- | --- |
 | [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**Q**_ >  | |
 | quantity\< _**Q**_ >  | |
+
+| operation | result |  notes |
+| Q j + Qk | 
 
 
 | type_function | result | notes | 
