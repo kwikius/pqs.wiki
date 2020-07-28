@@ -17,7 +17,7 @@ using namespace pqs;
 int main()
 {
    si::force::kgf<> q1{1};
-   si::force::N<> q2 = q1;
+   si::force::mN<> q2 = q1;
 
    std::cout << q1 << " is a normative S.I. quantity = " 
       << std::boolalpha << si::is_normative_quantity(q1) << '\n';
@@ -27,7 +27,7 @@ int main()
 
 example output:
 1 kgf is a normative S.I. quantity = false
-9.80665 N is a normative S.I quantity = true
+9806.65 mN is a normative S.I quantity = true
 
 ```
 
