@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-A custom dimension is a C++ class derived from a model of simple_dimension, which the implementation detects as a custom dimension.
+Aa C++ class derived from a model of simple_dimension.
 A custom dimension is mainly useful to create a [named_dimension](https://github.com/kwikius/pqs/wiki/concept-named_dimension) to distinguish dimensionally equivalent quantities that model different phenomena , such as torque and energy,  for custom output.
 
 ### Notation
