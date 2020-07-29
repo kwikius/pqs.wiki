@@ -11,9 +11,10 @@ pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 [#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
 
 #### Description
-An instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
-quantity <a href="#note1" id="note1back"><sup>1</sup></a> to the numeric value of the quantity expressed as exponents of base_units.
-The number is represented as a rational number, raised to a rational base10 exponent.<br/>
+An instantiable compile-time numeric constant, used as part of the unit of a quantity, to describe the scaling of the numeric value of the
+quantity <a href="#note1" id="note1back"><sup>1</sup></a> relative to the numeric value of the quantity in a unit expressed as exponents of [base_units](https://github.com/kwikius/pqs/wiki/type_template-base_unit) of the measurement system in which it is expressed.
+
+In the libraray, the number is represented as a rational number, raised to a rational base10 exponent.<br/>
 
 let **_a_**, **_b_** be rational numbers.<br/>
 let _**k**_ be the conversion factors value then \:
