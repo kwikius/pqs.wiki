@@ -2,6 +2,7 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
+* [basic_quantity](https://github.com/kwikius/pqs/wiki/type_template-basic_quantity)
 * [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
 * [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 * [base_unit](https://github.com/kwikius/pqs/wiki/type_template-base_unit)
