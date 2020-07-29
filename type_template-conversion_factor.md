@@ -12,7 +12,7 @@ pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 
 #### Description
 An instantiable compile-time numeric constant, which is used as a scaling of the numeric value of a
-quantity to the numeric value of the quantity expressed as base_unit_exponents.
+quantity <a href="#note1" id="note1back"><sup>1</sup></a> to the numeric value of the quantity expressed as exponents of base_units.
 The number is represented as a rational number, raised to a rational base10 exponent.<br/>
 
 let **_a_**, **_b_** be rational numbers.<br/>
@@ -91,4 +91,5 @@ In normal form the multiplier of the conversion factor evaluates to a number n ,
 | evaluate\< CF >() | f | CF cannot be evaluated to integer<br/> precisely | type argument form|
 | evaluate(cf) | f | CF cannot be evaluated to integer<br/> precisely | object argument form |
 
-
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Conversion_of_units
