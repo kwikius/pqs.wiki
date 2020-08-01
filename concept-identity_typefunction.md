@@ -20,4 +20,4 @@ A type with a member `type` typedef which refers to itself
 
 | concept | 
 |---|
-| typefunction\<T>
+| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction)\<T>
