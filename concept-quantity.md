@@ -44,7 +44,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 | inline_constant  | type | value | notes |
 | --- | --- | --- | --- |
-| impl::is_quantity_impl< Q > | bool | true | Customise to state that Q <br/> fulfills the requirements.<br/>Used as the condition for<br/> the quantity concept definition |
+| impl::is_quantity_impl< Q > | bool | true | states that Q <br/> fulfills the requirements below|
 
 #### Provides
 
