@@ -19,9 +19,9 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 
 #### Requires 
 
-| inline_constant | type | value |
+| inline_bool_constant |  value | notes|
 |---|---|---|
-| is_unit\< U > | bool | true |
+| impl::is_unit_impl\< U > | true | states that U meets the requirements below|
 
 |type_function | returns | notes |
 |---|---|---|
