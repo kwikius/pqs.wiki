@@ -11,6 +11,6 @@ A class with a public member typedef named type
 | Ft |      typefunction |
 | T    | any | 
 
-| type expression | result |
+| type_expression | result |
 |---|---|
 | Ft::type | T |
