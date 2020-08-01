@@ -37,7 +37,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | --- | --- | --- | 
 | impl::is_quantity_impl< Q > | true | states that Q <br/> fulfills the requirements below|
 
-| type_function | result | notes | 
+| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
 |----------------| --------|  --- | 
 |  impl::get_unit_impl\< Q >    | _U_      |  |
 |  impl::get_numeric_type_impl\< Q > | _V_ |  |
@@ -71,7 +71,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 
 
-| type_function | result | notes | 
+| typedef | result | notes | 
 |----------------| --------|  --- | 
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | Sm | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
