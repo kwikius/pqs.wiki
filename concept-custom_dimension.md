@@ -10,7 +10,7 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 
 | typename | model of | implies |  notes |
 |---|---|---|---|
-|  Dc       | custom_dimension  |  (! is_base_quantity_exp\<Dc> && ! is_dimension_list\<DC> )
+|  Dc       | custom_dimension  |  (! is_base_quantity_exp\<Dc> && ! is_dimension_list\<Dc> )
 |  Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) |   |
 
 #### Requires
