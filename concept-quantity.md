@@ -39,8 +39,8 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 | type_function | result | notes | 
 |----------------| --------|  --- | 
-|  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< Q >    | _U_      |  |
-|  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< Q > | _V_ |  |
+|  impl::get_unit_impl\< Q >    | _U_      |  |
+|  impl::get_numeric_type_impl\< Q > | _V_ |  |
 
 | function | result | notes |
 | ---------| --------| -----------|
@@ -77,10 +77,11 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
+|  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< Q >    | _U_      |  |
+|  [get_numeric_type](https://github.com/kwikius/pqs/wiki/type_function-get_numeric_type)\< Q > | _V_ |  |
 
 | inline_bool_constant  |  value | notes |
 | --- | --- | --- |
-| is_quantity< Q > |  true | applies std::remove_cvref_t<br/> to Q before testing|
 | dimensionally_equivalent\< Qj, Qk > |  true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t <br/>to Qj,Qk before testing |
 | same_measurement_system\< Qj, Qk > | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t<br/> to Qj,Qk before testing |
 
