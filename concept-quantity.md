@@ -33,6 +33,10 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 #### Requires: 
 
+| inline_bool_constant  |  value | notes |
+| --- | --- | --- | 
+| impl::is_quantity_impl< Q > | true | states that Q <br/> fulfills the requirements below|
+
 | type_function | result | notes | 
 |----------------| --------|  --- | 
 |  [get_unit](https://github.com/kwikius/pqs/wiki/type_function-get_unit)\< Q >    | _U_      |  |
@@ -41,10 +45,6 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( q ) | v |  |
-
-| inline_constant  | type | value | notes |
-| --- | --- | --- | --- |
-| impl::is_quantity_impl< Q > | bool | true | states that Q <br/> fulfills the requirements below|
 
 #### Provides
 
@@ -55,20 +55,20 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 | operation | result | requires| notes |
 |---|---|---|---|
-| qJ + qK | qR | DA and provide_operator\< Qj, plus, Qk> == true | |
-| qJ - qK | qR | DA and provide_operator\< Qj ,minus, Qk> == true | |
-| qJ * qK | qR| DA and provide_operator\< Qj, times, Qk> == true| |
-| qJ * qK | vR| DA and provide_operator\< Qj, times, Qk> == true | |
-| qJ / qK | qR| DA and provide_operator\< Qj, divides, Qk> == true | |
-| qJ / qK | vR| DA and provide_operator\< Qj, divides, Qk> == true | |
-| pow\<N>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,1> > == true | |
-| pow\<N,D>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,D> > ==true| |
-| qJ < qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
-| qJ <= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
-| qJ != qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
-| qJ == qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
-| qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
-| qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  |
+| qJ + qK | qR | DA and provide_operator\< Qj, plus, Qk> == true | To disable, set impl::provide_operator_plus_impl<Qj,Qk> false|
+| qJ - qK | qR | DA and provide_operator\< Qj ,minus, Qk> == true |To disable, set impl::provide_operator_minus_impl<Qj,Qk> false |
+| qJ * qK | qR| DA and provide_operator\< Qj, times, Qk> == true| To disable, set impl::provide_operator_times_impl<Qj,Qk> false|
+| qJ * qK | vR| DA and provide_operator\< Qj, times, Qk> == true | To disable, set impl::provide_operator_times_impl<Qj,Qk> false|
+| qJ / qK | qR| DA and provide_operator\< Qj, divides, Qk> == true | To disable, set impl::provide_operator_divides_impl<Qj,Qk> false|
+| qJ / qK | vR| DA and provide_operator\< Qj, divides, Qk> == true | To disable, set impl::provide_operator_divides_impl<Qj,Qk> false|
+| pow\<N>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,1> > == true |To disable, set impl::provide_operator_pow_impl<Qj,N,1> false |
+| pow\<N,D>(q) | qR | DA and provide_operator\< Qj, pow, std::ratio<N,D> > ==true|To disable, set impl::provide_operator_pow_impl<Qj,N,D> false |
+| qJ < qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false  |
+| qJ <= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false  |
+| qJ != qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
+| qJ == qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
+| qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
+| qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 
 
 | type_function | result | notes | 
@@ -78,11 +78,11 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
 
-| inline_constant  | type | value | notes |
-| --- | --- | --- | --- |
-| is_quantity< Q > | bool | true | applies std::remove_cvref_t<br/> to Q before testing|
-| dimensionally_equivalent\< Qj, Qk > | bool | true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t <br/>to Qj,Qk before testing |
-| same_measurement_system\< Qj, Qk > | bool | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t<br/> to Qj,Qk before testing |
+| inline_bool_constant  |  value | notes |
+| --- | --- | --- |
+| is_quantity< Q > |  true | applies std::remove_cvref_t<br/> to Q before testing|
+| dimensionally_equivalent\< Qj, Qk > |  true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t <br/>to Qj,Qk before testing |
+| same_measurement_system\< Qj, Qk > | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t<br/> to Qj,Qk before testing |
 
 #### Relation of numeric value of quantities of same dimension\:
 For a model of quantity q, the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
