@@ -9,9 +9,15 @@ A type with a member `type` typedef which refers to itself
 
 | type | model_of |
 |--- |-----|
-| T  | identity_meta_function
+| T  | identity_typefunction
 
 #### Requires 
 | type_expression | result | notes |
 |------|----|----|
 | T::type         | T | |
+
+#### Provides
+
+| concept | 
+|---|
+| typefunction\<T>
