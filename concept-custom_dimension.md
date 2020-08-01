@@ -15,9 +15,9 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 
 #### Requires
 
-| inline bool constant  |  value|
-|---|---|
-| is_custom_dimension\<Dc> | true| 
+| inline bool constant  |  value| Notes |
+|---|---|---|
+| impl::is_custom_dimension_impl\<Dc> | true| states that Dc fulfills the requirements below |
 
 |  type_function |  result | notes | 
 |---|---|---|
@@ -28,4 +28,8 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 | concept |  notes|
 |---|---|
 | dimension\<Dc> |  |
+
+| inline bool constant |  value |
+|---|---|
+| is_custom_dimension\<Dc> | true |
 
