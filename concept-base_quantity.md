@@ -19,11 +19,16 @@ A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon
 |---|---|
 | R  |ratio|
 
-#### Requires
-
+#### Provides
 | concept | notes |
 |---|---|
-| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\<Qb> |  |
+| base_quantity\< Qb > | |
+| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Qba,Qbb> | uses their base_quantity_ids to provide the sort order |
+
+#### Requires
+| concept | notes |
+|---|---|
+| [identity_typefunction](https://github.com/kwikius/pqs/wiki/concept-identity_typefunction)\<Qb> |  |
 
 | static_constant | result | |
 |---|---|---|
@@ -33,13 +38,6 @@ A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon
 |----------------| --------|  --- | 
 |  get_base_quantity_id\< Qb >    | IdQb | |
 | make_base_quantity_exp\< Qb, R> | Eqb | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |
-
-#### Provides
-| concept | notes |
-|---|---|
-| base_quantity\< Qb > | |
-| [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Qba,Qbb> | uses their base_quantity_ids to provide the sort order |
-
 
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities
