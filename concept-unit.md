@@ -12,7 +12,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 | type | model of | notes |
 |---|---|---|
 | U | unit | |
-| S | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| Sm | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
@@ -23,11 +23,11 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 |---|---|---|
 | impl::is_unit_impl\< U > | true | states that U meets the requirements below|
 
-|type_function | returns | notes |
+|[typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | returns | notes |
 |---|---|---|
-| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | S  | the measurement system for U  |
-| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
-| [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< U > | C | the conversion factor for U |
+| [impl::get_measurement_system_impl](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | Sm  | the measurement system for U  |
+| [impl::get_dimension_impl](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
+| [impl::get_conversion_factor_impl](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< U > | C | the conversion factor for U |
 
 #### Provides
 
@@ -35,9 +35,12 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 |---|---|
 | unit\< U > | |
 
-|type_function | returns | notes |
-|---|---|---|
-|get_simple_dimension\< U > | Ds | |
+|typedef | returns |
+|---|---|
+|get_simple_dimension\< U > | Ds | 
+|get_measurement_system\< U > | Sm | 
+|get_dimension\< U > | D |
+|get_conversion_factor\< U > | C | 
 
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
