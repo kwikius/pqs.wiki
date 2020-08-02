@@ -13,16 +13,6 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 |  Dc       | custom_dimension  |  (! is_base_quantity_exp\<Dc> && ! is_dimension_list\<Dc> )
 |  Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) |   |
 
-#### Requires
-
-| inline bool constant  |  value| Notes |
-|---|---|---|
-| impl::is_custom_dimension_impl\<Dc> | true| states that Dc fulfills the requirements below |
-
-|  type_function |  result | notes | 
-|---|---|---|
-| get_simple_dimension\<Dc> | Ds | dimensionally_equivalent<Ds,Dc> == true  |
-
 #### Provides
 
 | concept |  notes|
@@ -32,4 +22,16 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 | inline bool constant |  value |
 |---|---|
 | is_custom_dimension\<Dc> | true |
+
+#### Requires
+
+| inline bool constant  |  value| Notes |
+|---|---|---|
+| impl::is_custom_dimension_impl\<Dc> | true| states that Dc fulfills the requirements below |
+
+|  typefunction |  result | notes | 
+|---|---|---|
+| impl::get_simple_dimension_impl\<Dc> | Ds | dimensionally_equivalent<Ds,Dc> == true  |
+
+
 
