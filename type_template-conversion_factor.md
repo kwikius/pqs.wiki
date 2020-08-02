@@ -8,7 +8,7 @@ pqs::conversion_factor<std::ratio<Nm,Dm>,pqs::exponent10<Ne,De> >
 ```
 
 #### Header 
-[#include \<pqs/type_templates/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/conversion_factor.hpp)
+[#include \<pqs/types/conversion_factor.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/conversion_factor.hpp)
 
 #### Description
 An instantiable compile-time numeric constant, used as part of the [unit](https://github.com/kwikius/pqs/wiki/concept-unit) of a quantity, to describe the scaling of the numeric value of the
