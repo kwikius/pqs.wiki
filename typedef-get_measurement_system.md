@@ -23,4 +23,4 @@ Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-meas
 #### Requires
 |typefunction | result| notes |
 |---|---|---|
-| impl::get_measurement_system_impl\< T > | Sm | custom implementation |
+| impl::get_measurement_system_impl\< T > | Sm | customisation |
