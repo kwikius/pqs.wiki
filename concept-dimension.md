@@ -25,6 +25,8 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | d1 | D1 | |
 | d2 | D2 | |
 | dres | Dres | local result |
+| num | int| |
+| den | int | |
 
 #### Requires 
 
@@ -38,14 +40,16 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 
 | expression | requires | result type | notes |
 |---|---|---|---|
-| d1 * d2  |  d1 != [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d2 | dres | constexpr |
-| d1 * d2  |  d1 == [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d2 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) |  constexpr|
+| d1 * d2  |  d1 != [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d2 | dres | constexpr |
+| d1 * d2  |  d1 == [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d2 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) |  constexpr|
 | d1 / d2  |  d1 !=  d2 | dres | constexpr |
 | d1 / d2  |  d1 ==  d2 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | constexpr |
-| d * [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){}  |  | d | constexpr|
-| d / [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){}  |  | d | constexpr |
-| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} * d   |  | d | constexpr |
-| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless){} / d   |  | dres | dres is inverse dimension of d, constexpr |
+| d * [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)()  |  | d | constexpr|
+| d / [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)()  |  | d | constexpr |
+| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() * d   |  | d | constexpr |
+| [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d   |  | dres | dres is inverse dimension of d, constexpr |
+| pow\<num>(d) |  | multiplies the base_quantity_exponents of d by ratio\<num>() |
+| pow\<num,den>(d) | | multiplies the base_quantity_exponents of d by ratio\<num,den>() |
 
 #### Provides
 
