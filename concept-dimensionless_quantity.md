@@ -14,20 +14,27 @@ The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arit
 
 | value | type  | notes |
 |-------|-------|-------|
-| n1    | N     |  |
-| n2    | N     |  |
+| n1, n2    | N     |  |
 | nres  | N     | local result  |
+| b | bool |  local result |
 
-
-#### Requires 
-
+#### Provides
 | concept | notes
 | --- | --- |
 | [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**N**_ >  | |
 
-| type_function | result | notes |
+| typedef | result | notes |
 |---|---|---|
-| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
+| get_dimension\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
+
+#### Requires 
+| inline_bool_constant | value| notes |
+|---|---|---|
+| impl::is_scalar_impl\< N > | true| states that N meets the requirements below |
+
+| typefunction | result | notes |
+|---|---|---|
+| impl::get_dimension_impl\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 
 | function  | result | notes
 |---|---|---|
@@ -35,6 +42,12 @@ The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arit
 | n1 / n2 | nres | |
 | n1 + n2 | nres | |
 | n1 - n2 | nres | |
+| n1 < n2 | b | |
+| n1 <= n2 | b | |
+| n1 != n2 | b | |
+| n1 == n2 | b | |
+| n1 >= n2 | b | |
+| n1 > n2 | b | |
 
 #### Notes
 <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Dimensionless_quantity
