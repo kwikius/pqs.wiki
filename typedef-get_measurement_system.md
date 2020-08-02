@@ -9,15 +9,15 @@
 Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) of an entity
 
 #### Header
-[#include pqs/type_functions/get_measurement_system.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_measurement_system.hpp)
+[#include pqs/concepts/associated/get_measurement_system.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/concepts/associated/get_measurement_system.hpp)
 
 ### Notation
 
 | typename | model of | notes |
 |---|---|---|
-| S |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| Sm |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | T | unspecified | |
 
 | type_function | result | notes |
 |---|---|---|
-| get_measurement_system\< T > | S |  |
+| get_measurement_system\< T > | Sm |  |
