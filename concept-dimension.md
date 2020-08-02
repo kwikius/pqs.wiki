@@ -28,15 +28,15 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | num | int| |
 | den | int | |
 
-#### Requires 
+#### Provides
 
-| inline_bool_constant |  value | notes |
-|---|---|---|
-| impl::is_dimension_impl\< D > |  true | states that D fulfills the requirements below |
+| concept | notes |
+|---|---|
+| dimension\< D > | |
 
-| typefunction |  result | notes |
+| typedef |  result | notes |
 |---|---|---|
-| impl::get_simple_dimension_impl\<D > | Ds | |
+| get_simple_dimension\<D > | Ds | |
 
 | expression | requires | result type | notes |
 |---|---|---|---|
@@ -51,15 +51,16 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | pow\<num>(d) |  | multiplies the base_quantity_exponents of d by ratio\<num>() |
 | pow\<num,den>(d) | | multiplies the base_quantity_exponents of d by ratio\<num,den>() |
 
-#### Provides
 
-| concept | notes |
-|---|---|
-| dimension\< D > | |
+#### Requires 
 
-| typedef |  result | notes |
+| inline_bool_constant |  value | notes |
 |---|---|---|
-| get_simple_dimension\<D > | Ds | |
+| impl::is_dimension_impl\< D > |  true | states that D fulfills the requirements below |
+
+| typefunction |  result | notes |
+|---|---|---|
+| impl::get_simple_dimension_impl\<D > | Ds | |
 
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Dimensional_analysis
