@@ -15,6 +15,12 @@ Return the [measurement_system](https://github.com/kwikius/pqs/wiki/concept-meas
 | Sm |  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | T | unspecified | |
 
-| type_function | result | notes |
+#### Provides
+| typedef | result | notes |
 |---|---|---|
-| get_measurement_system\< T > | Sm |  |
+| get_measurement_system\< T > | Sm | std::remove_cvref_t is applied to T  |
+
+#### Requires
+|typefunction | result|
+|---|---|
+| impl::get_measurement_system_impl\< T > | Sm | custom implementation |
