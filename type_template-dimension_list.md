@@ -58,5 +58,9 @@ example output : acc_v1 dimension in S.I. = m⋅s⁻²
 |---|---|
 | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< Dlist > | |
 
+#### TODO 
+ type list functionality 
+
+
 
 
