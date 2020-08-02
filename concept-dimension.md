@@ -37,6 +37,8 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 
 | expression | requires | result type | notes |
 |---|---|---|---|
+| d1 == d2 |   | bool |
+| d1 != d2 |   | bool |
 | d1 * d2  |  d1 != [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d2 | dres | constexpr |
 | d1 * d2  |  d1 == [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d2 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) |  constexpr|
 | d1 / d2  |  d1 !=  d2 | dres | constexpr |
