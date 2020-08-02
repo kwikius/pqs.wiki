@@ -27,24 +27,8 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qR | Qr | local result|
 | vR | Vr | local result |
 | v | V  | The numeric value of **_q_** |
-| N | int|  |
-| D | int|  |
+| N, D | int|  |
 | b | bool | |
-
-#### Requires: 
-
-| inline_bool_constant  |  value | notes |
-| --- | --- | --- | 
-| impl::is_quantity_impl< Q > | true | states that Q <br/> fulfills the requirements below|
-
-| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
-|----------------| --------|  --- | 
-|  impl::get_unit_impl\< Q >    | _U_      |  |
-|  impl::get_numeric_type_impl\< Q > | _V_ |  |
-
-| function | result | notes |
-| ---------| --------| -----------|
-| get_numeric_value( q ) | v |  |
 
 #### Provides
 
@@ -70,9 +54,8 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 | qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 
-
 | typedef | result | notes | 
-|----------------| --------|  --- | 
+|---|---|---| 
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< Q > | Sm | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
@@ -84,6 +67,23 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | --- | --- | --- |
 | dimensionally_equivalent\< Qj, Qk > |  true if Qj and Qk are dimensionally<br/> equivalent else false |  applies std::remove_cvref_t <br/>to Qj,Qk before testing |
 | same_measurement_system\< Qj, Qk > | true if units of Qj and Qk are <br/> in same measurement system<br/> else false  |  applies std::remove_cvref_t<br/> to Qj,Qk before testing |
+
+#### Requires: 
+
+| inline_bool_constant  |  value | notes |
+| --- | --- | --- | 
+| impl::is_quantity_impl< Q > | true | states that Q <br/> fulfills the requirements below|
+
+| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
+|----------------| --------|  --- | 
+|  impl::get_unit_impl\< Q >    | _U_      |  |
+|  impl::get_numeric_type_impl\< Q > | _V_ |  |
+
+| function | result | notes |
+| ---------| --------| -----------|
+| get_numeric_value( q ) | v |  |
+
+
 
 #### Relation of numeric value of quantities of same dimension\:
 For a model of quantity q, the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
