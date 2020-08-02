@@ -70,19 +70,5 @@ example output : acc_v1 dimension in S.I. = m⋅s⁻²
 |---|---|
 | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< Dlist > | |
 
-| expression | result | requires | notes |
-|---|---|---|---|
-| d1 * d2 | dr       | d1 != dimensionless/d2 | |
-| d1 * d2 | dimensionless | d1 == dimensionless/d2 | |
-| d1 / d2 | dr        | d1 != d2 | |
-| d1 / d2 | dimensionless        | d1 == d2 | |
-| e * d   | dr  |  | |
-| d * e   |  dr | | |
-| d / e   |  dr | | |
-| e / d    |  dr | | |
-| d * dimensionless | d | | |
-| dimensionless * d | d | | |
-| d / dimensionless | d | | |
-| dimensionless / d | dr | | inverse of d |
 
 
