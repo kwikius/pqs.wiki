@@ -30,13 +30,13 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 
 #### Requires 
 
-| inline_constant | type | value |
+| inline_bool_constant |  value | notes |
 |---|---|---|
-| is_dimension\< D > | bool | true |
+| impl::is_dimension_impl\< D > |  true | states that D fulfills the requirements below |
 
-| type_function |  result | notes |
+| typefunction |  result | notes |
 |---|---|---|
-| get_simple_dimension\<D > | Ds | |
+| impl::get_simple_dimension_impl\<D > | Ds | |
 
 | expression | requires | result type | notes |
 |---|---|---|---|
@@ -56,6 +56,10 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | concept | notes |
 |---|---|
 | dimension\< D > | |
+
+| typedef |  result | notes |
+|---|---|---|
+| get_simple_dimension\<D > | Ds | |
 
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Dimensional_analysis
