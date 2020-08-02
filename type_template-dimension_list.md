@@ -56,14 +56,6 @@ example output : acc_v1 dimension in S.I. = m⋅s⁻²
 |---|---|---|
 | Eb       | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
 
-| value | type | notes |
-|---|---|---|
-| d  | Dlist | |
-| d1  | Dlist | |
-| d2  | Dlist | |
-| dr  | Dlist | local result |
-| e   | Eb | |
-
 #### Provides
 
 | concept | notes |
