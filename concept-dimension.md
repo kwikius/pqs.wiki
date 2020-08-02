@@ -13,10 +13,8 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 ### Notation
 | type | model of | notes |
 |---|---|---|
-| D | dimension | |
-| D1 | dimension | |
-| D2 | dimension | |
-| Dres | dimension | |
+| D, D1, D2 | dimension | |
+| Dres | dimension | local result |
 | Ds | simple_dimension | |
 
 | value | type | notes |
@@ -25,8 +23,7 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | d1 | D1 | |
 | d2 | D2 | |
 | dres | Dres | local result |
-| num | int| |
-| den | int | |
+| num, den | int| |
 
 #### Provides
 
@@ -48,8 +45,8 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 | d / [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)()  |  | d | constexpr |
 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() * d   |  | d | constexpr |
 | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless)() / d   |  | dres | dres is inverse dimension of d, constexpr |
-| pow\<num>(d) |  | multiplies the base_quantity_exponents of d by ratio\<num>() |
-| pow\<num,den>(d) | | multiplies the base_quantity_exponents of d by ratio\<num,den>() |
+| pow\<num>(d) |  | dres|
+| pow\<num,den>(d) | | dres |
 
 
 #### Requires 
