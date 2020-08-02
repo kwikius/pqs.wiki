@@ -39,7 +39,7 @@ A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon
 |---|---|---|
 | impl::is_base_quantity_impl\<Qb> | true  | states that Qb fulfills the requirements below |
 
-| typefunction | result | notes | 
+| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
 |----------------| --------|  --- | 
 |  impl::get_base_quantity_id_impl\< Qb >    | IdQb | |
 | impl::make_base_quantity_exp_impl\< IdQb, R> | Eqb | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |
