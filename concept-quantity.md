@@ -54,7 +54,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 | qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 
-| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
+| alias_template | result | notes | 
 |---|---|---| 
 | [get_measurement_system](https://github.com/kwikius/pqs/wiki/typefunction-get_measurement_system)\< Q > | Sm | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
