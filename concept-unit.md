@@ -22,7 +22,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 |---|---|
 | unit\< U > | |
 
-|typefunction | returns |
+|alias_template | returns |
 |---|---|
 |get_simple_dimension\< U > | Ds | 
 |get_measurement_system\< U > | Sm | 
