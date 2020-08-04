@@ -6,8 +6,7 @@
 Instantiable signature of an abstract physical quantity with dimensional algebra <a href="#note1" id="note1back"><sup>1</sup></a>
 <a href="#note2" id="note1back"><sup>2</sup></a> operations.
 
-A dimension is a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) , 
-a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list) or a 
+A dimension is either a [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) or a 
 [custom_dimension](https://github.com/kwikius/pqs/wiki/concept-custom_dimension).
 
 ### Notation
