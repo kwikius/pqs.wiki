@@ -8,7 +8,7 @@ A class with a public member typedef named type
 #### Notation
 | typename | model of |
 |---|---|
-| Ft |      typefunction |
+| Ft |      typestruct |
 | T    | any | 
 
 | type_expression | result |

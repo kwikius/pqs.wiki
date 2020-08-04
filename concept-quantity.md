@@ -54,9 +54,9 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qJ >= qK | b | DA and provide_operator_cmp\< Qj, Qk > == true | To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 | qJ > qK | b | DA and provide_operator_cmp\< Qj, Qk > == true |  To disable, set impl::provide_operator_cmp_impl<Qj,Qk> false |
 
-| typedef | result | notes | 
+| typefunction | result | notes | 
 |---|---|---| 
-| [get_measurement_system](https://github.com/kwikius/pqs/wiki/typedef-get_measurement_system)\< Q > | Sm | The measurement_system of U |
+| [get_measurement_system](https://github.com/kwikius/pqs/wiki/typefunction-get_measurement_system)\< Q > | Sm | The measurement_system of U |
 | [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< Q >  |  D | the dimension of U |
 | [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< Q > | C | the conversion factor for U |
 | [get_simple_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_simple_dimension)\< Q >  |  Ds | the simple_dimension of U |
@@ -74,7 +74,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | --- | --- | --- | 
 | impl::is_quantity_impl< Q > | true | states that Q <br/> fulfills the requirements below|
 
-| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
+| [typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct) | result | notes | 
 |----------------| --------|  --- | 
 |  impl::get_unit_impl\< Q >    | _U_      |  |
 |  impl::get_numeric_type_impl\< Q > | _V_ |  |

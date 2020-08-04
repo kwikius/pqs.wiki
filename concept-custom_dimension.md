@@ -29,7 +29,7 @@ A custom dimension is mainly useful to create a [named_dimension](https://github
 |---|---|---|
 | impl::is_custom_dimension_impl\<Dc> | true| states that Dc fulfills the requirements below |
 
-|  typefunction |  result | notes | 
+| typestruct |  result | notes | 
 |---|---|---|
 | impl::get_simple_dimension_impl\<Dc> | Ds | dimensionally_equivalent<Ds,Dc> == true  |
 

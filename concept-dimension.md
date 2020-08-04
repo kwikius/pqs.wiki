@@ -31,7 +31,7 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 |---|---|
 | dimension\< D > | |
 
-| typedef |  result | notes |
+| typefunction |  result | notes |
 |---|---|---|
 | get_simple_dimension\<D > | Ds | |
 
@@ -57,7 +57,7 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 |---|---|---|
 | impl::is_dimension_impl\< D > |  true | states that D fulfills the requirements below |
 
-| typefunction |  result | notes |
+| typestruct |  result | notes |
 |---|---|---|
 | impl::get_simple_dimension_impl\<D > | Ds | |
 

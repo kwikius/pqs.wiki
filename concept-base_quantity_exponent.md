@@ -27,7 +27,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 |---|---|
 | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\<E> | a model of base_quantity_exponent is implicitly a model of dimension |
 
-| typedef | result | notes |
+| typefunction | result | notes |
 |---|---|---|
 | get_base_quantity\<E> | B | B is the base_quantity for E |
 | get_exponent\<E>     | R | R is the exponent of E. R is never equal to ratio<0>{} |
@@ -44,7 +44,7 @@ a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) rai
 |---|---|---|
 | impl::is_base_quantity_exponent_impl\<E> | true |states that E meest the requirements below |
 
-| typefunction | result | notes |
+| typestruct | result | notes |
 |---|---|---|
 | impl::get_base_quantity_impl\<E> | B | B is the base_quantity for E |
 | impl::get_exponent_impl\<E>     | R | R is the exponent of E. R is never equal to ratio<0>{} |

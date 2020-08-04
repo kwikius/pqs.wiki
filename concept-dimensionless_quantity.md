@@ -23,7 +23,7 @@ The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arit
 | --- | --- |
 | [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**N**_ >  | |
 
-| typedef | result | notes |
+| typefunction | result | notes |
 |---|---|---|
 | get_dimension\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 
@@ -32,7 +32,7 @@ The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arit
 |---|---|---|
 | impl::is_scalar_impl\< N > | true| states that N meets the requirements below |
 
-| typefunction | result | notes |
+| typestruct | result | notes |
 |---|---|---|
 | impl::get_dimension_impl\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 

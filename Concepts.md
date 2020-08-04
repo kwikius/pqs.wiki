@@ -21,5 +21,5 @@
 * [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe)
 * [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)
 * [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
-* [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction)
-* [identity_typefunction](https://github.com/kwikius/pqs/wiki/concept-identity_typefunction)
+* [typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct)
+* [identity_typestruct](https://github.com/kwikius/pqs/wiki/concept-identity_typestruct)

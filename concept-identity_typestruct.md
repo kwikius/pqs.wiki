@@ -9,7 +9,7 @@ A type with a member `type` typedef which refers to itself
 
 | type | model_of |
 |--- |-----|
-| T  | identity_typefunction
+| T  | identity_typestruct
 
 #### Requires 
 | type_expression | result | notes |
@@ -20,4 +20,4 @@ A type with a member `type` typedef which refers to itself
 
 | concept | 
 |---|
-| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction)\<T>
+| [typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct)\<T>

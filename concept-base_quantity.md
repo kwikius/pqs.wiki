@@ -25,7 +25,7 @@ A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon
 | base_quantity\< Qb > | |
 | [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)\<Qba,Qbb> | uses their base_quantity_ids to provide the sort order |
 
-| typedef | result | notes | 
+| typefunction | result | notes | 
 |----------------| --------|  --- | 
 |  get_base_quantity_id\< Qb >    | IdQb | |
 | make_base_quantity_exp\< Qb, R> | Eqb | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |
@@ -33,13 +33,13 @@ A base quantity <a href="#note1" id="note1back"><sup>1</sup></a> is a phenomenon
 #### Requires
 | concept | notes |
 |---|---|
-| [identity_typefunction](https://github.com/kwikius/pqs/wiki/concept-identity_typefunction)\<Qb> |  |
+| [identity_typestruct](https://github.com/kwikius/pqs/wiki/concept-identity_typestruct)\<Qb> |  |
 
 | static_constant | result | notes |
 |---|---|---|
 | impl::is_base_quantity_impl\<Qb> | true  | states that Qb fulfills the requirements below |
 
-| [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | result | notes | 
+| [typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct) | result | notes | 
 |----------------| --------|  --- | 
 |  impl::get_base_quantity_id_impl\< Qb >    | IdQb | |
 | impl::make_base_quantity_exp_impl\< IdQb, R> | Eqb | construct a [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) |

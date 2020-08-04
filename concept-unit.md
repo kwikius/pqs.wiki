@@ -22,7 +22,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 |---|---|
 | unit\< U > | |
 
-|typedef | returns |
+|typefunction | returns |
 |---|---|
 |get_simple_dimension\< U > | Ds | 
 |get_measurement_system\< U > | Sm | 
@@ -35,7 +35,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 |---|---|---|
 | impl::is_unit_impl\< U > | true | states that U meets the requirements below|
 
-|[typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | returns | notes |
+|[typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct) | returns | notes |
 |---|---|---|
 | [impl::get_measurement_system_impl](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | Sm  | the measurement system for U  |
 | [impl::get_dimension_impl](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
