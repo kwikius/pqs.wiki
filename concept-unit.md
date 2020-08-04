@@ -1,45 +1,45 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-Consists of a measurement_system, a dimension and a conversion_factor.<br/>
-
-### Reference
-https://en.wikipedia.org/wiki/Unit_of_measurement<br/>
-https://en.wikipedia.org/wiki/International_System_of_Units
+A unit <a href="#note1" id="note1back"><sup>1</sup></a> consists of a [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system),
+a  [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)
+and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor).<br/>
 
 ### Notation
 
 | type | model of | notes |
 |---|---|---|
 | U | unit | |
-| S | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
+| Sm | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 | C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
-#### Requires 
-
-| inline_constant | type | value |
-|---|---|---|
-| is_unit\< U > | bool | true |
-
-|type_function | returns | notes |
-|---|---|---|
-| [get_measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | S  | the measurement system for U  |
-| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
-| [get_conversion_factor](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< U > | C | the conversion factor for U |
-
 #### Provides
-
 | concept | notes |
 |---|---|
 | unit\< U > | |
 
-|type_function | returns | notes |
+|typedef | returns |
+|---|---|
+|get_simple_dimension\< U > | Ds | 
+|get_measurement_system\< U > | Sm | 
+|get_dimension\< U > | D |
+|get_conversion_factor\< U > | C | 
+
+#### Requires 
+
+| inline_bool_constant |  value | notes|
 |---|---|---|
-|get_simple_dimension\< U > | Ds | |
+| impl::is_unit_impl\< U > | true | states that U meets the requirements below|
+
+|[typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction) | returns | notes |
+|---|---|---|
+| [impl::get_measurement_system_impl](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system)\< U > | Sm  | the measurement system for U  |
+| [impl::get_dimension_impl](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< U >  |  D | the dimension of U |
+| [impl::get_conversion_factor_impl](https://github.com/kwikius/pqs/wiki/type_function-get_conversion_factor)\< U > | C | the conversion factor for U |
+
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Unit_of_measurement<br/>

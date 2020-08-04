@@ -1,15 +1,12 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Signature
 ``` pqs::dimension_list<base_quantity_exponent...>```
 
 #### Header file
-[#include \<pqs/type_templates/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/dimension_list.hpp)
+[#include \<pqs/concepts/associated/dimension_list.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/concepts/associated/dimension_list.hpp)
 
 #### Description
 A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) representing a dimension.
@@ -17,7 +14,7 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
 ###### Example
 
 ```c++
-   auto constexpr acc = abstract_length<> / pow<2>(abstract_time<>) ;
+   auto constexpr acc = abstract_length_v / pow<2>(abstract_time_v) ;
 
    static_assert( dimension<decltype(acc)>);
    static_assert( is_simple_dimension_list<decltype(acc)>);
@@ -37,7 +34,7 @@ A list of [base_quantity_exponents](https://github.com/kwikius/pqs/wiki/concept-
    std::cout << "acc_v1 dimension in S.I. = " << acc_str_si <<'\n';
    std::cout << "acc_v1 dimension in f.p.s = " << acc_str_fps <<'\n';
 
-   auto constexpr acc_v2 = abstract_length<> * abstract_time<-2>; // alternate form
+   auto constexpr acc_v2 = abstract_length_v * pow<-2>(abstract_time_v); // alternate form
 
    static_assert( acc_v2 == acc ); 
 
@@ -55,37 +52,15 @@ example output : acc_v1 dimension in S.I. = m⋅s⁻²
 |---|---|---|
 | Dlist | dimension_list\< [base_quantity_exponent...](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent)> | |
 
-| typename | model of | notes |
-|---|---|---|
-| Eb       | [base_quantity_exponent](https://github.com/kwikius/pqs/wiki/concept-base_quantity_exponent) | |
-
-| value | type | notes |
-|---|---|---|
-| d  | Dlist | |
-| d1  | Dlist | |
-| d2  | Dlist | |
-| dr  | Dlist | local result |
-| e   | Eb | |
-
 #### Provides
 
 | concept | notes |
 |---|---|
 | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)\< Dlist > | |
 
-| expression | result | requires | notes |
-|---|---|---|---|
-| d1 * d2 | dr       | d1 != dimensionless/d2 | |
-| d1 * d2 | dimensionless | d1 == dimensionless/d2 | |
-| d1 / d2 | dr        | d1 != d2 | |
-| d1 / d2 | dimensionless        | d1 == d2 | |
-| e * d   | dr  |  | |
-| d * e   |  dr | | |
-| d / e   |  dr | | |
-| e / d    |  dr | | |
-| d * dimensionless | d | | |
-| dimensionless * d | d | | |
-| d / dimensionless | d | | |
-| dimensionless / d | dr | | inverse of d |
+#### TODO 
+ type list functionality 
+
+
 
 

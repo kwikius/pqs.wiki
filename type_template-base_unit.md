@@ -1,9 +1,6 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Signature
 ``` base_unit<base_quantity Qb, measurement_system Sm> ``` 
@@ -12,9 +9,7 @@
 [#include <pqs/type_templates/base_unit.hpp>](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_templates/base_unit.hpp)
 
 #### Description 
-A combination of a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) and a  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)<br/>
-See https://en.wikipedia.org/wiki/Base_unit_(measurement) <br/>
-model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit)
+A model of [unit](https://github.com/kwikius/pqs/wiki/concept-unit) which combines <a href="#note1" id="note1back"><sup>1</sup></a> a [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) and a  [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)<br/>
 
 #### Example
 ```c++
@@ -31,9 +26,6 @@ int main()
 }
 sample output : ƒƫ
 ```
-
-
-
 ### Notation
 
 | typename | model_of | notes |
@@ -69,8 +61,8 @@ sample output : ƒƫ
 | Ub::name\< Cs > | str | string representing the base_unit symbol for Ub.<br/> name is initialised by get_base_unit_symbol\< Qb, Sm, Cs> |
  
 
-
-
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Base_unit_(measurement)
 
 
 

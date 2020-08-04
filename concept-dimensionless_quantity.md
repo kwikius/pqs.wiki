@@ -1,14 +1,10 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
 A type with a numeric value, existing in a dimensionless universe.<br/>
-The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types) are models of dimensionless_quantity.<br/>
-https://en.wikipedia.org/wiki/Dimensionless_quantity
+The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types) are models of dimensionless_quantity<a href="#note1" id="note1back"><sup>1</sup></a>.
 
 ### Notation
 
@@ -18,20 +14,27 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 
 | value | type  | notes |
 |-------|-------|-------|
-| n1    | N     |  |
-| n2    | N     |  |
+| n1, n2    | N     |  |
 | nres  | N     | local result  |
+| b | bool |  local result |
 
-
-#### Requires 
-
+#### Provides
 | concept | notes
 | --- | --- |
 | [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< _**N**_ >  | |
 
-| type_function | result | notes |
+| typedef | result | notes |
 |---|---|---|
-| [get_dimension](https://github.com/kwikius/pqs/wiki/type_function-get_dimension)\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
+| get_dimension\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
+
+#### Requires 
+| inline_bool_constant | value| notes |
+|---|---|---|
+| impl::is_scalar_impl\< N > | true| states that N meets the requirements below |
+
+| typefunction | result | notes |
+|---|---|---|
+| impl::get_dimension_impl\< N > | [dimensionless](https://github.com/kwikius/pqs/wiki/type-dimensionless) | |
 
 | function  | result | notes
 |---|---|---|
@@ -39,6 +42,12 @@ https://en.wikipedia.org/wiki/Dimensionless_quantity
 | n1 / n2 | nres | |
 | n1 + n2 | nres | |
 | n1 - n2 | nres | |
+| n1 < n2 | b | |
+| n1 <= n2 | b | |
+| n1 != n2 | b | |
+| n1 == n2 | b | |
+| n1 >= n2 | b | |
+| n1 > n2 | b | |
 
-#### References
-https://en.wikipedia.org/wiki/Dimensionless_quantity
+#### Notes
+<a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Dimensionless_quantity

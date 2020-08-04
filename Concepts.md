@@ -1,9 +1,6 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
   Concepts |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions) |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 ### Major concepts
 * [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity) 
@@ -24,4 +21,5 @@
 * [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe)
 * [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)
 * [meta_totally_ordered](https://github.com/kwikius/pqs/wiki/concept-meta_totally_ordered)
-* [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)
+* [typefunction](https://github.com/kwikius/pqs/wiki/concept-typefunction)
+* [identity_typefunction](https://github.com/kwikius/pqs/wiki/concept-identity_typefunction)

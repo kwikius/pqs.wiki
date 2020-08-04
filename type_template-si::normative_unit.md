@@ -1,17 +1,41 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
+
 
 #### Description
 A normative si unit is an official si_unit, as opposed to an si unit_conversion.
-The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both is a normative unit, then the result is also a normative unit.<br/>
-The multiplier of the conversion factor of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
+
+#### Example
+```c++
+#include <pqs/systems/si/force.hpp>
+
+using namespace pqs;
+
+#include <iostream>
+
+int main()
+{
+   si::force::kgf<> q1{1};
+   si::force::mN<> q2 = q1;
+
+   std::cout << q1 << " is a normative S.I. quantity = " 
+      << std::boolalpha << si::is_normative_quantity(q1) << '\n';
+   std::cout << q2 << " is a normative S.I. quantity = " 
+      << std::boolalpha << si::is_normative_quantity(q2) << '\n';
+}
+
+example output:
+1 kgf is a normative S.I. quantity = false
+9806.65 mN is a normative S.I quantity = true
+
+```
+
+The normative si unit is distinguished from unit conversions. In general , in a binary op on 2 quantities in the si system, if one or both has a normative unit, then the result also has a normative unit.<br/>
+The multiplier of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
-This is often not possible with units where the multiplier of the exponent is not 1
+This is often not possible with units where the multiplier of the exponent is not 1.
 
 #### Notation
 
@@ -37,5 +61,4 @@ This is often not possible with units where the multiplier of the exponent is no
 | get_measurement_system\< Un > | si_measurement_system|
 
 #### Notes
-
 <a id="note1" href="#note1back">[1]</a> The fact that the multiplier is 1 does not of itself guarantee that a unit is a normative si unit though.

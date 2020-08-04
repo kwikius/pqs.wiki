@@ -1,0 +1,16 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
+ [Types](https://github.com/kwikius/pqs/wiki/Types) |
+
+#### Description
+A class with a public member typedef named type
+
+#### Notation
+| typename | model of |
+|---|---|
+| Ft |      typefunction |
+| T    | any | 
+
+| type_expression | result |
+|---|---|
+| Ft::type | T |

@@ -1,24 +1,23 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
- [TypeFunctions](https://github.com/kwikius/pqs/wiki/TypeFunctions)  |
- [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) |
 
 #### Description
-Applies semantic rules to a [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe).
+Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [measurement_universe](https://github.com/kwikius/pqs/wiki/concept-measurement_universe) 
 
-https://en.wikipedia.org/wiki/System_of_measurement
+
 
 ### Notation
 
 | type | model of | notes |
 |---|---|---|
-| S | measurement_system |
+| Sm | measurement_system |
 
 #### Requires
 
 | concept | notes |
 |---|---|
-| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< S > | |
+| [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< Sm > | |
 
+#### Notes
+<a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/System_of_measurement
