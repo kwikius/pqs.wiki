@@ -15,7 +15,7 @@ a [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_l
 |---|---|---|
 | D, D1, D2 | dimension | |
 | Dres | dimension | local result |
-| Ds | simple_dimension | |
+| Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
 
 | value | type | notes |
 |---|---|---|
