@@ -3,7 +3,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description
-A class with a public member typedef named type
+A class with a public member typedef named type, usually used to implement customisation by specialising the struct
 
 #### Notation
 | typename | model of |
