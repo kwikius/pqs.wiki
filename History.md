@@ -1,7 +1,6 @@
 
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
- [TypeTemplates](https://github.com/kwikius/pqs/wiki/TypeTemplates) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 Pqs started in early 2003.  At the time, I was working on an application that required a lot of physical quantities and was finding it increasingly time consuming keeping track of the units.
