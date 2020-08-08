@@ -30,7 +30,7 @@ The c++ [inbuilt arithmetic types](https://en.cppreference.com/w/c/language/arit
 #### Requires 
 | inline_bool_constant | value| notes |
 |---|---|---|
-| impl::is_scalar_impl\< N > | true| states that N meets the requirements below |
+| impl::is_dimensionless_quantity_impl\< N > | true| states that N meets the requirements below |
 
 | typestruct | result | notes |
 |---|---|---|
