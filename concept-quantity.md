@@ -33,8 +33,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 
 | concept | notes
 | --- | --- |
-| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< Q >  | |
-| quantity\< Q >  | |
+| [scalar](https://github.com/kwikius/pqs/wiki/concept-scalar)\< Q >  | A model of quantity is implicitly a model of scalar |
 
 | operation | result | requires| notes |
 |---|---|---|---|
