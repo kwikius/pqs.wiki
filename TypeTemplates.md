@@ -4,6 +4,6 @@
 
 * [basic_quantity](https://github.com/kwikius/pqs/wiki/type_template-basic_quantity)
 * [dimension_list](https://github.com/kwikius/pqs/wiki/type_template-dimension_list)
-
 * [unit_binary_op](https://github.com/kwikius/pqs/wiki/type_template-unit_binary_op)
+* [conversion_factor]((https://github.com/kwikius/pqs/wiki/type_template-conversion_factor))
 
