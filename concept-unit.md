@@ -15,7 +15,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 | Sm | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
-| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
+| C | [conversion_factor\<...>](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
 
 #### Provides
 | concept | notes |
