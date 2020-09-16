@@ -17,7 +17,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | Sm |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
-
+| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) | |
 
 | value | type | notes 
 |---- | ---- | --- |
@@ -27,12 +27,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | qR | Qr | local result|
 | vR | Vr | local result |
 | v | V  | The numeric value of **_q_** |
-| N, D | int|  |
 | b | bool | |
-
-| type_alias | type | notes |
-|---|---|---|
-| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)\< N , D > | |
 
 #### Provides
 
@@ -86,8 +81,6 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | function | result | notes |
 | ---------| --------| -----------|
 | get_numeric_value( q ) | v |  |
-
-
 
 #### Relation of numeric value of quantities of same dimension\:
 For a model of quantity q, the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) is the factor by which to multiply the numeric_value of q, to convert q to a dimensionally_equivalent quantity in the same measurement system, with a  conversion_factor that evaluates to 1.<br/>
