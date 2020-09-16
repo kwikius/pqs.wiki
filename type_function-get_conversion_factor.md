@@ -6,7 +6,7 @@
  [InlineConstants](https://github.com/kwikius/pqs/wiki/InlineConstants) | 
 
 #### Description
-Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_templates-conversion_factor) attribute of an entity
+Return the [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) attribute of an entity
 
 #### Header
 [#include pqs/type_functions/get_conversion_factor.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_conversion_factor.hpp)
