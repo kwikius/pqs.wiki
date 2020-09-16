@@ -17,7 +17,7 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | Sm |  [measurement_system](https://github.com/kwikius/pqs/wiki/type_function-get_measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
-| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
+
 
 | value | type | notes 
 |---- | ---- | --- |
@@ -29,6 +29,10 @@ A measurable quantity <a href="#note1" id="note1back"><sup>1</sup></a> with a [u
 | v | V  | The numeric value of **_q_** |
 | N, D | int|  |
 | b | bool | |
+
+| type_alias | type | notes |
+|---|---|---|
+| C | [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)\< N , D > | |
 
 #### Provides
 
