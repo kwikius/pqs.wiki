@@ -6,8 +6,8 @@ The imperial system currently implements a default behaviour which combines ad h
 
 In the natural units system I plan a different semantic again making all quantities coherent using the mechanisms I experimented with in my quan library as shown here:
 
-https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/make_coherent.cpp
-https://github.com/kwikius/quan-trunk/blob/master/quan/fixed_quantity/operations/make_coherent.hpp
-https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_Incoherent_units_idea.cpp
+https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/make_coherent.cpp <br>
+https://github.com/kwikius/quan-trunk/blob/master/quan/fixed_quantity/operations/make_coherent.hpp <br>
+https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_Incoherent_units_idea.cpp <br>
 
 Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https://github.com/kwikius/pqs/tree/master/src/include/pqs/systems) directory for more details.
