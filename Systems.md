@@ -18,4 +18,4 @@ Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https:/
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement) N.B :  I extend the idea of coherence to include units with [conversion_factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) whose multiplier is 1 and a non zero rational base 10 exponent, since this can be expressed without runtime loss of precision in C++. A simple example of this type of unit is the unit for a length in millimetres rather than metres.
 
-- <a id="note2" href="#note1back">[2]</a> More detailed documemtation of the semantic-customisation implementation is planned.
+- <a id="note2" href="#note1back">[2]</a> More detailed documentation on implementing custom semantics for a measurement_system is planned.
