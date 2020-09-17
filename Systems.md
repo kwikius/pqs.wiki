@@ -2,4 +2,12 @@
 
 PQS has implemented 2 systems, the SI system and the imperial system with support for a further one natural units to be added. To some extent these are as they are to show the flexibility of the library in regards to customising the semantics of the library.
 
+The imperial system currently implements a default behaviour which combines ad hoc units in arbitrary ways ( This was for compatibility with mp-units, but ultimately it may be best to make the si semantiv the default), while the si system imposes a discipline where incoherent units ( which are provided in the librray) are converted to coherent units in any binary operation involving coherent and incoherent units. This semantic is I believe compatible with the spirit of the SI, which sees incoherent units as legacy units.
+
+In the natural syatem I plan a different semantic again making all quantities coherent using the mechanisms I experimented with in my quan library as shown here:
+
+https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/make_coherent.cpp
+https://github.com/kwikius/quan-trunk/blob/master/quan/fixed_quantity/operations/make_coherent.hpp
+https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_Incoherent_units_idea.cpp
+
 Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https://github.com/kwikius/pqs/tree/master/src/include/pqs/systems) directory for more details.
