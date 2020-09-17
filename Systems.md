@@ -18,6 +18,7 @@ https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_In
 Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https://github.com/kwikius/pqs/tree/master/src/include/pqs/systems) directory for more details.
 
 #### Notes
-- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement) N.B :  he idea of coherence is extended to include units with [conversion_factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) whose multiplier is 1 and a non zero rational base 10 exponent. since these units retain this notation of coherence in multiplication( the exponents are just added and the result remains coherent in the extended sense) A simple example of this type of unit is the unit for a length in millimetres rather than metres.
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement) <br>
+_**N.B :  The idea of coherence is extended to include units with [conversion_factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) whose multiplier is 1 and a non zero rational base 10 exponent. since these units retain this notation of coherence in multiplication( the exponents are just added and the result remains coherent in the extended sense) A simple example of this type of unit is the unit for a length in millimetres rather than metres.**_
 
 - <a id="note2" href="#note1back">[2]</a> More detailed documentation on implementing custom semantics for a measurement_system is planned.
