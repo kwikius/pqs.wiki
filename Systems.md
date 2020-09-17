@@ -4,7 +4,7 @@ PQS has implemented 2 [measurement_systems](https://github.com/kwikius/pqs/wiki/
 
 The imperial system currently implements a default behaviour which combines ad hoc units in arbitrary ways ( This was for compatibility with mp-units, but ultimately it may be best to make the si semantic the default), while the si system imposes a discipline where incoherent units <a href="#note1" id="note1back"><sup>1</sup></a> ( which are provided for in the SI system library) are converted to coherent units in any binary operation involving coherent and incoherent units. This semantic is I believe compatible with the spirit of the SI, which sees incoherent units as legacy units. I explain more about this si semantic here: https://github.com/mpusz/units/pull/55
 
-In the natural units system I plan a different semantic again making all quantities coherent using the mechanisms I experimented with in my quan library as shown here:
+In the natural units system I plan a different semantic again making all quantities coherent using the mechanisms I experimented with in my [quan](https://github.com/kwikius/quan-trunk) library as shown here:
 
 https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/make_coherent.cpp <br>
 https://github.com/kwikius/quan-trunk/blob/master/quan/fixed_quantity/operations/make_coherent.hpp <br>
