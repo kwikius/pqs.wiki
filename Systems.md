@@ -1,6 +1,6 @@
 #### Systems
 
-PQS has implemented 2 measurement_systems, the SI system and the imperial system with support for a further one, [natural units](https://en.wikipedia.org/wiki/Natural_units) , to be added. To some extent these are as they are to show the flexibility of the library in regards to customising the semantics of the library for different measurement systems.
+PQS has implemented 2 [measurement_systems](https://github.com/kwikius/pqs/wiki/concept-measurement_system), the SI system and the imperial system with support for a further one, [natural units](https://en.wikipedia.org/wiki/Natural_units) , to be added. To some extent these are as they are to show the flexibility of the library in regards to customising the semantics of the library for different measurement systems.
 
 The imperial system currently implements a default behaviour which combines ad hoc units in arbitrary ways ( This was for compatibility with mp-units, but ultimately it may be best to make the si semantic the default), while the si system imposes a discipline where incoherent units ( which are provided for in the SI system library) are converted to coherent units in any binary operation involving coherent and incoherent units. This semantic is I believe compatible with the spirit of the SI, which sees incoherent units as legacy units.
 
