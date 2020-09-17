@@ -14,4 +14,4 @@ https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_In
 Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https://github.com/kwikius/pqs/tree/master/src/include/pqs/systems) directory for more details.
 
 #### Notes
-- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement) N.B :  I extend the idea of coherence to include units with conversion_factors with a multiplier of 1 and a rational base 10 exponent, since this can be expressed without runtime loss in C++.
