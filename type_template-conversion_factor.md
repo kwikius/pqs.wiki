@@ -19,7 +19,9 @@ In the library, the conversion factor is represented as a rational number, raise
 let **_a_**, **_b_** be rational numbers.<br/>
 let _**k**_ be the conversion factors value then \:
 
-_**k**_ = **_a_** * 10 <sup>**_b_**</sup> 
+_**k**_ = **_a_** * 10 <sup>**_b_**</sup>
+
+Within the conversion_factor type **_a_** is known as the _multiplier_ and **_b_** is known as the _exponent_.
 
 Conversion factors can be easily composed using `constexpr` runtime math operations on them and their exponents and multipliers.
 ###### Example
