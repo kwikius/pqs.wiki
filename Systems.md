@@ -2,7 +2,7 @@
 
 PQS has implemented 2 [measurement_systems](https://github.com/kwikius/pqs/wiki/concept-measurement_system), the [SI system](https://en.wikipedia.org/wiki/International_System_of_Units) and the [Imperial system](https://en.wikipedia.org/wiki/Imperial_units) , with support for a further one, [natural units](https://en.wikipedia.org/wiki/Natural_units) , to be added. To some extent these are as they are to show the flexibility of the library in regards to customising the semantics of the library for different measurement systems.
 
-The imperial system currently implements a default behaviour which combines ad hoc units in arbitrary ways ( This was for compatibility with mp-units, but ultimately it may be best to make the si semantic the default), while the si system imposes a discipline where incoherent units ( which are provided for in the SI system library) are converted to coherent units in any binary operation involving coherent and incoherent units. This semantic is I believe compatible with the spirit of the SI, which sees incoherent units as legacy units. I explain more about this si semantic here: https://github.com/mpusz/units/pull/55
+The imperial system currently implements a default behaviour which combines ad hoc units in arbitrary ways ( This was for compatibility with mp-units, but ultimately it may be best to make the si semantic the default), while the si system imposes a discipline where incoherent units <a href="#note1" id="note1back"><sup>1</sup></a> ( which are provided for in the SI system library) are converted to coherent units in any binary operation involving coherent and incoherent units. This semantic is I believe compatible with the spirit of the SI, which sees incoherent units as legacy units. I explain more about this si semantic here: https://github.com/mpusz/units/pull/55
 
 In the natural units system I plan a different semantic again making all quantities coherent using the mechanisms I experimented with in my quan library as shown here:
 
@@ -12,3 +12,6 @@ https://github.com/kwikius/quan-trunk/blob/master/quan/meta/log10_ratio.hpp <br>
 https://github.com/kwikius/quan-trunk/blob/master/quan_matters/examples/log10_Incoherent_units_idea.cpp <br>
 
 Further documentation is planned. Meanwhile consult the [\<pqs/systems>](https://github.com/kwikius/pqs/tree/master/src/include/pqs/systems) directory for more details.
+
+#### Notes
+- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
