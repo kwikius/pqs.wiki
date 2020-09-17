@@ -7,7 +7,7 @@
 
 Welcome to PQS , C++ library for modelling physical quantities. 
 
-* [Systems](https://github.com/kwikius/pqs/wiki/Systems) |
+* [Systems](https://github.com/kwikius/pqs/wiki/Systems) 
 * [Concepts](https://github.com/kwikius/pqs/wiki/Concepts)
 * [Types](https://github.com/kwikius/pqs/wiki/Types)
 
