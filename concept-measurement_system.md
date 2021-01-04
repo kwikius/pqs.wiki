@@ -23,7 +23,7 @@ Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [me
 
 |inline_string_constant | value | notes |
 |---|---|---|
-| get_base_unit_symbol\< Qb, Sm, Cs > | the string for the base_unit of Qb in the encoding specified by Cs | Required for all base_units of Sm |
+| get_base_unit_symbol\< Qb, Sm, Cs > | the string for the base_unit whose base_quantity is Qb in the encoding specified by Cs | Required for all base_units of Sm |
 
 #### Notes
 <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/System_of_measurement
