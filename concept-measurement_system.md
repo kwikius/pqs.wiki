@@ -12,6 +12,8 @@ Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [me
 | type | model of | notes |
 |---|---|---|
 | Sm | measurement_system |
+| qB | base_unit in set of base units for Sm| 
+| Cs | character_encoding | 
 
 #### Requires
 
@@ -19,8 +21,9 @@ Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [me
 |---|---|
 | [identity_meta_function](https://github.com/kwikius/pqs/wiki/concept-identity_meta_function)\< Sm > | |
 
-
-TODO get_base_unit_symbol requirement
+|inline_string_constant | value | notes |
+|---|---|---|
+| get_base_unit_symbol\< Qb, Sm, Cs > | the string for the baseunit Qb in the encoding specified by Charset | Required for all base_units of Sm |
 
 #### Notes
 <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/System_of_measurement
