@@ -12,7 +12,7 @@ Applies semantic rules <a href="#note1" id="note1back"><sup>1</sup></a> to a [me
 | type | model of | notes |
 |---|---|---|
 | Sm | measurement_system |
-| qB | in set of [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) of base unit for Sm| 
+| qB | in set of [base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) of [base unit](https://github.com/kwikius/pqs/wiki/base_unit) for Sm| 
 | Cs | character_encoding | 
 
 #### Requires
