@@ -8,7 +8,7 @@ The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wik
 There are 2 classes of unit in the SI system; coherent units and non-coherent units <a href="#note1" id="note1back"><sup>1</sup></a>
 
 ### Normative units
-pqs.SI defines a third class of units called normative units, which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ).
+pqs.SI defines a third class of units called normative units, which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ). Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/prefixes.html) are all normative units
 
 ### Unit conversions
 
