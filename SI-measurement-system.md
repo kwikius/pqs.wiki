@@ -7,10 +7,10 @@ The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wik
 
 There are 2 classes of unit in the SI system; coherent units and non-coherent units <a href="#note1" id="note1back"><sup>1</sup></a>
 
-#### normative units
+### Normative units
 pqs.SI defines a third class of units called normative units, which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ).
 
-### unit_conversions
+### Unit conversions
 
 pqs.SI defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the foot length unit. It also incidentally may include units that happen to be normative in tems of their conversion factor but are known by other names in another unit system.
 
