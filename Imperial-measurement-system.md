@@ -1,1 +1,1 @@
-The PQS implementatio of an Imperial measurement system
+The PQS implementation of an Imperial [measurement system](https://github.com/kwikius/pqs/wiki/concept-measurement_system)
