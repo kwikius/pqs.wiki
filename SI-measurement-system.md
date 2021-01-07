@@ -10,5 +10,9 @@ There are 2 classes of unit in the SI system; coherent units and non-coherent un
 #### normative units
 pqs.SI defines a third class of units called normative units, which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ).
 
+### unit_conversions
+
+pqs.SI defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the foot length unit. It also incidentally may include units that happen to be normative in tems of their conversion factor but are known by other names in another unit system.
+
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
