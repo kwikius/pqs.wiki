@@ -6,7 +6,7 @@ To exercise the concepts in the library the following measurement systems have s
 * [SI measurement system](https://github.com/kwikius/pqs/wiki/SI-measurement-system)
 * [Imperial measurement system](https://github.com/kwikius/pqs/wiki/Imperial-measurement-system)
 
-TODO: Fold the follwoing into the documentaion for the various measurement systems.
+TODO: Fold the following text into the documentation for the various measurement systems.
 
 PQS has implemented 2 [measurement_systems](https://github.com/kwikius/pqs/wiki/concept-measurement_system), the [SI system](https://en.wikipedia.org/wiki/International_System_of_Units) and the [Imperial system](https://en.wikipedia.org/wiki/Imperial_units) , with support for a further one, [natural units](https://en.wikipedia.org/wiki/Natural_units) , to be added. 
 
