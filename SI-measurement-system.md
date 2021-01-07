@@ -15,7 +15,7 @@ pqs.SI defines a class of normative units, which includes both coherent units an
 pqs.SI defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to be normative in terms of their conversion factor but represent units in another unit system.
    
 ### Semantics of operations
-  pqs.SI operations are designed to favour Normative units over unit_conversions and in fact a unit_conversion may be converted to a normative_unit automatically in a binary operation.
+  pqs.SI operations are designed to favour normative units over unit conversions and in fact a unit_conversion may be converted to a normative_unit automatically in a binary operation.
 
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
