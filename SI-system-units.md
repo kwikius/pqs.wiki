@@ -29,4 +29,4 @@ PQS defines another class of units which includes non-coherent units that are no
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
 - <a id="note2" href="#note2back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes) are all normative units.
-- <a id="note3" href="#note3back">[3]</a> All base units are also normative units. Specifically a base_unit is also a normative_unit whose conversion factor is 1.
+- <a id="note3" href="#note3back">[3]</a> All base units are also normative units. Specifically a base_unit is also a normative_unit  and has  a conversion factor of 1.
