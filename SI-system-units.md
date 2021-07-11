@@ -5,7 +5,7 @@ Officially there are 2 classes of unit in the SI system, coherent units and non-
 The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually those with conversion factors that are not a simple power of 10) are excluded. In pqs the units that are allowed as official SI units are called normative units. 
 
 #### Coherent units
-coherent units consist entirely of some dimensional product of [base_units](https://github.com/kwikius/pqs/wiki/SI-system-units/_edit#base-units). There is no need for conversion factors including powers of ten.
+coherent units consist entirely of some product of [base_units](https://github.com/kwikius/pqs/wiki/SI-system-units/_edit#base-units). There is no use of conversion factors (including coherent conversion factors).
 
 #### Incoherent units
 Incoherent units are related to coherent units by mean of a conversion factor which can convert their numeric value to some value expressed in coherent units.
