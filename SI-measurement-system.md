@@ -7,7 +7,11 @@ The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wik
 
 
 ### Semantics of operations
+
 Note : Understanding the semantics requires an understanding of [how PQS organises unit classes](https://github.com/kwikius/pqs/wiki/PQS-SI-system-units-classes)
+
+
+The semantics follows the SI logic that normative units should be favoured over unit conversions.
 
 The SI system classes units into si units and non-si units. Note that both quantities with si units and quantities with non si units can be modelled in the SI system. 
 
