@@ -25,4 +25,4 @@ pqs.SI defines another class of units which includes non-coherent units that are
    
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
-- <a id="note2" href="#note1back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/prefixes.html) are all normative units.
+- <a id="note2" href="#note1back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes) are all normative units.
