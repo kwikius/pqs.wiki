@@ -15,7 +15,7 @@ The SI distinction into coherent and incoherent units is slightly confusing sinc
 
 * [Normative units](#normative-units)
 * [Base units](#base-units) 
-* [unit conversions](#unit-conversions).
+* [Unit conversions](#unit-conversions).
 
 #### Normative units
 Official units allowed for use in the SI , which includes both official coherent units and official coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
