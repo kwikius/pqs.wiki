@@ -18,16 +18,15 @@ The SI distinction into coherent and incoherent units is slightly confusing sinc
 * [Unit conversions](#unit-conversions).
 
 #### Normative units
-Official units allowed for use in the SI , which includes both official coherent units and official coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
+Official units allowed for use in the SI , which includes both official coherent units and official coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note2back"><sup>2</sup></a>.
 
 #### Base Units 
-The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are well known. Each SI base unit is associated with a [base quantity].(https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
-All base units are also normative units.
-Specifically a base_unit is also a normative_unit whose conversion factor is 1.
+ The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are well known.<a href="#note3" id="note3back"><sup>3</sup></a> Each SI base unit is associated with a [base quantity].(https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
 
 #### Unit conversions
 PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to be normative in terms of their conversion factor but represent units in another unit system.
    
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
-- <a id="note2" href="#note1back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes) are all normative units.
+- <a id="note2" href="#note2back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes) are all normative units.
+- <a id="note3" href="#note3back">[3]</a> All base units are also normative units. Specifically a base_unit is also a normative_unit whose conversion factor is 1.
