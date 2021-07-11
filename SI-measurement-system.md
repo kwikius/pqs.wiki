@@ -10,3 +10,5 @@ The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wik
 
  PQS makes use of the distinction between si and non si units in its semantics of operations for its si system implementation. Binary operations are designed to favour normative units over unit conversions and a unit_conversion may be converted to a normative_unit automatically in a binary operation.  In cases where  it is unclear what result unit should be returned Si units are favoured.
 
+ * [Si Units](https://github.com/kwikius/pqs/wiki/SI-system-units)
+
