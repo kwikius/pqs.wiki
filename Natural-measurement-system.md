@@ -1,1 +1,1 @@
-pqs implmemnatation of a Natural measurements system.
+pqs implementation of a Natural measurements system.
