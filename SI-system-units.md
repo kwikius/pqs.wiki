@@ -11,7 +11,7 @@ Incoherent units are related to coherent units by mean of a conversion factor wh
 
 ## pqs implementation of units in the SI system.
 
-The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded. PQS classifies units into 3 classes: 
+The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded, therefore PQS classifies units for use with the SI system into 3 classes: 
 
 * [Normative units](#normative-units)
 * [Base units](#base-units) 
