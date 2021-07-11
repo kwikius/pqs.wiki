@@ -1,7 +1,7 @@
 
 ## SI units
 
-Officially there are 2 classes of unit in the SI system, coherent units and non-coherent units <a href="#note1" id="note1back"><sup>1</sup></a>. The SI also acknowledges other units outside the si which are associated with si units by means of conversion factors.
+Officially there are 2 classes of unit in the SI system, [coherent units](https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)) and [non-coherent](https://en.wikipedia.org/wiki/International_System_of_Units#Coherent_and_non-coherent_SI_units) units <a href="#note1" id="note1back"><sup>1</sup></a>. The SI also acknowledges other units outside the si which are associated with si units by means of conversion factors.
 
 #### Coherent units
 Coherent units consist entirely of some product of [base_units](https://github.com/kwikius/pqs/wiki/SI-system-units/_edit#base-units). There is no use of conversion factors (including coherent conversion factors).
