@@ -1,8 +1,7 @@
-## pqs implementation of units in the SI system
+
+## SI units
 
 Officially there are 2 classes of unit in the SI system, coherent units and non-coherent units <a href="#note1" id="note1back"><sup>1</sup></a>. The SI also acknowledges other units outside the si which are associated with si units by means of conversion factors.
-
-The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually those with conversion factors that are not a simple power of 10) are excluded. In pqs the units that are allowed as official SI units are called normative units. 
 
 #### Coherent units
 coherent units consist entirely of some product of [base_units](https://github.com/kwikius/pqs/wiki/SI-system-units/_edit#base-units). There is no use of conversion factors (including coherent conversion factors).
@@ -10,9 +9,9 @@ coherent units consist entirely of some product of [base_units](https://github.c
 #### Incoherent units
 Incoherent units are related to coherent units by mean of a conversion factor which can convert their numeric value to some value expressed in coherent units.
 
-Without contradicting the official definition, the example pqs SI system uses 3 C++ types to represent units within it's implementation.
+## pqs implementation of units in the SI system.
 
-These are normative units , base units and unit_conversions.
+The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually those with conversion factors that are not a simple power of 10) are excluded. In pqs the units ( including coherent units and non cpherent units) that are allowed as official SI units are called normative units. In pqs  units that lie outside the officially allowed SI units definitions are called unit_conversions.
 
 #### Normative units
 Units allowed for use in the SI , which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
