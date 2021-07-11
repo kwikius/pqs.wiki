@@ -24,7 +24,7 @@ Official units allowed for use in the SI , which includes both official coherent
 The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are a subset of normative units, <a href="#note3" id="note3back"><sup>3</sup></a> where each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities). The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
 
 #### Unit conversions
-PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to be normative in terms of their conversion factor but represent units in another unit system.
+PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to look normative in terms of their conversion factor but represent units in another unit system.
    
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
