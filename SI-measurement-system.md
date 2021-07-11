@@ -3,7 +3,7 @@
   [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
-The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wikipedia.org/wiki/International_System_of_Units).
+The PQS implementation of the [SI system of measurement](https://en.wikipedia.org/wiki/International_System_of_Units).
 
 
 ### Semantics of operations
