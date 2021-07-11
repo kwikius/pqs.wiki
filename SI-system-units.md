@@ -11,17 +11,17 @@ Incoherent units are related to coherent units by mean of a conversion factor wh
 
 ## pqs implementation of units in the SI system.
 
-The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded. PQS classifies units into 3 classes Normative units,, base_units and unit conversions.
+The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded. PQS classifies units into 3 classes Normative units, base_units and unit conversions.
 
 #### Normative units
-Units allowed for use in the SI , which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
+incoherent units allowed for use in the SI , which includes official si units, both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
 
 #### Base Units 
 The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are well known. Each SI base unit is associated with a [base quantity].(https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
 Specifically a base_unit is also a normative_unit whose conversion factor is 1.
 
 #### Unit conversions
-pqs.SI defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to be normative in terms of their conversion factor but represent units in another unit system.
+PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to be normative in terms of their conversion factor but represent units in another unit system.
    
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
