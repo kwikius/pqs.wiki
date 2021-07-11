@@ -11,7 +11,7 @@ Officially there are 2 classes of unit in the SI system; coherent units and non-
 PQS makes use of the distinction between si and non si units in its semantics of operations for its si system implementation. In cases where  it is unclear what result unit should be returned Si units are favoured.
 
 #### Coherent units
-coherent units consist entirely of some combination of base_units. There is no need for conversion factors including powers of ten.
+coherent units consist entirely of some product of base_units. There is no need for conversion factors including powers of ten.
 
 #### Incoherent units
 Incoherent units are related to coherent units by mean of a conversion factor which can convert their numeric value to some value expressed in coherent units.
