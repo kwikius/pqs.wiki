@@ -19,7 +19,10 @@ The SI distinction into coherent and incoherent units is slightly confusing sinc
 * [Unit conversions](#unit-conversions).
 
 #### Normative units
+
 Official units allowed for use in the SI , which includes both official coherent units and official non coherent units (where the conversion_factor consists of 10 raised to an integer power e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note2back"><sup>2</sup></a>.
+[pqs::si::normative_unit\<...\>](https://github.com/kwikius/pqs/wiki/type_template-si::normative_unit)
+
 
 #### Base Units 
 The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are a subset of normative units, <a href="#note3" id="note3back"><sup>3</sup></a> where each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities). The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
