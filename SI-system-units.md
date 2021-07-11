@@ -11,7 +11,7 @@ Incoherent units are related to coherent units by mean of a conversion factor wh
 
 ## pqs implementation of units in the SI system.
 
-The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually those with conversion factors that are not a simple power of 10) are excluded. In pqs the units ( including coherent units and non cpherent units) that are allowed as official SI units are called normative units. In pqs  units that lie outside the officially allowed SI units definitions are called unit_conversions.
+The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually those with conversion factors that are not a simple power of 10) are excluded. In pqs the units ( including coherent units and non cpherent units) that are allowed as official SI units are called normative units. In pqs  units that lie outside the officially allowed SI units definitions are called unit_conversions. Informally these are usually legacy units from older measurement systems.
 
 #### Normative units
 Units allowed for use in the SI , which includes both coherent units and coherent units multiplied by 10 raised to an integer power ( e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note1back"><sup>2</sup></a>.
