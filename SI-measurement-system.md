@@ -8,7 +8,8 @@ The PQS implementation (pqs.SI) of the [SI system of measurement](https://en.wik
 ### Semantics of operations
  The SI system classes units into si units and non-si units. Note that both quantities with si units and quantities with non si units can be modelled in the SI system, but preference is given to si units. 
 
- PQS makes use of the distinction between si and non si units in its semantics of operations for its si system implementation. Binary operations are designed to favour normative units over unit conversions and a unit_conversion may be converted to a normative_unit automatically in a binary operation.  In cases where  it is unclear what result unit should be returned Si units are favoured.
+ PQS makes use of the distinction between si and non si units in its semantics of operations for its si system implementation. Binary operations are designed to favour normative units over unit conversions and a unit_conversion may be converted to a normative_unit automatically in a binary operation.  In cases where  it is unclear what result unit should be returned Si units are favoured. This reflects the rules in the SI that "Only SI units and those units recognized for use with the SI are used to express the values of
+quantities"
 
  * [Si Units](https://github.com/kwikius/pqs/wiki/SI-system-units)
 
