@@ -18,6 +18,7 @@ Official units allowed for use in the SI , which includes both official coherent
 
 #### Base Units 
 The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are well known. Each SI base unit is associated with a [base quantity].(https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities) The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
+All base units are also normative units.
 Specifically a base_unit is also a normative_unit whose conversion factor is 1.
 
 #### Unit conversions
