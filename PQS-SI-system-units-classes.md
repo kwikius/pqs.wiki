@@ -5,7 +5,7 @@
 The SI system identifies 2 classes of unit, [coherent units](https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)) and [non-coherent](https://en.wikipedia.org/wiki/International_System_of_Units#Coherent_and_non-coherent_SI_units) units <a href="#note1" id="note1back"><sup>1</sup></a>. The SI also acknowledges other units outside the si which are associated with si units by means of [conversion factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor), which are also non coherent units .
 
 #### Coherent units
-Coherent units consist entirely of some product of [base_units](https://github.com/kwikius/pqs/wiki/base_unit). There is no use of conversion factors (including integer powers of 10).
+Coherent units consist entirely of some product of SI [base_units](https://github.com/kwikius/pqs/wiki/base_unit). There is no use of conversion factors (including integer powers of 10).
 
 #### Incoherent units
 Incoherent units are related to coherent units by means of a conversion factor which can convert their numeric value to some value expressed in coherent units.
