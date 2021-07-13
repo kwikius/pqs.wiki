@@ -46,7 +46,7 @@ This is often not possible with units where the multiplier of the exponent is no
 | typename | model of | notes |
 |---|---|---|
 |   D |  [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
-| E  | Base10Exponent |
+| E  | [exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10) |
 
 | typename | type | notes |
 |---|---|---|
