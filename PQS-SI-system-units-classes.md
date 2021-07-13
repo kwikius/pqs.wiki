@@ -13,7 +13,7 @@ Incoherent units are related to coherent units by means of a conversion factor w
 ## SI units in PQS
 
 The SI distinction into coherent and incoherent units allows incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while excluding other units ( usually legacy units, generally with conversion factors that are not a simple power of 10).
-PQS clarifies the distinction between first class and second class units by classifying first class SI units as SI normative units and second class units as unit conversions
+PQS clarifies the distinction between allowed and non allowed units by classifying allowed SI units as SI normative units and non allowed units as unit conversions
 
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
 * [Unit conversions](#unit-conversions).
