@@ -6,7 +6,7 @@ A normative si unit is an official si_unit. The exponent of the [conversion fact
 The multiplier of the conversion_factor is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
-This is often not possible with units where the multiplier of the exponent is not 1.
+This is often not possible with units with conversion factors where the multiplier of the exponent is not 1.
 
 #### Signature
 `si::normative_unit<`[dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)`,`[exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)`>`
