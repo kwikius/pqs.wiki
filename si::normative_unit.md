@@ -2,7 +2,7 @@
  [SI System](https://github.com/kwikius/pqs/wiki/SI-measurement-system)|
 
 #### Description
-A normative si unit is an official si_unit, as opposed to an si unit_conversion. The exponent of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always an integer.
+A normative si unit is an official si_unit. The exponent of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always an integer.
 The multiplier of the conversion_factor is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
 An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
