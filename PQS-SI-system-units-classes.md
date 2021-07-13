@@ -13,9 +13,7 @@ PQS defines another class of units which includes non-coherent units that are no
 
 #### Notes
 
-- <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
-
-   The SI system identifies 2 classes of unit, [coherent units](https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)) and [non-coherent](https://en.wikipedia.org/wiki/International_System_of_Units#Coherent_and_non-coherent_SI_units) units . The SI also acknowledges other units outside the SI which are associated with SI units by means of [conversion factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor), which are also non coherent units .
+- <a id="note1" href="#note1back">[1]</a> The SI system identifies 2 classes of unit, [coherent units](https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)) and [non-coherent](https://en.wikipedia.org/wiki/International_System_of_Units#Coherent_and_non-coherent_SI_units) units . The SI also acknowledges other units outside the SI which are associated with SI units by means of [conversion factors](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor), which are also non coherent units .
 
    #### Coherent units
    Coherent units consist entirely of some product of SI [base_units](https://github.com/kwikius/pqs/wiki/base_unit). There is no use of    conversion factors (including integer powers of 10).
