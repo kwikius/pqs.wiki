@@ -8,23 +8,18 @@ The SI system identifies 2 classes of unit, [coherent units](https://en.wikipedi
 Coherent units consist entirely of some product of [base_units](https://github.com/kwikius/pqs/wiki/SI-system-units/_edit#base-units). There is no use of conversion factors (including integer powers of 10).
 
 #### Incoherent units
-Incoherent units are related to coherent units by mean of a conversion factor which can convert their numeric value to some value expressed in coherent units.
+Incoherent units are related to coherent units by means of a conversion factor which can convert their numeric value to some value expressed in coherent units.
 
 ## pqs implementation of units in the SI system.
 
 The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded, therefore PQS classifies units for use with the SI system into 3 classes: 
 
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
-* [Base units](#base-units) 
+* [Base units](https://github.com/kwikius/pqs/wiki/si::base_unit) 
 * [Unit conversions](#unit-conversions).
-
-#### Base Units 
-The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are a subset of normative units, <a href="#note3" id="note3back"><sup>3</sup></a> where each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities). The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
 
 #### Unit conversions
 PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to look normative in terms of their conversion factor but represent units in another unit system. The SI system considers these units second class citizens and does not recommend their use in calculations.
-   
+
 #### Notes
 - <a id="note1" href="#note1back">[1]</a> https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)
-- <a id="note2" href="#note2back">[2]</a> SI Units made using the [standard SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes) are all normative units.
-- <a id="note3" href="#note3back">[3]</a> All base units are also normative units. Specifically a base_unit is also a normative_unit  and has  a conversion factor of 1.
