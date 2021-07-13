@@ -2,7 +2,7 @@
  [SI System](https://github.com/kwikius/pqs/wiki/SI-measurement-system)|
 
 #### Description
-A normative si unit is an official si_unit, as opposed to an si unit_conversion. Normative units include both official coherent units and official non coherent units (where the conversion_factor consists of 10 raised to an integer power e.g 1 millimetre is 1 metre *10^-3 )
+A normative si unit is an official si_unit, as opposed to an si unit_conversion. Normative units include both official SI coherent units and official SI non coherent units (where the conversion_factor consists of 10 raised to an integer power e.g 1 millimetre is 1 metre *10^-3 )
 
 #### Signature
 `si::normative_unit<`[dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)`,`[exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)`>`
