@@ -2,9 +2,14 @@
  [Concepts](https://github.com/kwikius/pqs/wiki/Concepts) |
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
-
 #### Description
 A normative si unit is an official si_unit, as opposed to an si unit_conversion.
+
+#### Signature
+`si::normative_unit<`[dimension](https://github.com/kwikius/pqs/wiki/concept-dimension)`,`[exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)`>`
+
+#### Header
+#include \<[pqs/systems/si/unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/unit.hpp)> 
 
 #### Example
 ```c++
