@@ -14,15 +14,9 @@ Incoherent units are related to coherent units by mean of a conversion factor wh
 
 The SI distinction into coherent and incoherent units is slightly confusing since it explicitly defines some incoherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while other units ( usually legacy units, often with conversion factors that are not a simple power of 10) are excluded, therefore PQS classifies units for use with the SI system into 3 classes: 
 
-* [Normative units](#normative-units)
+* [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
 * [Base units](#base-units) 
 * [Unit conversions](#unit-conversions).
-
-#### Normative units
-
-Official units allowed for use in the SI , which includes both official coherent units and official non coherent units (where the conversion_factor consists of 10 raised to an integer power e.g 1 millimetre is 1 metre *10^-3 ) <a href="#note2" id="note2back"><sup>2</sup></a>.
-[pqs::si::normative_unit\<...\>](https://github.com/kwikius/pqs/wiki/type_template-si::normative_unit)
-
 
 #### Base Units 
 The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are a subset of normative units, <a href="#note3" id="note3back"><sup>3</sup></a> where each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities). The base unit ties the quantity to some physical measurement of the base quantity such that a numeric value expressed in the base unit can represent a defined measure of the quantity.
