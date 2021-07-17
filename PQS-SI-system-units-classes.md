@@ -8,9 +8,6 @@ PQS clarifies the distinction between allowed and non allowed units by classifyi
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
 * [Unit conversions](https://github.com/kwikius/pqs/wiki/si::unit_conversion).
 
-#### Unit conversions
-PQS defines another class of units which includes non-coherent units that are not normative units. This class includes all the units from other measurements systems , such as the 'foot' length unit. It also incidentally may include units that happen to look normative in terms of their conversion factor but represent units in another unit system. The SI system considers these units second class citizens and does not recommend their use in calculations.
-
 #### Notes
 
 - <a id="note1" href="#note1back">[1]</a> The SI system identifies 2 classes of unit, [coherent units](https://en.wikipedia.org/wiki/Coherence_(units_of_measurement)) and [non-coherent](https://en.wikipedia.org/wiki/International_System_of_Units#Coherent_and_non-coherent_SI_units) units . The SI also acknowledges other units outside the SI which are associated with SI units by means of [conversion factors](https://en.wikipedia.org/wiki/Conversion_of_units), which are also non coherent units .
