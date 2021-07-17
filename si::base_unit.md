@@ -28,7 +28,7 @@ The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are represented 
 | inline constant | result | 
 |---|---|
 | si::is_normative_unit\< Ub > | true |
-| si::is_prefixable\< Ub > | false. By nature base units don't have prefixes  (the kg is a special case) |
+| si::is_prefixable\< Ub > | false. By nature base units don't have prefixes  (the kg is a special case where kg is treated as the base unit symbol) |
 | get_measurement_system\< Ub > | si_measurement_system|
 | std::is_same< get_conversion_factor<Ub>,C> | true | 
 
