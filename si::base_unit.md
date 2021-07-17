@@ -17,7 +17,6 @@ The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are represented 
 | typename | type | notes |
 |---|---|---|
 | Ub | si::base_unit< Qb > |
-| C | conversion_factor<[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\<1>, [exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)\<0> > |
 
 #### Provides 
 
@@ -30,7 +29,7 @@ The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are represented 
 | si::is_normative_unit\< Ub > | true |
 | si::is_prefixable\< Ub > | false. By nature base units don't have prefixes  (the kg is a special case where kg is treated as the base unit symbol) |
 | get_measurement_system\< Ub > | si_measurement_system|
-| std::is_same< get_conversion_factor<Ub>,C> | true | 
+| std::is_same< get_conversion_factor<Ub>,conversion_factor<[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\<1>, [exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)\<0> > | true | 
 
 
 - <a id="note1" href="#note1back">[1]</a> A base_unit is a normative_unit and has a conversion factor of 1.
