@@ -6,7 +6,7 @@ The SI distinction into coherent and incoherent units <a href="#note1" id="note1
 PQS clarifies the distinction between allowed and non allowed units by classifying allowed SI units as SI normative units and non allowed units as unit conversions
 
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
-* [Unit conversions](https://github.com/kwikius/pqs/wiki/si::unit_conversion).
+* [Unit conversions](https://github.com/kwikius/pqs/wiki/si::unit_conversion)
 
 #### Notes
 
