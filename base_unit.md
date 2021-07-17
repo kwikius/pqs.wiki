@@ -9,7 +9,6 @@
 #include \<[pqs/types/basic_unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/base_unit.hpp)> 
 
 #### Description
-A base unit of the measurement system ms
+A [base unit](https://en.wikipedia.org/wiki/Base_unit_(measurement) of the measurement system Sm
 
 TODO
-https://en.wikipedia.org/wiki/Base_unit_(measurement)
