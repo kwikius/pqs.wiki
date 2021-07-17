@@ -33,7 +33,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 
 | inline_bool_constant |  value | notes|
 |---|---|---|
-| impl::is_unit_impl\< U > | true | states that U meets the requirements below|
+| impl::is_unit_impl\< U > | true | Implies that U meets the requirements below|
 
 |[typestruct](https://github.com/kwikius/pqs/wiki/concept-typestruct) | returns | notes |
 |---|---|---|
