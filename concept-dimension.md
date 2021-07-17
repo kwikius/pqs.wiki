@@ -54,7 +54,7 @@ A dimension is either a [simple_dimension](https://github.com/kwikius/pqs/wiki/c
 
 | inline_bool_constant |  value | notes |
 |---|---|---|
-| impl::is_dimension_impl\< D > |  true | states that D fulfills the requirements below |
+| impl::is_dimension_impl\< D > |  true | Implies that D fulfills the requirements below |
 
 | typestruct |  result | notes |
 |---|---|---|
