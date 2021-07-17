@@ -1,2 +1,2 @@
 ### base dimension
-A dimension which represents a single degree of freedom. In a measurement system each base_dimension is associated with a particular base_quantity. The base_dimension is represented as a base_quantity_exponent Qb where  get_exponent<QB> == 1
+A dimension which represents a single degree of freedom. The base_dimension is represented as a base_quantity_exponent Qb where  get_exponent<QB> == 1. In a measurement system each base_quantity is associated with a particular base_dimension. 
