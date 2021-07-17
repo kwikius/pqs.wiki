@@ -1,5 +1,6 @@
  | [Home](https://github.com/kwikius/pqs/wiki) |
  [SI System](https://github.com/kwikius/pqs/wiki/SI-measurement-system)|
+ | [SI unit classes](https://github.com/kwikius/pqs/wiki/PQS-SI-system-units-classes)|
 
 #### Description
 A normative si unit is an official si_unit. The exponent of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always an integer.
