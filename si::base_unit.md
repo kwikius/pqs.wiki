@@ -13,7 +13,7 @@ Each SI base unit is associated with one of the [SI base quantities](https://en.
 #### Headers
 #include \<[pqs/systems/si/unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/unit.hpp)>
 
-#### Individual headers
+#### Individual headers <a href="#note2" id="note2back"><sup>2</sup></a>
 * #include \<[pqs/systems/si/units/length_unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/units/length_unit.hpp)>
 * #include \<[pqs/systems/si/units/time_unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/units/time_unit.hpp)>
 * #include \<[pqs/systems/si/units/mass_unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/units/mass_unit.hpp)>
@@ -47,7 +47,7 @@ Each SI base unit is associated with one of the [SI base quantities](https://en.
 
 
 - <a id="note1" href="#note1back">[1]</a> A base_unit is a normative_unit and has a conversion factor of 1.
-
+- <a id="note2" href="#note2back">[2]</a> As can be seen in the header files,The si base units are derived from base_unit type template rather than typedefs, which allows other equivalent but separate types to use dimensionality equivalent base units for customistaion
 
 
 
