@@ -1,0 +1,2 @@
+### base dimension
+A dimension which represents a single degree of freedom. In a measurement system each base_dimension is associated with a particular base_quantity. The base_dimension is represented as a base_dimension_exponent whose exponent is 1
