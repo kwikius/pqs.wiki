@@ -7,7 +7,7 @@ The PQS implementation of the [SI system of measurement](https://en.wikipedia.or
 #### [SI unit classes](https://github.com/kwikius/pqs/wiki/PQS-SI-system-units-classes)
 
 #### Semantics of operations
-Tthe SI favours normative units over unit conversions.
+Tthe SI system strongly favours normative units over unit conversions.
 
 The SI system classes units into si units and non-si units. Note that both quantities with si units and quantities with non si units can be modelled in the SI system. 
 
