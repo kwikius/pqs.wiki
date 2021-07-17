@@ -1,5 +1,7 @@
+ | [Home](https://github.com/kwikius/pqs/wiki) |
+ [SI System](https://github.com/kwikius/pqs/wiki/SI-measurement-system)|
 
-#### Semantics of operations on quantities in PQS modelling of the  SI system
+#### Semantics of operations on quantities in PQS SI system
 Tthe SI system strongly favours normative units over unit conversions.
 
 The SI system classifies units into si units and non-si units , which it classifies as [normative_units and unit_conversions](https://github.com/kwikius/pqs/wiki/PQS-SI-system-units-classes).<a href="#note1" id="note1back"><sup>1</sup></a> . 
