@@ -3,7 +3,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Signature
-`base_unit<[base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) Qb, measurement_system Sm>)`>`
+`base_unit<`[base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity) Qb, measurement_system Sm>)`>`
 
 #### Header
 #include \<[pqs/types/basic_unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/types/base_unit.hpp)> 
