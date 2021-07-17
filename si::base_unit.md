@@ -17,7 +17,7 @@ The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) are represented 
 | typename | type | notes |
 |---|---|---|
 | Ub | si::base_unit< Qb > |
-| C | conversion_factor<std::ratio<1>, exponent10<0> > |
+| C | conversion_factor<[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\<1>, [exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)\<0> > |
 
 #### Provides 
 
