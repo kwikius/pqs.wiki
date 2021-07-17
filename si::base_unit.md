@@ -47,7 +47,7 @@ Each SI base unit is associated with one of the [SI base quantities](https://en.
 
 
 - <a id="note1" href="#note1back">[1]</a> A base_unit is a normative_unit and has a conversion factor of 1.
-- <a id="note2" href="#note2back">[2]</a> As can be seen in the header files,The si base units are derived from base_unit type template rather than typedefs, which allows other equivalent but separate types to use dimensionality equivalent base units for customistaion
+- <a id="note2" href="#note2back">[2]</a> As can be seen in the header files,The si base units are derived from base_unit type template rather than typedefs, which allows other dimensionality equivalent and conversion factor equivalent but separate units to use  base units for customisation
 
 
 
