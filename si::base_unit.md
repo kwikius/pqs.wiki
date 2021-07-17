@@ -4,10 +4,11 @@
 
 ### Description
  
-The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) in PQS are expressed as a subset of [normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit), <a href="#note1" id="note1back"><sup>1</sup></a> where each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities).
+The [SI base units](https://en.wikipedia.org/wiki/SI_base_unit) in PQS are expressed as a subset of [normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit), <a href="#note1" id="note1back"><sup>1</sup></a>.
+Each SI base unit is associated with a [base quantity](https://en.wikipedia.org/wiki/International_System_of_Quantities#Base_quantities).
 
 #### Signature
-`si::base_unit<`[base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)`Qb>`
+`si::base_unit<`[base_quantity](https://github.com/kwikius/pqs/wiki/concept-base_quantity)`>`
 
 #### Header
 #include \<[pqs/systems/si/unit.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/systems/si/unit.hpp)>
