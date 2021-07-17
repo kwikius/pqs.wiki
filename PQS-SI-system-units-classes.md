@@ -2,7 +2,7 @@
  [SI System](https://github.com/kwikius/pqs/wiki/SI-measurement-system)|
 
 ## SI units in PQS
-The SI distinction into coherent and incoherent units <a href="#note1" id="note1back"><sup>1</sup></a> aceepts non-coherent units with conversion factors consisting of powers of 10. e.g kilometers megawatts, while excluding other non-coherent units ( usually legacy units, generally with conversion factors that are not a simple power of 10).
+The SI distinction into coherent and incoherent units <a href="#note1" id="note1back"><sup>1</sup></a> accepts some non-coherent units with conversion factors consisting of powers of 10 for use with the SI.( e.g kilometers, megawatts), while excluding other non-coherent units ( usually legacy units, generally with conversion factors that are not a simple power of 10).
 PQS clarifies the distinction between allowed and non allowed units by classifying allowed SI units as SI normative units and non allowed units as unit conversions
 
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
