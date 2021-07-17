@@ -46,7 +46,7 @@ By definition, a base_unit has a conversion_factor of 1.
 | get_measurement_system\< Ub > | si_measurement_system|
 | std::is_same_v< get_conversion_factor\<Ub>,conversion_factor<[std::ratio](https://en.cppreference.com/w/cpp/numeric/ratio/ratio)\<1>, <br>[exponent10](https://github.com/kwikius/pqs/wiki/type_template_exponent10)\<0> > | true | 
 
-- <a id="note1" href="#note1back">[1]</a> As can be seen in the header files,The si base units are derived from base_unit type template rather than typedefs, which allows other dimensionality equivalent and conversion factor equivalent but separate units to use  base units for customisation
+- <a id="note1" href="#note1back">[1]</a> As can be seen in the header files,The si base units are derived from base_unit type template rather than typedefs, which allows other dimensionality equivalent and conversion factor equivalent but separate base units for customisation
 
 
 
