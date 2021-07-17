@@ -3,10 +3,11 @@
 
 ## SI units in PQS
 The SI distinction into coherent and incoherent units <a href="#note1" id="note1back"><sup>1</sup></a> accepts some non-coherent units with conversion factors consisting of powers of 10 for use with the SI.( e.g kilometers, megawatts), while excluding other non-coherent units ( usually legacy units, generally with conversion factors that are not a simple power of 10).
-PQS clarifies the distinction between allowed and non allowed units by classifying allowed SI units as SI normative units and non allowed units as unit conversions
+PQS clarifies the distinction between allowed and non allowed units by classifying allowed SI units as SI normative units and non allowed units as unit conversions. <a href="#note2" id="note2back"><sup>2</sup></a>
 
 * [Normative units](https://github.com/kwikius/pqs/wiki/si::normative_unit)
 * [Unit conversions](https://github.com/kwikius/pqs/wiki/si::unit_conversion)
+
 
 #### Notes
 
@@ -17,6 +18,9 @@ PQS clarifies the distinction between allowed and non allowed units by classifyi
 
    #### Incoherent units
    Incoherent units are related to coherent units by means of a conversion factor which can convert their numeric value to some value expressed in coherent units.
+
+- <a id="note2" href="#not21back">[2]</a> The PQS SI implementation also defines the [standard SI base units](https://github.com/kwikius/pqs/wiki/si::base_unit), which are a subset of normative_units.
+
 
 
 
