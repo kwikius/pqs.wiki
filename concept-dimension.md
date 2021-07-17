@@ -3,7 +3,7 @@
  [Types](https://github.com/kwikius/pqs/wiki/Types) |
 
 #### Description 
-Instantiable signature of an abstract physical quantity with dimensional algebra <a href="#note1" id="note1back"><sup>1</sup></a>
+Instantiable signature of an abstract physical quantity with constexpr dimensional algebra <a href="#note1" id="note1back"><sup>1</sup></a>
 <a href="#note2" id="note1back"><sup>2</sup></a> operations.
 
 A dimension is either a [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) or a 
