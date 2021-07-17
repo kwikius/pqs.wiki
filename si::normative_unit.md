@@ -6,7 +6,7 @@
 A normative si unit is an official si_unit. The exponent of the [conversion factor](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) of a normative si unit is always an integer.
 The multiplier of the conversion_factor is always 1. <a href="#note1" id="note1back"><sup>1</sup></a>
 
-An important advantage of quantities with normative si units is that it is possible to raise them to arbitrary rationals powers and roots.
+An important advantage of quantities with normative si units is that it is possible to raise their conversion factors to arbitrary rationals powers and roots.
 This is often not possible with units with conversion factors where the multiplier of the exponent is not 1.
 
 #### Signature
