@@ -9,7 +9,7 @@
 Return the numeric type of a model of [quantity](https://github.com/kwikius/pqs/wiki/concept-quantity)
 
 #### Header
-[#include pqs/type_functions/get_numeric_type.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/type_functions/get_numeric_type.hpp)
+[#include pqs/pqs/concepts/associated/get_numeric_type.hpp](https://github.com/kwikius/pqs/blob/master/src/include/pqs/concepts/associated/get_numeric_type.hpp)
 
 ### Notation
 
