@@ -21,6 +21,7 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 
 | value | type | notes |
 |---|---|---|
+| u   | U |   |
 | u1 | U1  |    |
 | u2 | U2  |    |
 | n  | rational number |  |
