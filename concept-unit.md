@@ -11,16 +11,34 @@ and a [conversion_factor](https://github.com/kwikius/pqs/wiki/type_template-conv
 
 | type | model of | notes |
 |---|---|---|
-| U | unit | |
+| U, U1, U2 | unit | |
 | Sm | [measurement_system](https://github.com/kwikius/pqs/wiki/concept-measurement_system) | |
 | D | [dimension](https://github.com/kwikius/pqs/wiki/concept-dimension) | |
 | Ds | [simple_dimension](https://github.com/kwikius/pqs/wiki/concept-simple_dimension) | |
-| C | [conversion_factor\<...>](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor)
+| C | [conversion_factor\<...>](https://github.com/kwikius/pqs/wiki/type_template-conversion_factor) |
+
+### Notation
+
+| value | type | notes |
+|---|---|---|
+| u1 | U1  |    |
+| u2 | U2  |    |
+| n  | rational number |  |
+| b | bool |  |
+
 
 #### Provides
 | concept | notes |
 |---|---|
 | unit\< U > | |
+
+| operation | result | requires |  notes |
+|---|---|---|---|
+| u1 * u2 | u | same_measurement_system(u1 , u2) | |
+| u1 / u2  | u | same_measurement_system(u1 , u2) | |
+| u1 ^ n   | u |  | |
+| u1 == u2 | b | | |
+| u1 != u2 | b | | |
 
 |alias_template | returns |
 |---|---|
